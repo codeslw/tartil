@@ -1,0 +1,2557 @@
+{
+"4140": {
+"d": [
+"A violent storm with very strong spinning winds that can destroy buildings.",
+"Сильная буря с мощными вихревыми ветрами, способными разрушать здания.",
+"Binolarni vayron qila oladigan, kuchli aylanma shamolli boʻron."
+],
+"s": [
+[
+"دَمَّرَ الْإِعْصَارُ بُيُوتًا كَثِيرَةً.",
+[
+"The hurricane destroyed many houses.",
+"Ураган разрушил много домов.",
+"Dovul koʻp uylarni vayron qildi."
+]
+],
+[
+"تَحْدُثُ الْأَعَاصِيرُ فَوْقَ الْمُحِيطَاتِ.",
+[
+"Cyclones form over the oceans.",
+"Циклоны возникают над океанами.",
+"Siklonlar okeanlar ustida paydo boʻladi."
+]
+]
+]
+},
+"4141": {
+"d": [
+"A book for keeping photos or stamps; also a collection of recorded songs.",
+"Книга для хранения фотографий или марок; также сборник записей.",
+"Surat yoki markalar saqlanadigan kitobcha; shuningdek yozuvlar toʻplami."
+],
+"s": [
+[
+"فَتَحَتْ أُمِّي أَلْبُومَ الصُّوَرِ.",
+[
+"My mother opened the photo album.",
+"Мама открыла фотоальбом.",
+"Onam fotoalbomni ochdi."
+]
+],
+[
+"فِي الْبَيْتِ أَلْبُومَاتٌ قَدِيمَةٌ كَثِيرَةٌ.",
+[
+"There are many old albums in the house.",
+"В доме много старых альбомов.",
+"Uyda koʻplab eski albomlar bor."
+]
+]
+]
+},
+"4143": {
+"d": [
+"A pleasant-smelling liquid put on the body or clothes.",
+"Приятно пахнущая жидкость, которую наносят на тело или одежду.",
+"Badan yoki kiyimga sepiladigan xushboʻy suyuqlik."
+],
+"s": [
+[
+"رَائِحَةُ هٰذَا الْعِطْرِ طَيِّبَةٌ.",
+[
+"This perfume smells nice.",
+"У этих духов приятный запах.",
+"Bu atirning hidi yoqimli."
+]
+],
+[
+"يَبِيعُ التَّاجِرُ الْعُطُورَ الشَّرْقِيَّةَ.",
+[
+"The merchant sells oriental perfumes.",
+"Торговец продаёт восточные ароматы.",
+"Savdogar sharqona atirlar sotadi."
+]
+]
+]
+},
+"4144": {
+"d": [
+"A horse, either male or female, used for riding and racing.",
+"Конь или кобыла, которых используют для верховой езды и скачек.",
+"Minish va poyga uchun ishlatiladigan ot yoki biya."
+],
+"s": [
+[
+"رَكِبَ خَالِدٌ فَرَسًا سَرِيعًا.",
+[
+"Khalid rode a fast horse.",
+"Халид сел на быстрого коня.",
+"Xolid chopqir otga mindi."
+]
+],
+[
+"تَجْرِي الْأَفْرَاسُ فِي الْمَيْدَانِ.",
+[
+"The horses run on the field.",
+"Лошади бегут по полю.",
+"Otlar maydonda chopmoqda."
+]
+]
+]
+},
+"4145": {
+"d": [
+"Going up something steep using the hands and feet.",
+"Подъём по чему-либо крутому с помощью рук и ног.",
+"Tik joyga qoʻl va oyoq yordamida koʻtarilish."
+],
+"s": [
+[
+"تَسَلُّقُ الْجِبَالِ رِيَاضَةٌ صَعْبَةٌ.",
+[
+"Mountain climbing is a difficult sport.",
+"Альпинизм – это трудный вид спорта.",
+"Togʻga chiqish qiyin sport turidir."
+]
+],
+[
+"يُحِبُّ الْأَطْفَالُ تَسَلُّقَ الْأَشْجَارِ.",
+[
+"Children love climbing trees.",
+"Дети любят лазить по деревьям.",
+"Bolalar daraxtga tirmashishni yaxshi koʻradi."
+]
+]
+]
+},
+"4146": {
+"d": [
+"Forcing someone to do something against their will.",
+"Действие, когда кого-либо заставляют делать что-то против воли.",
+"Kimnidir xohishiga qarshi biror ishni qilishga majbur etish."
+],
+"s": [
+[
+"لَا يَنْفَعُ الْإِجْبَارُ فِي التَّعْلِيمِ.",
+[
+"Coercion does not help in education.",
+"В обучении принуждение не приносит пользы.",
+"Taʼlimda majburlash foyda bermaydi."
+]
+],
+[
+"تَمَّ إِجْبَارُ السَّائِقِ عَلَى التَّوَقُّفِ.",
+[
+"The driver was forced to stop.",
+"Водителя принудили остановиться.",
+"Haydovchi toʻxtashga majbur qilindi."
+]
+]
+],
+"n": [
+"It takes the preposition عَلَى before the forced action.",
+"То, к чему принуждают, вводится предлогом عَلَى.",
+"Majbur qilinadigan ish عَلَى predlogi bilan keladi."
+]
+},
+"4147": {
+"d": [
+"A device for talking to someone far away; a phone.",
+"Устройство для разговора с человеком на расстоянии; телефон.",
+"Uzoqdagi odam bilan gaplashish uchun qurilma; telefon."
+],
+"s": [
+[
+"رَنَّ التِّلِفُونُ وَنَحْنُ نَأْكُلُ.",
+[
+"The telephone rang while we were eating.",
+"Телефон зазвонил, когда мы ели.",
+"Biz ovqatlanayotganda telefon jiringladi."
+]
+],
+[
+"فِي الْمَكْتَبِ ثَلَاثَةُ تِلِفُونَاتٍ.",
+[
+"There are three telephones in the office.",
+"В кабинете три телефона.",
+"Idorada uchta telefon bor."
+]
+]
+],
+"n": [
+"A colloquial loanword; the standard word is هَاتِف.",
+"Разговорное заимствование; литературное слово هَاتِف.",
+"Soʻzlashuvga xos oʻzlashma soʻz; adabiy shakli هَاتِف."
+]
+},
+"4148": {
+"d": [
+"Means whichever one, followed by a genitive noun; after a noun it expresses praise.",
+"Значит «какой бы ни», после него имя в родительном падеже; после существительного выражает восхищение.",
+"«Qaysi biri boʻlmasin» maʼnosida, undan keyin qaratqich kelishigidagi ot keladi; otdan keyin kelsa maqtovni bildiradi."
+],
+"s": [
+[
+"أَيُّمَا طَالِبٍ اجْتَهَدَ نَجَحَ.",
+[
+"Any student who works hard succeeds.",
+"Любой ученик, который старается, добивается успеха.",
+"Qaysi talaba tirishsa, muvaffaqiyat qozonadi."
+]
+],
+[
+"كَانَ جَدِّي رَجُلًا أَيَّمَا رَجُلٍ.",
+[
+"What a man my grandfather was!",
+"Каким замечательным человеком был мой дедушка!",
+"Bobom qanday ham ajoyib odam edi!"
+]
+]
+],
+"n": [
+"It is a literary word; its case changes with its role in the sentence.",
+"Книжное слово; его падеж зависит от роли в предложении.",
+"Adabiy soʻz; kelishigi gapdagi vazifasiga qarab oʻzgaradi."
+]
+},
+"4149": {
+"d": [
+"To be at the point of death; this verb is used only in the passive.",
+"Находиться при смерти; глагол употребляется только в страдательном залоге.",
+"Oʻlim oldida boʻlmoq; bu feʼl faqat majhul nisbatda ishlatiladi."
+],
+"s": [
+[
+"اُحْتُضِرَ الشَّيْخُ وَحَوْلَهُ أَوْلَادُهُ.",
+[
+"The old man lay dying with his children around him.",
+"Старик умирал в окружении своих детей.",
+"Keksa otaxon farzandlari qurshovida jon berayotgan edi."
+]
+],
+[
+"يُلَقَّنُ الْمَرِيضُ الشَّهَادَةَ حِينَ يُحْتَضَرُ.",
+[
+"The sick person is prompted with the testimony of faith when dying.",
+"Умирающему больному подсказывают свидетельство веры.",
+"Bemor jon berayotganda unga shahodat kalimasi talqin qilinadi."
+]
+]
+]
+},
+"4150": {
+"d": [
+"So bad or ugly that it causes horror and disgust.",
+"Настолько дурной или безобразный, что вызывает ужас и отвращение.",
+"Shunchalik yomon yoki xunukki, dahshat va nafrat uygʻotadi."
+],
+"s": [
+[
+"اِرْتَكَبَ الْمُجْرِمُ عَمَلًا شَنِيعًا.",
+[
+"The criminal committed a horrible act.",
+"Преступник совершил ужасный поступок.",
+"Jinoyatchi dahshatli ish qildi."
+]
+],
+[
+"الْكَذِبُ عَادَةٌ شَنِيعَةٌ.",
+[
+"Lying is a repugnant habit.",
+"Ложь – отвратительная привычка.",
+"Yolgʻonchilik jirkanch odatdir."
+]
+]
+]
+},
+"4151": {
+"d": [
+"A mountainous country in Central and South Asia with no sea coast.",
+"Горная страна в Центральной и Южной Азии, не имеющая выхода к морю.",
+"Markaziy va Janubiy Osiyodagi dengizga chiqmagan togʻli mamlakat."
+],
+"s": [
+[
+"تَقَعُ أَفْغَانِسْتَانُ فِي قَارَّةِ آسِيَا.",
+[
+"Afghanistan is located in Asia.",
+"Афганистан находится в Азии.",
+"Afgʻoniston Osiyo qitʼasida joylashgan."
+]
+],
+[
+"فِي أَفْغَانِسْتَانَ جِبَالٌ عَالِيَةٌ كَثِيرَةٌ.",
+[
+"There are many high mountains in Afghanistan.",
+"В Афганистане много высоких гор.",
+"Afgʻonistonda baland togʻlar koʻp."
+]
+]
+]
+},
+"4152": {
+"d": [
+"Given a task to do; in Islamic law, an adult obliged to follow religious duties.",
+"Получивший поручение; в шариате взрослый, обязанный выполнять религиозные предписания.",
+"Vazifa yuklatilgan; shariatda diniy farzlarni bajarishi shart boʻlgan balogʻatga yetgan kishi."
+],
+"s": [
+[
+"مَنِ الْمُوَظَّفُ الْمُكَلَّفُ بِهٰذَا الْعَمَلِ؟",
+[
+"Which employee is in charge of this work?",
+"Какому сотруднику поручена эта работа?",
+"Bu ishga qaysi xodim masʼul?"
+]
+],
+[
+"الصَّلَاةُ وَاجِبَةٌ عَلَى كُلِّ مُسْلِمٍ مُكَلَّفٍ.",
+[
+"Prayer is obligatory for every accountable Muslim.",
+"Молитва обязательна для каждого совершеннолетнего разумного мусульманина.",
+"Namoz har bir mukallaf musulmonga farzdir."
+]
+]
+]
+},
+"4153": {
+"d": [
+"Relating to communism; a person who supports communism.",
+"Относящийся к коммунизму; сторонник коммунизма.",
+"Kommunizmga oid; kommunizm tarafdori."
+],
+"s": [
+[
+"دَرَسْنَا تَارِيخَ الْفِكْرِ الشُّيُوعِيِّ.",
+[
+"We studied the history of communist thought.",
+"Мы изучали историю коммунистической мысли.",
+"Kommunistik fikr tarixini oʻrgandik."
+]
+],
+[
+"كَانَ الشُّيُوعِيُّونَ يَحْكُمُونَ تِلْكَ الْبِلَادَ.",
+[
+"The communists used to rule that country.",
+"Коммунисты когда-то правили той страной.",
+"U mamlakatni bir vaqtlar kommunistlar boshqargan."
+]
+]
+]
+},
+"4154": {
+"d": [
+"Belonging or relating to a king or queen; splendid as for a king.",
+"Принадлежащий королю или королеве; великолепный, достойный царя.",
+"Qirol yoki malikaga tegishli; shohlarga munosib hashamatli."
+],
+"s": [
+[
+"زُرْنَا الْقَصْرَ الْمَلَكِيَّ.",
+[
+"We visited the royal palace.",
+"Мы посетили королевский дворец.",
+"Qirollik saroyini tomosha qildik."
+]
+],
+[
+"أَعَدَّ الْمُضِيفُ وَلِيمَةً مَلَكِيَّةً.",
+[
+"The host prepared a royal feast.",
+"Хозяин устроил царское угощение.",
+"Mezbon shohona ziyofat tayyorladi."
+]
+]
+]
+},
+"4155": {
+"d": [
+"Of fruit or food: to become ready to eat; of a person: to mature.",
+"О плодах или еде: стать готовыми к употреблению; о человеке: повзрослеть.",
+"Meva yoki ovqat haqida: yeyishga tayyor boʻlmoq; odam haqida: yetilmoq."
+],
+"s": [
+[
+"نَضِجَ التِّينُ فِي الصَّيْفِ.",
+[
+"The figs ripened in summer.",
+"Инжир созрел летом.",
+"Anjir yozda pishdi."
+]
+],
+[
+"لَمْ يَنْضَجِ الطَّعَامُ بَعْدُ.",
+[
+"The food is not cooked yet.",
+"Еда ещё не готова.",
+"Ovqat hali pishmadi."
+]
+]
+]
+},
+"4156": {
+"d": [
+"To be or come close in place or time; it is usually followed by مِنْ.",
+"Быть или становиться близким по месту или времени; обычно с предлогом مِنْ.",
+"Joy yoki vaqt jihatidan yaqin boʻlmoq; odatda مِنْ predlogi bilan keladi."
+],
+"s": [
+[
+"قَرُبَ مَوْعِدُ الِامْتِحَانِ.",
+[
+"The exam time has drawn near.",
+"Приблизилось время экзамена.",
+"Imtihon vaqti yaqinlashdi."
+]
+],
+[
+"يَقْرُبُ بَيْتُنَا مِنَ الْمَسْجِدِ.",
+[
+"Our house is close to the mosque.",
+"Наш дом находится близко к мечети.",
+"Uyimiz masjidga yaqin."
+]
+]
+]
+},
+"4158": {
+"d": [
+"To die or almost die under water, or to sink below its surface.",
+"Погибать или едва не погибнуть под водой, уходить на дно.",
+"Suv ostida halok boʻlmoq yoki boʻlayozmoq, suvga botmoq."
+],
+"s": [
+[
+"غَرِقَ الْقَارِبُ الصَّغِيرُ فِي الْعَاصِفَةِ.",
+[
+"The small boat sank in the storm.",
+"Маленькая лодка утонула во время бури.",
+"Kichik qayiq boʻronda choʻkib ketdi."
+]
+],
+[
+"مَنْ لَا يَعْرِفُ السِّبَاحَةَ قَدْ يَغْرَقُ.",
+[
+"One who cannot swim may drown.",
+"Не умеющий плавать может утонуть.",
+"Suzishni bilmaydigan odam choʻkib ketishi mumkin."
+]
+]
+]
+},
+"4160": {
+"d": [
+"A person whose job is preparing and cooking food.",
+"Человек, чья работа состоит в приготовлении пищи.",
+"Ovqat tayyorlash bilan shugʻullanadigan kishi."
+],
+"s": [
+[
+"يَعْمَلُ عَمِّي طَبَّاخًا فِي مَطْعَمٍ.",
+[
+"My uncle works as a cook in a restaurant.",
+"Мой дядя работает поваром в ресторане.",
+"Amakim restoranda oshpaz boʻlib ishlaydi."
+]
+],
+[
+"أَعَدَّ الطَّبَّاخُونَ طَعَامًا لَذِيذًا.",
+[
+"The chefs prepared delicious food.",
+"Повара приготовили вкусную еду.",
+"Oshpazlar mazali taom tayyorladi."
+]
+]
+]
+},
+"x113": {
+"d": [
+"The amounts of money that must be paid to get or do something.",
+"Суммы денег, которые нужно заплатить, чтобы получить или сделать что-либо.",
+"Biror narsani olish yoki qilish uchun toʻlanadigan pullar."
+],
+"s": [
+[
+"تَكَالِيفُ السَّفَرِ عَالِيَةٌ هٰذِهِ الْأَيَّامَ.",
+[
+"Travel costs are high these days.",
+"Расходы на поездки сейчас высоки.",
+"Hozir safar xarajatlari yuqori."
+]
+],
+[
+"دَفَعَ الْأَبُ تَكَالِيفَ الدِّرَاسَةِ.",
+[
+"The father paid the study expenses.",
+"Отец оплатил расходы на учёбу.",
+"Ota oʻqish xarajatlarini toʻladi."
+]
+]
+],
+"n": [
+"It is the plural of تَكْلِفَة (cost).",
+"Это множественное число от تَكْلِفَة (стоимость).",
+"Bu تَكْلِفَة (narx, xarajat) soʻzining koʻpligi."
+]
+},
+"4161": {
+"d": [
+"Talks between parties aimed at reaching an agreement.",
+"Беседы между сторонами с целью прийти к соглашению.",
+"Tomonlarning kelishuvga erishish uchun olib boradigan suhbati."
+],
+"s": [
+[
+"اِنْتَهَى التَّفَاوُضُ بِاتِّفَاقٍ جَيِّدٍ.",
+[
+"The negotiation ended with a good agreement.",
+"Переговоры завершились хорошим соглашением.",
+"Muzokara yaxshi kelishuv bilan tugadi."
+]
+],
+[
+"تَعَلَّمَ التَّاجِرُ فَنَّ التَّفَاوُضِ.",
+[
+"The merchant learned the art of negotiation.",
+"Торговец освоил искусство переговоров.",
+"Savdogar muzokara sanʼatini oʻrgandi."
+]
+]
+]
+},
+"x130": {
+"d": [
+"The written plan of a film, or a possible way events may develop.",
+"Письменный план фильма или возможный ход развития событий.",
+"Filmning yozma rejasi yoki voqealarning ehtimoliy rivoji."
+],
+"s": [
+[
+"كَتَبَ الْمُؤَلِّفُ سِينَارِيُو الْفِيلْمِ.",
+[
+"The author wrote the film's script.",
+"Автор написал сценарий фильма.",
+"Muallif film ssenariysini yozdi."
+]
+],
+[
+"نَاقَشْنَا عِدَّةَ سِينَارِيُوهَاتٍ لِلْمُسْتَقْبَلِ.",
+[
+"We discussed several scenarios for the future.",
+"Мы обсудили несколько сценариев будущего.",
+"Kelajakning bir nechta ssenariysini muhokama qildik."
+]
+]
+]
+},
+"4163": {
+"d": [
+"A slow reptile with a hard shell that lives on land or in water.",
+"Медлительное пресмыкающееся с твёрдым панцирем, живущее на суше или в воде.",
+"Qattiq kosali, sekin yuradigan, quruqlikda yoki suvda yashaydigan sudralib yuruvchi."
+],
+"s": [
+[
+"تَمْشِي السُّلَحْفَاةُ بِبُطْءٍ.",
+[
+"The tortoise walks slowly.",
+"Черепаха ходит медленно.",
+"Toshbaqa sekin yuradi."
+]
+],
+[
+"تَضَعُ السَّلَاحِفُ الْبَيْضَ فِي الرَّمْلِ.",
+[
+"Turtles lay eggs in the sand.",
+"Черепахи откладывают яйца в песок.",
+"Toshbaqalar qumga tuxum qoʻyadi."
+]
+]
+]
+},
+"x115": {
+"d": [
+"Long-lasting pain or hardship that a person goes through.",
+"Длительная боль или трудности, которые переживает человек.",
+"Inson boshdan kechiradigan uzoq davomli azob yoki qiyinchilik."
+],
+"s": [
+[
+"اِنْتَهَتْ مُعَانَاةُ الْمَرِيضِ بَعْدَ الْعِلَاجِ.",
+[
+"The patient's suffering ended after treatment.",
+"Страдания больного прекратились после лечения.",
+"Davolanishdan keyin bemorning azobi tugadi."
+]
+],
+[
+"نُرِيدُ أَنْ نُخَفِّفَ مُعَانَاةَ الْفُقَرَاءِ.",
+[
+"We want to ease the suffering of the poor.",
+"Мы хотим облегчить страдания бедных.",
+"Kambagʻallarning mashaqqatini yengillatmoqchimiz."
+]
+]
+]
+},
+"4164": {
+"d": [
+"The state of being unable to see; also inability to understand the truth.",
+"Неспособность видеть; также неспособность понять истину.",
+"Koʻra olmaslik holati; shuningdek haqiqatni anglamaslik."
+],
+"s": [
+[
+"يُسَبِّبُ هٰذَا الْمَرَضُ الْعَمَى أَحْيَانًا.",
+[
+"This disease sometimes causes blindness.",
+"Эта болезнь иногда вызывает слепоту.",
+"Bu kasallik baʼzan koʻrlikka sabab boʻladi."
+]
+],
+[
+"الْجَهْلُ عَمًى فِي الْقَلْبِ.",
+[
+"Ignorance is a blindness of the heart.",
+"Невежество – это слепота сердца.",
+"Jaholat qalb koʻrligidir."
+]
+]
+]
+},
+"4166": {
+"d": [
+"Coming in, such as mail or goods; also possible, or mentioned in a text.",
+"Входящий, например о почте или товарах; также возможный или упомянутый в тексте.",
+"Kirib keladigan, masalan xat yoki mol; shuningdek ehtimoldagi yoki matnda zikr etilgan."
+],
+"s": [
+[
+"سَجَّلَ الْمُوَظَّفُ الْبَرِيدَ الْوَارِدَ.",
+[
+"The clerk registered the incoming mail.",
+"Служащий зарегистрировал входящую почту.",
+"Xodim kelgan pochtani qayd etdi."
+]
+],
+[
+"الْخَطَأُ وَارِدٌ فِي كُلِّ عَمَلٍ.",
+[
+"A mistake is possible in any work.",
+"Ошибка возможна в любом деле.",
+"Har qanday ishda xato boʻlishi mumkin."
+]
+]
+]
+},
+"4167": {
+"d": [
+"A large strong bird of prey with a hooked beak, such as an eagle or a vulture.",
+"Крупная сильная хищная птица с крючковатым клювом, например гриф или орёл.",
+"Tumshugʻi egri, yirik va kuchli yirtqich qush, masalan burgut yoki kalxat."
+],
+"s": [
+[
+"طَارَ النَّسْرُ فَوْقَ الْجَبَلِ.",
+[
+"The eagle flew above the mountain.",
+"Орёл пролетел над горой.",
+"Burgut togʻ uzra uchdi."
+]
+],
+[
+"تَبْنِي النُّسُورُ أَعْشَاشَهَا فِي الْأَمَاكِنِ الْعَالِيَةِ.",
+[
+"Eagles build their nests in high places.",
+"Орлы вьют гнёзда в высоких местах.",
+"Burgutlar uyasini baland joylarga quradi."
+]
+]
+]
+},
+"4168": {
+"d": [
+"A person who plays a musical instrument.",
+"Человек, играющий на музыкальном инструменте.",
+"Musiqa asbobini chaladigan kishi."
+],
+"s": [
+[
+"يَعْمَلُ خَالِدٌ عَازِفًا فِي فِرْقَةٍ.",
+[
+"Khalid works as a player in a band.",
+"Халид работает музыкантом в ансамбле.",
+"Xolid ansamblda sozanda boʻlib ishlaydi."
+]
+],
+[
+"صَفَّقَ الْحَاضِرُونَ لِلْعَازِفَةِ.",
+[
+"The audience applauded the female player.",
+"Зрители аплодировали исполнительнице.",
+"Tomoshabinlar sozanda ayolga qarsak chalishdi."
+]
+]
+]
+},
+"4169": {
+"d": [
+"The soft thick hair of an animal, or a skin with this hair used for clothing.",
+"Мягкая густая шерсть животного или шкура с ней, идущая на одежду.",
+"Hayvonning mayin qalin juni yoki kiyim tikiladigan junli teri."
+],
+"s": [
+[
+"لِلثَّعْلَبِ فَرْوٌ جَمِيلٌ.",
+[
+"The fox has beautiful fur.",
+"У лисы красивый мех.",
+"Tulkining moʻynasi chiroyli."
+]
+],
+[
+"يَلْبَسُ النَّاسُ الْفِرَاءَ فِي الْبِلَادِ الْبَارِدَةِ.",
+[
+"People wear furs in cold countries.",
+"В холодных странах люди носят меха.",
+"Sovuq oʻlkalarda odamlar moʻyna kiyadi."
+]
+]
+]
+},
+"4170": {
+"d": [
+"To say something is not so; also to send someone away from their country.",
+"Говорить, что чего-либо нет или не было; также высылать из страны.",
+"Biror narsa yoʻq yoki boʻlmagan demoq; shuningdek yurtidan surgun qilmoq."
+],
+"s": [
+[
+"نَفَى الْمُتَحَدِّثُ صِحَّةَ الْخَبَرِ.",
+[
+"The spokesman denied that the report was true.",
+"Представитель опроверг достоверность новости.",
+"Vakil xabarning rostligini inkor qildi."
+]
+],
+[
+"أَنَا لَا أَنْفِي وُجُودَ الْمُشْكِلَةِ.",
+[
+"I do not deny that the problem exists.",
+"Я не отрицаю существования проблемы.",
+"Men muammo borligini inkor etmayman."
+]
+]
+]
+},
+"4171": {
+"d": [
+"Calling out to someone by voice or by name.",
+"Обращение к кому-либо голосом или по имени.",
+"Kimnidir ovoz chiqarib yoki ismini aytib chaqirish."
+],
+"s": [
+[
+"لَمْ يَسْمَعِ الْوَلَدُ مُنَادَاةَ أُمِّهِ.",
+[
+"The boy did not hear his mother calling.",
+"Мальчик не услышал, как звала мать.",
+"Bola onasining chaqirganini eshitmadi."
+]
+],
+[
+"مُنَادَاةُ النَّاسِ بِأَحَبِّ أَسْمَائِهِمْ أَدَبٌ.",
+[
+"Calling people by their favourite names is good manners.",
+"Называть людей любимыми именами это вежливость.",
+"Odamlarni eng yoqtirgan ismi bilan chaqirish odobdandir."
+]
+]
+]
+},
+"4173": {
+"d": [
+"A rule or measure used to judge or compare things.",
+"Правило или мерка, по которой оценивают или сравнивают что-либо.",
+"Narsalarni baholash yoki solishtirish uchun qoʻllanadigan oʻlchov."
+],
+"s": [
+[
+"التَّقْوَى مِعْيَارُ الْفَضْلِ.",
+[
+"Piety is the measure of merit.",
+"Богобоязненность является мерилом достоинства.",
+"Taqvo fazilat mezonidir."
+]
+],
+[
+"لِكُلِّ مُسَابَقَةٍ مَعَايِيرُ وَاضِحَةٌ.",
+[
+"Every competition has clear criteria.",
+"У каждого конкурса есть чёткие критерии.",
+"Har bir tanlovning aniq mezonlari bor."
+]
+]
+]
+},
+"4174": {
+"d": [
+"A private inner room, especially one for sleeping.",
+"Уединённая внутренняя комната, особенно для сна.",
+"Ichkaridagi xilvat xona, ayniqsa uxlash xonasi."
+],
+"s": [
+[
+"دَخَلَ الشَّيْخُ مَخْدَعَهُ لِيَنَامَ.",
+[
+"The old man went into his bedroom to sleep.",
+"Старик вошёл в свою спальню поспать.",
+"Keksa otaxon uxlash uchun yotoqxonasiga kirdi."
+]
+],
+[
+"كَانَتْ مَخَادِعُ الْقَصْرِ وَاسِعَةً.",
+[
+"The palace chambers were spacious.",
+"Покои дворца были просторными.",
+"Saroyning xobgohlari keng edi."
+]
+]
+],
+"n": [
+"A literary word; the everyday term is غُرْفَةُ النَّوْمِ.",
+"Книжное слово; в обиходе говорят غُرْفَةُ النَّوْمِ.",
+"Adabiy soʻz; kundalik nutqda غُرْفَةُ النَّوْمِ deyiladi."
+]
+},
+"4175": {
+"d": [
+"A small soft sweet fruit of the mulberry tree; also used for some berries.",
+"Небольшой мягкий сладкий плод шелковицы; так называют и некоторые ягоды.",
+"Tut daraxtining kichik, yumshoq, shirin mevasi; baʼzi rezavorlar ham shunday ataladi."
+],
+"s": [
+[
+"أَكَلْنَا التُّوتَ مِنْ شَجَرَةِ جَدِّي.",
+[
+"We ate mulberries from my grandfather's tree.",
+"Мы ели шелковицу с дедушкиного дерева.",
+"Bobomning daraxtidan tut yedik."
+]
+],
+[
+"تَأْكُلُ دُودَةُ الْقَزِّ وَرَقَ التُّوتِ.",
+[
+"The silkworm eats mulberry leaves.",
+"Шелковичный червь ест листья тутовника.",
+"Ipak qurti tut bargini yeydi."
+]
+]
+]
+},
+"4176": {
+"d": [
+"A strong harmful habit that a person cannot easily stop.",
+"Сильная вредная привычка, от которой человеку трудно отказаться.",
+"Inson osonlikcha tashlay olmaydigan kuchli zararli odat."
+],
+"s": [
+[
+"إِدْمَانُ الْهَاتِفِ يُضَيِّعُ الْوَقْتَ.",
+[
+"Phone addiction wastes time.",
+"Зависимость от телефона отнимает время.",
+"Telefonga qaramlik vaqtni zoye qiladi."
+]
+],
+[
+"يُسَاعِدُ الطَّبِيبُ عَلَى عِلَاجِ الْإِدْمَانِ.",
+[
+"The doctor helps treat addiction.",
+"Врач помогает лечить зависимость.",
+"Shifokor qaramlikni davolashga yordam beradi."
+]
+]
+]
+},
+"4178": {
+"d": [
+"The effect something has on a person; also the sound of footsteps.",
+"Впечатление, которое что-либо производит на человека; также звук шагов.",
+"Biror narsaning insonga koʻrsatgan taʼsiri; shuningdek qadam tovushi."
+],
+"s": [
+[
+"كَانَ لِكَلَامِهِ وَقْعٌ جَمِيلٌ فِي نَفْسِي.",
+[
+"His words had a beautiful effect on me.",
+"Его слова произвели на меня прекрасное впечатление.",
+"Uning soʻzlari qalbimda yoqimli taʼsir qoldirdi."
+]
+],
+[
+"سَمِعْنَا وَقْعَ أَقْدَامٍ فِي الْمَمَرِّ.",
+[
+"We heard the sound of footsteps in the corridor.",
+"Мы услышали звук шагов в коридоре.",
+"Yoʻlakda qadam tovushini eshitdik."
+]
+]
+]
+},
+"4179": {
+"d": [
+"Lying next to or near something.",
+"Расположенный рядом или поблизости от чего-либо.",
+"Biror narsaning yonida yoki yaqinida joylashgan."
+],
+"s": [
+[
+"الْمَكْتَبَةُ فِي الْمَبْنَى الْمُجَاوِرِ.",
+[
+"The library is in the adjacent building.",
+"Библиотека находится в соседнем здании.",
+"Kutubxona qoʻshni binoda."
+]
+],
+[
+"زَرَعْنَا الْأَرْضَ الْمُجَاوِرَةَ لِلْبَيْتِ.",
+[
+"We planted the land next to the house.",
+"Мы засеяли участок рядом с домом.",
+"Uy yonidagi yerga ekin ekdik."
+]
+]
+]
+},
+"4180": {
+"d": [
+"A shallow dish for food; also the open courtyard of a mosque or house.",
+"Неглубокая посуда для еды; также открытый двор мечети или дома.",
+"Ovqat solinadigan yassi idish; shuningdek masjid yoki uyning ochiq hovlisi."
+],
+"s": [
+[
+"وَضَعْتُ الْأَرُزَّ فِي الصَّحْنِ.",
+[
+"I put the rice on the plate.",
+"Я положил рис в тарелку.",
+"Guruchni likopga soldim."
+]
+],
+[
+"غَسَلَتْ مَرْيَمُ الصُّحُونَ بَعْدَ الْغَدَاءِ.",
+[
+"Maryam washed the dishes after lunch.",
+"Марьям помыла посуду после обеда.",
+"Maryam tushlikdan keyin idishlarni yuvdi."
+]
+]
+]
+},
+"4181": {
+"d": [
+"A difficult situation or test that shows the true value of something.",
+"Трудное положение или испытание, показывающее истинную ценность чего-либо.",
+"Biror narsaning asl qiymatini koʻrsatadigan qiyin vaziyat yoki sinov."
+],
+"s": [
+[
+"الشِّدَّةُ مِحَكُّ الصَّدَاقَةِ.",
+[
+"Hardship is the test of friendship.",
+"Беда является испытанием дружбы.",
+"Qiyinchilik doʻstlikning sinov toshidir."
+]
+],
+[
+"وُضِعَتْ خِبْرَتُهُ عَلَى الْمِحَكِّ.",
+[
+"His experience was put to the test.",
+"Его опыт подвергся испытанию.",
+"Uning tajribasi sinovga qoʻyildi."
+]
+]
+]
+},
+"4182": {
+"d": [
+"Secretly bringing goods or people across a border against the law.",
+"Тайный незаконный провоз товаров или людей через границу.",
+"Mol yoki odamlarni chegaradan qonunga xilof ravishda yashirincha oʻtkazish."
+],
+"s": [
+[
+"مَنَعَتِ الشُّرْطَةُ تَهْرِيبَ الْبَضَائِعِ.",
+[
+"The police stopped the smuggling of goods.",
+"Полиция пресекла контрабанду товаров.",
+"Politsiya mol kontrabandasining oldini oldi."
+]
+],
+[
+"التَّهْرِيبُ جَرِيمَةٌ يُعَاقِبُ عَلَيْهَا الْقَانُونُ.",
+[
+"Smuggling is a crime punished by law.",
+"Контрабанда – это преступление, наказуемое законом.",
+"Kontrabanda qonunda jazolanadigan jinoyatdir."
+]
+]
+]
+},
+"4183": {
+"d": [
+"Unable to hear anything, or unwilling to listen.",
+"Неспособный слышать или не желающий слушать.",
+"Eshita olmaydigan yoki eshitishni istamaydigan."
+],
+"s": [
+[
+"يَتَكَلَّمُ الرَّجُلُ الْأَصَمُّ بِالْإِشَارَةِ.",
+[
+"The deaf man speaks with signs.",
+"Глухой мужчина говорит жестами.",
+"Kar kishi imo-ishora bilan gaplashadi."
+]
+],
+[
+"هٰذِهِ مَدْرَسَةٌ خَاصَّةٌ لِلصُّمِّ.",
+[
+"This is a special school for the deaf.",
+"Это специальная школа для глухих.",
+"Bu karlar uchun maxsus maktab."
+]
+]
+]
+},
+"4184": {
+"d": [
+"Of goods: to sell well; of ideas or news: to spread widely.",
+"О товаре: хорошо продаваться; об идеях и новостях: широко распространяться.",
+"Mol haqida: yaxshi sotilmoq; fikr va xabar haqida: keng tarqalmoq."
+],
+"s": [
+[
+"رَاجَتِ الْمَلَابِسُ الصُّوفِيَّةُ فِي الشِّتَاءِ.",
+[
+"Woollen clothes sold well in winter.",
+"Зимой шерстяная одежда хорошо продавалась.",
+"Qishda jun kiyimlarning bozori chaqqon boʻldi."
+]
+],
+[
+"تَرُوجُ الْإِشَاعَاتُ بَيْنَ النَّاسِ بِسُرْعَةٍ.",
+[
+"Rumours spread quickly among people.",
+"Слухи быстро расходятся среди людей.",
+"Mish-mishlar odamlar orasida tez tarqaladi."
+]
+]
+]
+},
+"4185": {
+"d": [
+"To bring someone or something to a place; also to connect.",
+"Доставить кого-либо или что-либо в нужное место; также соединить.",
+"Kimnidir yoki biror narsani manzilga yetkazmoq; shuningdek ulamoq."
+],
+"s": [
+[
+"أَوْصَلَنِي أَبِي إِلَى الْمَدْرَسَةِ.",
+[
+"My father took me to school.",
+"Отец довёз меня до школы.",
+"Otam meni maktabga olib borib qoʻydi."
+]
+],
+[
+"سَأُوصِلُ الرِّسَالَةَ إِلَيْهِ غَدًا.",
+[
+"I will deliver the letter to him tomorrow.",
+"Завтра я доставлю ему письмо.",
+"Ertaga xatni unga yetkazaman."
+]
+]
+]
+},
+"4186": {
+"d": [
+"Relating to the ancient Romans or Byzantines; a person from among them.",
+"Относящийся к древним римлянам или византийцам; один из них.",
+"Qadimgi rimliklar yoki vizantiyaliklarga oid; ulardan boʻlgan kishi."
+],
+"s": [
+[
+"شَاهَدْنَا مَسْرَحًا رُومِيًّا قَدِيمًا.",
+[
+"We saw an ancient Roman theatre.",
+"Мы видели древний римский театр.",
+"Qadimgi Rim teatrini koʻrdik."
+]
+],
+[
+"كَانَ صُهَيْبٌ يُعْرَفُ بِالرُّومِيِّ.",
+[
+"Suhayb was known as the Roman.",
+"Сухайб был известен по прозвищу «Римлянин».",
+"Suhayb «Rumiy» nomi bilan tanilgan edi."
+]
+]
+]
+},
+"4187": {
+"d": [
+"The science that studies matter, energy, motion and forces.",
+"Наука, изучающая материю, энергию, движение и силы.",
+"Modda, energiya, harakat va kuchlarni oʻrganadigan fan."
+],
+"s": [
+[
+"أَدْرُسُ الْفِيزِيَاءَ فِي الْجَامِعَةِ.",
+[
+"I study physics at university.",
+"Я изучаю физику в университете.",
+"Men universitetda fizika oʻqiyman."
+]
+],
+[
+"كَانَ اخْتِبَارُ الْفِيزِيَاءِ سَهْلًا.",
+[
+"The physics test was easy.",
+"Экзамен по физике был лёгким.",
+"Fizika imtihoni oson boʻldi."
+]
+]
+]
+},
+"4189": {
+"d": [
+"Standing out clearly; well known and important in a field.",
+"Ясно выделяющийся; известный и значительный в своей области.",
+"Yaqqol ajralib turadigan; oʻz sohasida taniqli va muhim."
+],
+"s": [
+[
+"هُوَ عَالِمٌ بَارِزٌ فِي الطِّبِّ.",
+[
+"He is a prominent scholar in medicine.",
+"Он выдающийся учёный в медицине.",
+"U tibbiyotda taniqli olim."
+]
+],
+[
+"لِلْمَرْأَةِ دَوْرٌ بَارِزٌ فِي التَّرْبِيَةِ.",
+[
+"Women have a prominent role in upbringing.",
+"Женщине принадлежит заметная роль в воспитании.",
+"Ayolning tarbiyada salmoqli oʻrni bor."
+]
+]
+]
+},
+"4191": {
+"d": [
+"A feeling of disappointment; also the defeating of a plan or attempt.",
+"Чувство разочарования; также срыв плана или попытки.",
+"Hafsala pir boʻlish hissi; shuningdek reja yoki urinishni barbod qilish."
+],
+"s": [
+[
+"شَعَرَ الطَّالِبُ بِالْإِحْبَاطِ بَعْدَ النَّتِيجَةِ.",
+[
+"The student felt frustrated after the result.",
+"Студент почувствовал разочарование после результата.",
+"Natijadan keyin talabaning hafsalasi pir boʻldi."
+]
+],
+[
+"نَجَحَتِ الشُّرْطَةُ فِي إِحْبَاطِ السَّرِقَةِ.",
+[
+"The police succeeded in foiling the theft.",
+"Полиции удалось предотвратить кражу.",
+"Politsiya oʻgʻrilikning oldini olishga muvaffaq boʻldi."
+]
+]
+]
+},
+"4192": {
+"d": [
+"A man who lives a religious life of worship apart from worldly affairs.",
+"Мужчина, посвятивший себя богослужению и отрешившийся от мирского.",
+"Dunyo ishlaridan uzilib, ibodatga bagʻishlangan erkak."
+],
+"s": [
+[
+"يَعِيشُ الرَّاهِبُ فِي دَيْرٍ بَعِيدٍ.",
+[
+"The monk lives in a remote monastery.",
+"Монах живёт в далёком монастыре.",
+"Rohib uzoq monastirda yashaydi."
+]
+],
+[
+"رَأَى الْمُسَافِرُ رُهْبَانًا فِي الْجَبَلِ.",
+[
+"The traveller saw monks on the mountain.",
+"Путник увидел монахов в горах.",
+"Sayyoh togʻda rohiblarni koʻrdi."
+]
+]
+]
+},
+"4193": {
+"d": [
+"A woman who lives a religious life of worship in a Christian community.",
+"Женщина, посвятившая себя религиозной жизни в христианской общине.",
+"Nasroniy jamoasida diniy hayotga bagʻishlangan ayol."
+],
+"s": [
+[
+"تَعْمَلُ الرَّاهِبَةُ فِي مُسْتَشْفًى.",
+[
+"The nun works in a hospital.",
+"Монахиня работает в больнице.",
+"Rohiba kasalxonada ishlaydi."
+]
+],
+[
+"تَسْكُنُ الرَّاهِبَاتُ فِي هٰذَا الدَّيْرِ.",
+[
+"The nuns live in this convent.",
+"Монахини живут в этом монастыре.",
+"Rohibalar shu monastirda yashaydi."
+]
+]
+]
+},
+"4194": {
+"d": [
+"Something enjoyable that passes the time or comforts a sad person.",
+"Приятное занятие, помогающее скоротать время или утешить опечаленного.",
+"Vaqtni yoqimli oʻtkazadigan yoki gʻamgin kishini ovutadigan mashgʻulot."
+],
+"s": [
+[
+"الْقِرَاءَةُ تَسْلِيَةٌ مُفِيدَةٌ.",
+[
+"Reading is a useful pastime.",
+"Чтение – это полезное развлечение.",
+"Kitob oʻqish foydali ermakdir."
+]
+],
+[
+"لِلْأَطْفَالِ فِي الْحَدِيقَةِ تَسَالٍ كَثِيرَةٌ.",
+[
+"Children have many amusements in the park.",
+"В парке для детей много развлечений.",
+"Bogʻda bolalar uchun koʻngilxushliklar koʻp."
+]
+]
+]
+},
+"4195": {
+"d": [
+"Very bitter; figuratively, painful and hard to bear.",
+"Очень горький; в переносном смысле мучительный и тяжёлый.",
+"Juda achchiq; koʻchma maʼnoda alamli va chidash qiyin."
+],
+"s": [
+[
+"تَعَلَّمَ مِنْ تَجْرِبَةٍ مَرِيرَةٍ.",
+[
+"He learned from a bitter experience.",
+"Он извлёк урок из горького опыта.",
+"U achchiq tajribadan saboq oldi."
+]
+],
+[
+"عَاشَ النَّاسُ وَاقِعًا مَرِيرًا.",
+[
+"People lived through a harsh reality.",
+"Люди пережили тяжёлую действительность.",
+"Odamlar achchiq haqiqatni boshdan kechirdi."
+]
+]
+]
+},
+"4196": {
+"d": [
+"The size of clothes, shoes or objects given in numbers or measurements.",
+"Размер одежды, обуви или предметов, выраженный в числах или мерах.",
+"Kiyim, poyabzal yoki buyumlarning raqam bilan ifodalanadigan oʻlchami."
+],
+"s": [
+[
+"مَا مَقَاسُ حِذَائِكَ؟",
+[
+"What is your shoe size?",
+"Какой у тебя размер обуви?",
+"Poyabzalingizning oʻlchami qancha?"
+]
+],
+[
+"يَبِيعُ الْمَتْجَرُ مَلَابِسَ بِجَمِيعِ الْمَقَاسَاتِ.",
+[
+"The shop sells clothes in all sizes.",
+"Магазин продаёт одежду всех размеров.",
+"Doʻkonda barcha oʻlchamdagi kiyimlar sotiladi."
+]
+]
+]
+},
+"x121": {
+"d": [
+"A very small round amount of liquid.",
+"Очень маленькая округлая порция жидкости.",
+"Suyuqlikning juda kichik dumaloq bir donasi."
+],
+"s": [
+[
+"لَمْ تَنْزِلْ قَطْرَةُ مَاءٍ مُنْذُ شَهْرٍ.",
+[
+"Not a drop of water has fallen for a month.",
+"Уже месяц не выпало ни капли воды.",
+"Bir oydan beri bir tomchi ham suv tushmadi."
+]
+],
+[
+"سَقَطَتْ قَطَرَاتُ الْمَطَرِ عَلَى الْوَرَقِ.",
+[
+"Raindrops fell on the leaves.",
+"Капли дождя упали на листья.",
+"Yomgʻir tomchilari barglarga tushdi."
+]
+]
+]
+},
+"4197": {
+"d": [
+"The seventh month of the Western calendar, coming after June.",
+"Седьмой месяц григорианского календаря, следующий за июнем.",
+"Milodiy taqvimning iyundan keyin keladigan yettinchi oyi."
+],
+"s": [
+[
+"نُسَافِرُ إِلَى الْقَرْيَةِ فِي يُولْيُو.",
+[
+"We travel to the village in July.",
+"В июле мы едем в деревню.",
+"Iyulda qishloqqa boramiz."
+]
+],
+[
+"شَهْرُ يُولْيُو حَارٌّ جِدًّا هُنَا.",
+[
+"July is very hot here.",
+"Июль здесь очень жаркий.",
+"Bu yerda iyul oyi juda issiq."
+]
+]
+]
+},
+"4198": {
+"d": [
+"A board game for two players who move pieces to trap the opposing king.",
+"Настольная игра для двоих, где фигурами стремятся поставить мат королю.",
+"Ikki kishi donalarni surib, raqib shohini mot qilishga intiladigan taxta oʻyini."
+],
+"s": [
+[
+"أَلْعَبُ الشِّطْرَنْجَ مَعَ جَدِّي.",
+[
+"I play chess with my grandfather.",
+"Я играю в шахматы с дедушкой.",
+"Bobom bilan shaxmat oʻynayman."
+]
+],
+[
+"فَازَ الطَّالِبُ فِي مُسَابَقَةِ الشِّطْرَنْجِ.",
+[
+"The student won the chess competition.",
+"Ученик победил в шахматном турнире.",
+"Talaba shaxmat musobaqasida gʻolib boʻldi."
+]
+]
+]
+},
+"4199": {
+"d": [
+"To give someone a paid job; also to put money or skill to use.",
+"Дать кому-либо оплачиваемую работу; также пустить в дело деньги или умение.",
+"Kimgadir haq toʻlanadigan ish bermoq; shuningdek pul yoki mahoratni ishga solmoq."
+],
+"s": [
+[
+"وَظَّفَتِ الشَّرِكَةُ خَمْسَةَ مُهَنْدِسِينَ.",
+[
+"The company hired five engineers.",
+"Компания приняла на работу пять инженеров.",
+"Kompaniya beshta muhandisni ishga oldi."
+]
+],
+[
+"يُوَظِّفُ الْمُعَلِّمُ الصُّوَرَ فِي الدَّرْسِ.",
+[
+"The teacher makes use of pictures in the lesson.",
+"Учитель использует картинки на уроке.",
+"Ustoz darsda rasmlardan foydalanadi."
+]
+]
+]
+},
+"4200": {
+"d": [
+"Moving to live elsewhere; in Islam, the Prophet's move from Mecca to Medina.",
+"Переселение в другое место; в исламе переезд Пророка из Мекки в Медину.",
+"Boshqa joyga koʻchib ketish; islomda Paygʻambarning Makkadan Madinaga koʻchishi."
+],
+"s": [
+[
+"يَبْدَأُ التَّقْوِيمُ الْإِسْلَامِيُّ بِالْهِجْرَةِ.",
+[
+"The Islamic calendar begins with the Hijra.",
+"Исламское летосчисление начинается с хиджры.",
+"Islomiy taqvim hijratdan boshlanadi."
+]
+],
+[
+"تَزْدَادُ الْهِجْرَةُ مِنَ الْقُرَى إِلَى الْمُدُنِ.",
+[
+"Migration from villages to cities is increasing.",
+"Переселение из деревень в города растёт.",
+"Qishloqlardan shaharlarga koʻchish koʻpaymoqda."
+]
+]
+]
+},
+"4201": {
+"d": [
+"A country in Southeast Asia that has no sea coast.",
+"Страна в Юго-Восточной Азии, не имеющая выхода к морю.",
+"Janubi-Sharqiy Osiyodagi dengizga chiqmagan mamlakat."
+],
+"s": [
+[
+"تَقَعُ لَاوْسُ فِي جَنُوبِ شَرْقِ آسِيَا.",
+[
+"Laos is located in Southeast Asia.",
+"Лаос находится в Юго-Восточной Азии.",
+"Laos Janubi-Sharqiy Osiyoda joylashgan."
+]
+],
+[
+"يَزُورُ السُّيَّاحُ لَاوْسَ فِي الشِّتَاءِ.",
+[
+"Tourists visit Laos in winter.",
+"Туристы посещают Лаос зимой.",
+"Sayyohlar Laosga qishda borishadi."
+]
+]
+]
+},
+"4202": {
+"d": [
+"Relating to long-term plans and of great importance for reaching a goal.",
+"Связанный с долгосрочными планами и очень важный для достижения цели.",
+"Uzoq muddatli rejalarga oid va maqsadga erishishda juda muhim."
+],
+"s": [
+[
+"لِهٰذَا الْمِينَاءِ مَوْقِعٌ إِسْتِرَاتِيجِيٌّ.",
+[
+"This port has a strategic location.",
+"У этого порта стратегическое положение.",
+"Bu port strategik joyda joylashgan."
+]
+],
+[
+"وَضَعَتِ الْمُؤَسَّسَةُ خُطَّةً إِسْتِرَاتِيجِيَّةً.",
+[
+"The organisation drew up a strategic plan.",
+"Организация составила стратегический план.",
+"Tashkilot strategik reja tuzdi."
+]
+]
+]
+},
+"4203": {
+"d": [
+"Causing strong dislike; hated and unpleasant.",
+"Вызывающий сильную неприязнь; ненавистный и неприятный.",
+"Kuchli yoqtirmaslik uygʻotadigan; nafratli va yoqimsiz."
+],
+"s": [
+[
+"الْغُرُورُ خُلُقٌ بَغِيضٌ.",
+[
+"Arrogance is a hateful trait.",
+"Высокомерие – это отвратительная черта.",
+"Kibr yoqimsiz xislatdir."
+]
+],
+[
+"اِبْتَعِدْ عَنِ الْعَادَاتِ الْبَغِيضَةِ.",
+[
+"Stay away from detestable habits.",
+"Держись подальше от противных привычек.",
+"Jirkanch odatlardan uzoq boʻl."
+]
+]
+]
+},
+"4204": {
+"d": [
+"Relating to heat or produced by it.",
+"Относящийся к теплу или получаемый с его помощью.",
+"Issiqlikka oid yoki undan hosil boʻladigan."
+],
+"s": [
+[
+"تُنْتِجُ الْمَحَطَّةُ طَاقَةً حَرَارِيَّةً.",
+[
+"The station produces thermal energy.",
+"Станция вырабатывает тепловую энергию.",
+"Stansiya issiqlik energiyasi ishlab chiqaradi."
+]
+],
+[
+"يَحْتَاجُ الْبَيْتُ إِلَى عَزْلٍ حَرَارِيٍّ.",
+[
+"The house needs thermal insulation.",
+"Дому нужна теплоизоляция.",
+"Uyga issiqlik izolyatsiyasi kerak."
+]
+]
+]
+},
+"4205": {
+"d": [
+"A place or state in which one is safe from danger.",
+"Место или положение, где человек защищён от опасности.",
+"Inson xavfdan omonda boʻladigan joy yoki holat."
+],
+"s": [
+[
+"صَارَ الْأَطْفَالُ فِي مَأْمَنٍ مِنَ الْخَطَرِ.",
+[
+"The children became safe from danger.",
+"Дети оказались в безопасности.",
+"Bolalar xavfdan omonda boʻldi."
+]
+],
+[
+"بَحَثَ الطَّائِرُ عَنْ مَأْمَنٍ مِنَ الْمَطَرِ.",
+[
+"The bird looked for shelter from the rain.",
+"Птица искала укрытие от дождя.",
+"Qush yomgʻirdan panoh joy qidirdi."
+]
+]
+]
+},
+"4207": {
+"d": [
+"Washing the whole body with water to regain ritual purity.",
+"Омовение всего тела водой для восстановления ритуальной чистоты.",
+"Poklanish uchun butun badanni suv bilan yuvish."
+],
+"s": [
+[
+"يُسْتَحَبُّ الْغُسْلُ يَوْمَ الْجُمُعَةِ.",
+[
+"A full bath is recommended on Friday.",
+"В пятницу желательно совершить полное омовение.",
+"Juma kuni gʻusl qilish mustahabdir."
+]
+],
+[
+"تَعَلَّمَ الْفَتَى أَحْكَامَ الْغُسْلِ.",
+[
+"The boy learned the rules of ghusl.",
+"Юноша изучил правила гусля.",
+"Yigitcha gʻusl hukmlarini oʻrgandi."
+]
+]
+],
+"n": [
+"Do not confuse it with غَسْل, ordinary washing of things.",
+"Не путайте с غَسْل, обычным мытьём предметов.",
+"Uni narsalarni oddiy yuvishni bildiruvchi غَسْل bilan adashtirmang."
+]
+},
+"4209": {
+"d": [
+"To seize by force what belongs to others; also to force someone sexually.",
+"Силой захватывать чужое; также принуждать кого-либо к половому акту.",
+"Birovning haqqini zoʻrlik bilan tortib olmoq; shuningdek nomusiga tajovuz qilmoq."
+],
+"s": [
+[
+"اِغْتَصَبَ الظَّالِمُ أَرْضَ الْفَلَّاحِ.",
+[
+"The oppressor seized the farmer's land.",
+"Притеснитель захватил землю крестьянина.",
+"Zolim dehqonning yerini tortib oldi."
+]
+],
+[
+"لَا يَحِلُّ لِأَحَدٍ أَنْ يَغْتَصِبَ حَقَّ غَيْرِهِ.",
+[
+"No one is allowed to usurp another's right.",
+"Никому не дозволено присваивать чужое право.",
+"Hech kimga birovning haqqini tortib olish halol emas."
+]
+]
+]
+},
+"4210": {
+"d": [
+"Using a word figuratively because of a likeness; also borrowing something.",
+"Употребление слова в переносном смысле по сходству; также взятие взаймы.",
+"Oʻxshashlik asosida soʻzni koʻchma maʼnoda ishlatish; shuningdek vaqtincha olib turish."
+],
+"s": [
+[
+"شَرَحَ الْمُعَلِّمُ مَعْنَى الِاسْتِعَارَةِ.",
+[
+"The teacher explained the meaning of metaphor.",
+"Учитель объяснил, что такое метафора.",
+"Ustoz istioraning maʼnosini tushuntirdi."
+]
+],
+[
+"اِسْتِعَارَةُ الْكُتُبِ مِنَ الْمَكْتَبَةِ مَجَّانِيَّةٌ.",
+[
+"Borrowing books from the library is free.",
+"Брать книги в библиотеке можно бесплатно.",
+"Kutubxonadan kitob olib turish bepul."
+]
+]
+]
+},
+"4211": {
+"d": [
+"A part that grows out from a main one, such as a tree branch or a branch office.",
+"Часть, отходящая от основной, например ветвь дерева или филиал.",
+"Asosiy qismdan ajralib chiqqan boʻlak, masalan daraxt shoxi yoki filial."
+],
+"s": [
+[
+"فَتَحَ الْمَصْرِفُ فَرْعًا جَدِيدًا.",
+[
+"The bank opened a new branch.",
+"Банк открыл новый филиал.",
+"Bank yangi filial ochdi."
+]
+],
+[
+"وَقَفَ الْعُصْفُورُ عَلَى أَحَدِ فُرُوعِ الشَّجَرَةِ.",
+[
+"The sparrow perched on one of the tree's branches.",
+"Воробей сел на одну из веток дерева.",
+"Chumchuq daraxt shoxlaridan biriga qoʻndi."
+]
+]
+]
+},
+"4212": {
+"d": [
+"The care of something entrusted to a person, who is answerable for it.",
+"Забота о вверенной человеку вещи, за которую он отвечает.",
+"Insonga ishonib topshirilgan va u javobgar boʻlgan narsaning masʼuliyati."
+],
+"s": [
+[
+"الْمِفْتَاحُ فِي عُهْدَةِ الْحَارِسِ.",
+[
+"The key is in the guard's charge.",
+"За ключ отвечает охранник.",
+"Kalit qorovulning zimmasida."
+]
+],
+[
+"تَرَكْتُ الْأَمَانَةَ فِي عُهْدَتِكَ.",
+[
+"I left the deposit in your care.",
+"Я оставил доверенную мне вещь на твоё попечение.",
+"Omonatni sening zimmangga qoldirdim."
+]
+]
+]
+},
+"4213": {
+"d": [
+"To follow one thing with another, or to make something come after.",
+"Добавлять вслед за одним другое, делать так, чтобы оно следовало.",
+"Bir ishdan keyin darhol boshqasini qilmoq, ketidan qoʻshmoq."
+],
+"s": [
+[
+"أَتْبَعَ الرَّجُلُ الْقَوْلَ بِالْعَمَلِ.",
+[
+"The man followed his words with action.",
+"Мужчина подкрепил слова делом.",
+"U kishi soʻzining ketidan amal qildi."
+]
+],
+[
+"أُتْبِعُ السَّيِّئَةَ بِالْحَسَنَةِ دَائِمًا.",
+[
+"I always follow a bad deed with a good one.",
+"Я всегда вслед за дурным поступком совершаю добрый.",
+"Men yomon ishning ketidan doim yaxshi ish qilaman."
+]
+]
+]
+},
+"4215": {
+"d": [
+"A tall plant with a wooden trunk and branches.",
+"Высокое растение с деревянистым стволом и ветвями.",
+"Yogʻoch tanali va shoxli baland oʻsimlik."
+],
+"s": [
+[
+"جَلَسْنَا تَحْتَ شَجَرَةٍ كَبِيرَةٍ.",
+[
+"We sat under a big tree.",
+"Мы сидели под большим деревом.",
+"Katta daraxt tagida oʻtirdik."
+]
+],
+[
+"سَقَى خَالِدٌ أَشْجَارَ الْحَدِيقَةِ.",
+[
+"Khalid watered the garden trees.",
+"Халид полил деревья в саду.",
+"Xolid bogʻdagi daraxtlarni sugʻordi."
+]
+]
+]
+},
+"4216": {
+"d": [
+"Trees as a kind or group, spoken of collectively.",
+"Деревья как вид или совокупность, в собирательном смысле.",
+"Daraxtlar tur yoki jami sifatida, toʻplovchi maʼnoda."
+],
+"s": [
+[
+"يَكْثُرُ الشَّجَرُ قُرْبَ النَّهْرِ.",
+[
+"Trees are plentiful near the river.",
+"Возле реки много деревьев.",
+"Daryo yaqinida daraxt koʻp."
+]
+],
+[
+"زَرَعَ أَهْلُ الْقَرْيَةِ أَشْجَارًا مُثْمِرَةً.",
+[
+"The villagers planted fruit trees.",
+"Жители деревни посадили плодовые деревья.",
+"Qishloq ahli mevali daraxtlar ekdi."
+]
+]
+],
+"n": [
+"A collective noun; one tree is شَجَرَة.",
+"Собирательное имя; одно дерево называется شَجَرَة.",
+"Toʻplovchi ot; bitta daraxt شَجَرَة deyiladi."
+]
+},
+"4217": {
+"d": [
+"Either of the two soft sides of the face below the eyes.",
+"Каждая из двух мягких боковых частей лица под глазами.",
+"Yuzning koʻz ostidagi ikki yumshoq tomonidan biri."
+],
+"s": [
+[
+"قَبَّلَتِ الْأُمُّ خَدَّ طِفْلِهَا.",
+[
+"The mother kissed her child's cheek.",
+"Мать поцеловала ребёнка в щёку.",
+"Ona bolasining yuzidan oʻpdi."
+]
+],
+[
+"اِحْمَرَّتْ خُدُودُ الْأَطْفَالِ مِنَ الْبَرْدِ.",
+[
+"The children's cheeks turned red from the cold.",
+"Щёки детей покраснели от холода.",
+"Bolalarning yonoqlari sovuqdan qizardi."
+]
+]
+]
+},
+"x116": {
+"d": [
+"Preparing someone with skills, or restoring their ability after illness or injury.",
+"Подготовка человека с нужными навыками или восстановление после болезни и травмы.",
+"Kishini koʻnikmalar bilan tayyorlash yoki kasallik va jarohatdan keyin tiklash."
+],
+"s": [
+[
+"يَحْتَاجُ الْمُصَابُ إِلَى تَأْهِيلٍ طَوِيلٍ.",
+[
+"The injured person needs long rehabilitation.",
+"Пострадавшему нужна долгая реабилитация.",
+"Jarohatlangan kishiga uzoq reabilitatsiya kerak."
+]
+],
+[
+"نَظَّمَتِ الْمَدْرَسَةُ دَوْرَةً لِتَأْهِيلِ الْمُعَلِّمِينَ.",
+[
+"The school organised a teacher training course.",
+"Школа организовала курс подготовки учителей.",
+"Maktab oʻqituvchilarni tayyorlash kursini tashkil qildi."
+]
+]
+]
+},
+"4218": {
+"d": [
+"Words or actions that give someone courage and support.",
+"Слова или поступки, придающие человеку смелость и поддержку.",
+"Kishiga dalda va quvvat beradigan soʻz yoki harakatlar."
+],
+"s": [
+[
+"يَحْتَاجُ الْمُتَعَلِّمُ إِلَى التَّشْجِيعِ.",
+[
+"A learner needs encouragement.",
+"Учащемуся нужно поощрение.",
+"Oʻrganuvchi ragʻbatlantirishga muhtoj."
+]
+],
+[
+"شُكْرًا عَلَى تَشْجِيعِكَ الدَّائِمِ.",
+[
+"Thank you for your constant support.",
+"Спасибо за твою постоянную поддержку.",
+"Doimiy daldang uchun rahmat."
+]
+]
+]
+},
+"4219": {
+"d": [
+"A hard hat that protects the head from blows.",
+"Твёрдый головной убор, защищающий голову от ударов.",
+"Boshni zarbalardan himoya qiladigan qattiq bosh kiyim."
+],
+"s": [
+[
+"يَلْبَسُ الْعَامِلُ خُوذَةً عَلَى رَأْسِهِ.",
+[
+"The worker wears a helmet on his head.",
+"Рабочий носит на голове каску.",
+"Ishchi boshiga kaska kiyadi."
+]
+],
+[
+"وَزَّعَ الْمُدِيرُ الْخُوَذَ عَلَى الْعُمَّالِ.",
+[
+"The manager handed out helmets to the workers.",
+"Начальник раздал рабочим каски.",
+"Rahbar ishchilarga kaskalar tarqatdi."
+]
+]
+]
+},
+"4220": {
+"d": [
+"To receive someone or something gladly; it is followed by بِـ.",
+"Радостно принимать кого-либо или что-либо; употребляется с предлогом بِـ.",
+"Kimnidir yoki biror narsani xursandlik bilan qabul qilmoq; بِـ predlogi bilan keladi."
+],
+"s": [
+[
+"رَحَّبَ أَهْلُ الْبَيْتِ بِالضُّيُوفِ.",
+[
+"The household welcomed the guests.",
+"Хозяева дома радушно встретили гостей.",
+"Xonadon ahli mehmonlarni xush kutib oldi."
+]
+],
+[
+"نُرَحِّبُ بِأَيِّ سُؤَالٍ مِنْكُمْ.",
+[
+"We welcome any question from you.",
+"Мы рады любому вашему вопросу.",
+"Sizlardan har qanday savolni mamnuniyat bilan kutamiz."
+]
+]
+]
+},
+"4222": {
+"d": [
+"A large round container for liquids; also a unit for measuring oil.",
+"Большой круглый сосуд для жидкостей; также мера объёма нефти.",
+"Suyuqlik uchun katta dumaloq idish; shuningdek neft oʻlchov birligi."
+],
+"s": [
+[
+"مَلَأَ الْفَلَّاحُ الْبِرْمِيلَ بِالْمَاءِ.",
+[
+"The farmer filled the barrel with water.",
+"Крестьянин наполнил бочку водой.",
+"Dehqon bochkani suvga toʻldirdi."
+]
+],
+[
+"اِرْتَفَعَ إِنْتَاجُ النَّفْطِ مِلْيُونَ بِرْمِيلٍ.",
+[
+"Oil production rose by a million barrels.",
+"Добыча нефти выросла на миллион баррелей.",
+"Neft qazib olish bir million barrelga oshdi."
+]
+]
+]
+},
+"4223": {
+"d": [
+"The far edges of the sky; also the range of future possibilities.",
+"Дальние края неба; также открывающиеся возможности на будущее.",
+"Osmonning uzoq chekkalari; shuningdek kelajakdagi imkoniyatlar doirasi."
+],
+"s": [
+[
+"يَفْتَحُ الْعِلْمُ آفَاقًا جَدِيدَةً.",
+[
+"Knowledge opens new horizons.",
+"Знание открывает новые горизонты.",
+"Ilm yangi ufqlar ochadi."
+]
+],
+[
+"اِنْتَشَرَ نُورُ الْفَجْرِ فِي الْآفَاقِ.",
+[
+"The light of dawn spread across the horizons.",
+"Свет зари разлился по горизонту.",
+"Tong nuri ufqlarga yoyildi."
+]
+]
+],
+"n": [
+"It is the plural of أُفُق (horizon).",
+"Это множественное число от أُفُق (горизонт).",
+"Bu أُفُق (ufq) soʻzining koʻpligi."
+]
+},
+"4224": {
+"d": [
+"Full of mercy and kindness toward others.",
+"Полный милосердия и доброты к другим.",
+"Boshqalarga rahm-shafqat va mehribonlik bilan toʻla."
+],
+"s": [
+[
+"كَانَ الْأَبُ رَحِيمًا بِأَوْلَادِهِ.",
+[
+"The father was merciful to his children.",
+"Отец был милосерден к своим детям.",
+"Ota farzandlariga mehribon edi."
+]
+],
+[
+"الْمُؤْمِنُونَ رُحَمَاءُ فِيمَا بَيْنَهُمْ.",
+[
+"Believers are compassionate among themselves.",
+"Верующие милостивы друг к другу.",
+"Moʻminlar oʻzaro rahmlidirlar."
+]
+]
+]
+},
+"4228": {
+"d": [
+"To reach a full state with nothing missing.",
+"Достигать полноты, когда ничего не недостаёт.",
+"Hech kami qolmay toʻliq holatga yetmoq."
+],
+"s": [
+[
+"اِكْتَمَلَ بِنَاءُ الْمَسْجِدِ.",
+[
+"The building of the mosque was completed.",
+"Строительство мечети завершилось.",
+"Masjid qurilishi yakunlandi."
+]
+],
+[
+"يَكْتَمِلُ الْقَمَرُ فِي وَسَطِ الشَّهْرِ.",
+[
+"The moon becomes full in mid-month.",
+"Луна становится полной в середине месяца.",
+"Oy qamariy oyning oʻrtasida toʻladi."
+]
+]
+]
+},
+"4229": {
+"d": [
+"The system of a country's money and trade; also careful, moderate spending.",
+"Система хозяйства и торговли страны; также бережливое расходование.",
+"Mamlakatning pul va savdo tizimi; shuningdek tejab sarflash."
+],
+"s": [
+[
+"تَعْتَمِدُ الْقَرْيَةُ فِي اقْتِصَادِهَا عَلَى الزِّرَاعَةِ.",
+[
+"The village depends on farming for its economy.",
+"Экономика деревни опирается на земледелие.",
+"Qishloq iqtisodiyoti dehqonchilikka tayanadi."
+]
+],
+[
+"الِاقْتِصَادُ فِي الْمَاءِ وَاجِبٌ.",
+[
+"Saving water is a duty.",
+"Экономить воду необходимо.",
+"Suvni tejash shart."
+]
+]
+]
+},
+"4230": {
+"d": [
+"An abandoned baby of unknown parents that someone finds.",
+"Брошенный младенец неизвестных родителей, которого кто-то нашёл.",
+"Ota-onasi nomaʼlum, tashlab ketilgan va topib olingan chaqaloq."
+],
+"s": [
+[
+"وَجَدَ الرَّجُلُ لَقِيطًا عِنْدَ الْبَابِ.",
+[
+"The man found a foundling at the door.",
+"Мужчина нашёл подкидыша у двери.",
+"U kishi eshik oldida tashlandiq chaqaloq topdi."
+]
+],
+[
+"تَرْعَى هٰذِهِ الدَّارُ اللُّقَطَاءَ وَالْأَيْتَامَ.",
+[
+"This home cares for foundlings and orphans.",
+"Этот приют заботится о найдёнышах и сиротах.",
+"Bu uy tashlandiq bolalar va yetimlarga qaraydi."
+]
+]
+],
+"n": [
+"As an insult the word is very offensive; neutral speech prefers other wording.",
+"Как ругательство слово очень оскорбительно; в нейтральной речи его избегают.",
+"Haqorat sifatida bu soʻz juda ogʻir; betaraf nutqda boshqa ibora afzal."
+]
+},
+"4231": {
+"d": [
+"To talk about a matter together, exchanging opinions.",
+"Вместе разговаривать о каком-либо вопросе, обмениваясь мнениями.",
+"Bir masalani birgalikda fikr almashib gaplashmoq."
+],
+"s": [
+[
+"تَنَاقَشَ الطُّلَّابُ فِي مَوْضُوعِ الدَّرْسِ.",
+[
+"The students discussed the topic of the lesson.",
+"Ученики обсудили тему урока.",
+"Talabalar dars mavzusini muhokama qilishdi."
+]
+],
+[
+"نَحْنُ نَتَنَاقَشُ بِهُدُوءٍ وَأَدَبٍ.",
+[
+"We debate calmly and politely.",
+"Мы дискутируем спокойно и вежливо.",
+"Biz xotirjam va odob bilan bahslashamiz."
+]
+]
+]
+},
+"4233": {
+"d": [
+"The amount of medicine taken at one time; also a mouthful of drink.",
+"Количество лекарства на один приём; также один глоток напитка.",
+"Bir martada ichiladigan dori miqdori; shuningdek bir qultum ichimlik."
+],
+"s": [
+[
+"خُذْ جُرْعَةً وَاحِدَةً مِنَ الدَّوَاءِ صَبَاحًا.",
+[
+"Take one dose of the medicine in the morning.",
+"Принимай одну дозу лекарства утром.",
+"Dorining bir dozasini ertalab iching."
+]
+],
+[
+"شَرِبَ الْمُسَافِرُ الْمَاءَ عَلَى جُرَعٍ.",
+[
+"The traveller drank the water in sips.",
+"Путник пил воду маленькими глотками.",
+"Yoʻlovchi suvni qultumlab ichdi."
+]
+]
+]
+},
+"4234": {
+"d": [
+"Being free of guilt; also an official certificate, such as for an invention.",
+"Отсутствие вины; также официальное свидетельство, например патент на изобретение.",
+"Aybsiz boʻlish; shuningdek rasmiy guvohnoma, masalan ixtiro patenti."
+],
+"s": [
+[
+"أَثْبَتَ الْمُحَامِي بَرَاءَةَ الرَّجُلِ.",
+[
+"The lawyer proved the man's innocence.",
+"Адвокат доказал невиновность мужчины.",
+"Advokat kishining aybsizligini isbotladi."
+]
+],
+[
+"حَصَلَ الْمُهَنْدِسُ عَلَى بَرَاءَةِ اخْتِرَاعٍ.",
+[
+"The engineer obtained a patent for an invention.",
+"Инженер получил патент на изобретение.",
+"Muhandis ixtiro uchun patent oldi."
+]
+]
+]
+},
+"x141": {
+"d": [
+"A person who tricks others in order to get their money.",
+"Человек, обманывающий других, чтобы получить их деньги.",
+"Pulini olish uchun odamlarni aldaydigan kishi."
+],
+"s": [
+[
+"خَدَعَ الْمُحْتَالُ التَّاجِرَ وَأَخَذَ مَالَهُ.",
+[
+"The swindler deceived the merchant and took his money.",
+"Мошенник обманул торговца и забрал его деньги.",
+"Firibgar savdogarni aldab, pulini oldi."
+]
+],
+[
+"اِحْذَرْ مِنَ الْمُحْتَالِينَ عَلَى الْهَاتِفِ.",
+[
+"Beware of swindlers on the phone.",
+"Остерегайся телефонных мошенников.",
+"Telefondagi firibgarlardan ehtiyot boʻl."
+]
+]
+]
+},
+"4235": {
+"d": [
+"Very keen and careful about something; it can also mean greedy.",
+"Очень старательно заботящийся о чём-либо; может означать и «жадный».",
+"Biror narsaga juda intiluvchan va eʼtiborli; ochkoʻz maʼnosini ham bildiradi."
+],
+"s": [
+[
+"أَنَا حَرِيصٌ عَلَى صَلَاةِ الْجَمَاعَةِ.",
+[
+"I am keen on praying in congregation.",
+"Я стараюсь не пропускать коллективную молитву.",
+"Men jamoat namoziga intilaman."
+]
+],
+[
+"الْمُعَلِّمُونَ حَرِيصُونَ عَلَى نَجَاحِ طُلَّابِهِمْ.",
+[
+"Teachers are keen on their students' success.",
+"Учителя искренне стремятся к успеху учеников.",
+"Ustozlar talabalarining muvaffaqiyati uchun jonkuyar."
+]
+]
+],
+"n": [
+"It takes the preposition عَلَى before the thing desired.",
+"То, к чему стремятся, вводится предлогом عَلَى.",
+"Intilinadigan narsa عَلَى predlogi bilan keladi."
+]
+},
+"4236": {
+"d": [
+"Having less than is needed, or a becoming smaller in amount.",
+"Недостаток нужного количества или уменьшение чего-либо.",
+"Keragidan kam boʻlish yoki miqdorning kamayishi."
+],
+"s": [
+[
+"تُعَانِي الْمِنْطَقَةُ مِنْ نَقْصِ الْمَاءِ.",
+[
+"The region suffers from a water shortage.",
+"Район страдает от нехватки воды.",
+"Hudud suv taqchilligidan qiynalmoqda."
+]
+],
+[
+"لَاحَظَ الطَّبِيبُ نَقْصًا فِي وَزْنِ الطِّفْلِ.",
+[
+"The doctor noticed a decrease in the child's weight.",
+"Врач заметил снижение веса ребёнка.",
+"Shifokor bolaning vazni kamayganini sezdi."
+]
+]
+]
+},
+"4238": {
+"d": [
+"To move along on the belly or knees; of an army, to advance slowly.",
+"Двигаться на животе или коленях; о войске: медленно наступать.",
+"Qorni yoki tizzasi bilan sudralib yurmoq; qoʻshin haqida: asta bostirib bormoq."
+],
+"s": [
+[
+"زَحَفَ الطِّفْلُ نَحْوَ أُمِّهِ.",
+[
+"The baby crawled toward his mother.",
+"Малыш пополз к матери.",
+"Chaqaloq onasi tomon emakladi."
+]
+],
+[
+"تَزْحَفُ الرِّمَالُ عَلَى الْأَرَاضِي الزِّرَاعِيَّةِ.",
+[
+"Sand is creeping over the farmland.",
+"Пески наползают на сельскохозяйственные земли.",
+"Qumlar ekin yerlariga bostirib kelmoqda."
+]
+]
+]
+},
+"4240": {
+"d": [
+"To understand something fully; also to have room for people or things.",
+"Полностью понимать и усваивать; также вмещать людей или предметы.",
+"Biror narsani toʻla oʻzlashtirmoq; shuningdek odam yoki narsalarni sigʻdirmoq."
+],
+"s": [
+[
+"اِسْتَوْعَبَ الطَّالِبُ الدَّرْسَ كُلَّهُ.",
+[
+"The student grasped the whole lesson.",
+"Ученик усвоил весь урок.",
+"Talaba butun darsni oʻzlashtirdi."
+]
+],
+[
+"يَسْتَوْعِبُ الْمَسْجِدُ أَلْفَ مُصَلٍّ.",
+[
+"The mosque holds a thousand worshippers.",
+"Мечеть вмещает тысячу молящихся.",
+"Masjidga ming namozxon sigʻadi."
+]
+]
+]
+},
+"4241": {
+"d": [
+"The Turkic people, especially those of Turkey, spoken of as a whole.",
+"Тюркский народ, особенно жители Турции, в собирательном смысле.",
+"Turkiy xalq, ayniqsa Turkiya aholisi, jami sifatida."
+],
+"s": [
+[
+"اِشْتَهَرَ التُّرْكُ بِصِنَاعَةِ السَّجَّادِ.",
+[
+"The Turks became famous for carpet making.",
+"Турки прославились изготовлением ковров.",
+"Turklar gilamdoʻzlik bilan mashhur boʻlgan."
+]
+],
+[
+"دَرَسْنَا تَارِيخَ الْأَتْرَاكِ.",
+[
+"We studied the history of the Turks.",
+"Мы изучали историю турок.",
+"Turklar tarixini oʻrgandik."
+]
+]
+]
+},
+"4242": {
+"d": [
+"The care and raising of a small child; also legal custody or a nursery.",
+"Уход за маленьким ребёнком и его воспитание; также опека или ясли.",
+"Kichik bolani parvarishlash va tarbiyalash; shuningdek vasiylik yoki bogʻcha."
+],
+"s": [
+[
+"تَذْهَبُ الطِّفْلَةُ إِلَى دَارِ الْحَضَانَةِ.",
+[
+"The little girl goes to the nursery.",
+"Девочка ходит в ясли.",
+"Qizaloq bolalar bogʻchasiga boradi."
+]
+],
+[
+"حَكَمَ الْقَاضِي لِلْأُمِّ بِحَضَانَةِ الْوَلَدِ.",
+[
+"The judge granted the mother custody of the boy.",
+"Судья присудил матери опеку над мальчиком.",
+"Qozi bolaning vasiyligini onaga berdi."
+]
+]
+]
+},
+"4243": {
+"d": [
+"A baby while it is still developing inside its mother's womb.",
+"Ребёнок, пока он развивается в утробе матери.",
+"Ona qornida rivojlanayotgan homila."
+],
+"s": [
+[
+"يَنْمُو الْجَنِينُ فِي بَطْنِ أُمِّهِ.",
+[
+"The foetus grows in its mother's womb.",
+"Плод растёт в утробе матери.",
+"Homila ona qornida oʻsadi."
+]
+],
+[
+"دَرَسَ الطَّبِيبُ مَرَاحِلَ نُمُوِّ الْأَجِنَّةِ.",
+[
+"The doctor studied the stages of embryo development.",
+"Врач изучил стадии развития эмбрионов.",
+"Shifokor homilalarning rivojlanish bosqichlarini oʻrgandi."
+]
+]
+]
+},
+"4244": {
+"d": [
+"To take something down the throat into the stomach, often whole.",
+"Отправлять что-либо через горло в желудок, часто целиком.",
+"Biror narsani tomoqdan oshqozonga, koʻpincha butunligicha, oʻtkazmoq."
+],
+"s": [
+[
+"اِبْتَلَعَ الْمَرِيضُ الدَّوَاءَ مَعَ الْمَاءِ.",
+[
+"The patient swallowed the medicine with water.",
+"Больной проглотил лекарство с водой.",
+"Bemor dorini suv bilan yutdi."
+]
+],
+[
+"يَبْتَلِعُ الْبَحْرُ الرِّمَالَ شَيْئًا فَشَيْئًا.",
+[
+"The sea swallows the sand little by little.",
+"Море понемногу поглощает песок.",
+"Dengiz qumni asta-sekin yutib bormoqda."
+]
+]
+]
+},
+"4245": {
+"d": [
+"At that time or in that case; then.",
+"В тот момент или в таком случае; тогда.",
+"Oʻsha paytda yoki oʻsha holatda; shunda."
+],
+"s": [
+[
+"دَخَلَ الْمُعَلِّمُ، وَعِنْدَئِذٍ سَكَتَ الْجَمِيعُ.",
+[
+"The teacher came in, and then everyone fell silent.",
+"Вошёл учитель, и тогда все замолчали.",
+"Ustoz kirdi va oʻshanda hamma jim boʻldi."
+]
+],
+[
+"اِجْتَهِدْ، وَعِنْدَئِذٍ تَنْجَحُ.",
+[
+"Work hard, and then you will succeed.",
+"Старайся, и тогда ты преуспеешь.",
+"Harakat qil, shunda muvaffaqiyat qozonasan."
+]
+]
+]
+},
+"4246": {
+"d": [
+"Asking a knowledgeable person for advice before deciding.",
+"Обращение за советом к знающему человеку перед принятием решения.",
+"Qaror qabul qilishdan oldin bilimli kishidan maslahat soʻrash."
+],
+"s": [
+[
+"طَلَبْتُ اسْتِشَارَةً مِنَ الطَّبِيبِ.",
+[
+"I asked the doctor for a consultation.",
+"Я обратился к врачу за консультацией.",
+"Shifokordan maslahat soʻradim."
+]
+],
+[
+"يُقَدِّمُ الْمَرْكَزُ اسْتِشَارَاتٍ مَجَّانِيَّةً.",
+[
+"The centre offers free consultations.",
+"Центр предоставляет бесплатные консультации.",
+"Markaz bepul maslahatlar beradi."
+]
+]
+]
+},
+"4247": {
+"d": [
+"A family tie between people by blood.",
+"Кровная семейная связь между людьми.",
+"Odamlar oʻrtasidagi qon-qarindoshlik aloqasi."
+],
+"s": [
+[
+"بَيْنَنَا وَبَيْنَهُمْ قَرَابَةٌ قَرِيبَةٌ.",
+[
+"There is a close kinship between us and them.",
+"Между нами и ними близкое родство.",
+"Biz bilan ular orasida yaqin qarindoshlik bor."
+]
+],
+[
+"لَا تَمْنَعُ الْقَرَابَةُ مِنْ قَوْلِ الْحَقِّ.",
+[
+"Kinship does not prevent telling the truth.",
+"Родство не мешает говорить правду.",
+"Qarindoshlik haqni aytishga toʻsiq boʻlmaydi."
+]
+]
+],
+"n": [
+"قَرَابَةَ before a number also means about or nearly.",
+"قَرَابَةَ перед числом означает также «около», «почти».",
+"Son oldidan kelgan قَرَابَةَ «qariyb» maʼnosini ham bildiradi."
+]
+},
+"4248": {
+"d": [
+"To pass the tongue over something in order to taste or clean it.",
+"Проводить по чему-либо языком, чтобы попробовать или очистить.",
+"Tatib koʻrish yoki tozalash uchun biror narsa ustidan til yuritmoq."
+],
+"s": [
+[
+"لَعِقَ الطِّفْلُ الْعَسَلَ مِنَ الْمِلْعَقَةِ.",
+[
+"The child licked the honey off the spoon.",
+"Ребёнок слизал мёд с ложки.",
+"Bola qoshiqdagi asalni yaladi."
+]
+],
+[
+"تَلْعَقُ الْقِطَّةُ صِغَارَهَا.",
+[
+"The cat licks her kittens.",
+"Кошка облизывает своих котят.",
+"Mushuk bolalarini yalaydi."
+]
+]
+]
+},
+"4249": {
+"d": [
+"Following after someone to catch them, or taking legal action against them.",
+"Погоня за кем-либо, чтобы поймать, или судебное преследование.",
+"Kimnidir tutish uchun ortidan quvish yoki qonuniy taʼqib qilish."
+],
+"s": [
+[
+"بَعْدَ مُلَاحَقَةٍ طَوِيلَةٍ قَبَضُوا عَلَى اللِّصِّ.",
+[
+"After a long chase they caught the thief.",
+"После долгой погони вора поймали.",
+"Uzoq taʼqibdan keyin oʻgʻrini qoʻlga olishdi."
+]
+],
+[
+"يَخَافُ الْمُجْرِمُ الْمُلَاحَقَاتِ الْقَانُونِيَّةَ.",
+[
+"The criminal fears legal prosecution.",
+"Преступник боится судебного преследования.",
+"Jinoyatchi qonuniy taʼqiblardan qoʻrqadi."
+]
+]
+]
+},
+"4251": {
+"d": [
+"A very large country in the north of North America.",
+"Очень большая страна на севере Северной Америки.",
+"Shimoliy Amerikaning shimolidagi juda katta mamlakat."
+],
+"s": [
+[
+"يَدْرُسُ أَخِي فِي كَنَدَا.",
+[
+"My brother studies in Canada.",
+"Мой брат учится в Канаде.",
+"Akam Kanadada oʻqiydi."
+]
+],
+[
+"كَنَدَا بِلَادٌ وَاسِعَةٌ وَبَارِدَةٌ.",
+[
+"Canada is a vast and cold country.",
+"Канада – это обширная и холодная страна.",
+"Kanada keng va sovuq mamlakat."
+]
+]
+]
+},
+"4252": {
+"d": [
+"The ninth month of the Western calendar, coming after August.",
+"Девятый месяц григорианского календаря, следующий за августом.",
+"Milodiy taqvimning avgustdan keyin keladigan toʻqqizinchi oyi."
+],
+"s": [
+[
+"تَبْدَأُ الدِّرَاسَةُ فِي سِبْتِمْبِرَ.",
+[
+"Classes begin in September.",
+"Занятия начинаются в сентябре.",
+"Oʻqish sentabrda boshlanadi."
+]
+],
+[
+"شَهْرُ سِبْتِمْبِرَ مُعْتَدِلٌ وَجَمِيلٌ.",
+[
+"September is mild and pleasant.",
+"Сентябрь мягкий и приятный.",
+"Sentabr oyi moʻtadil va yoqimli."
+]
+]
+]
+},
+"4253": {
+"d": [
+"More fitting or deserving; bil-ahra means or rather, all the more so.",
+"Более подходящий или достойный; «биль-ахра» значит «точнее», «тем более».",
+"Loyiqroq yoki munosibroq; «bil-ahro» esa «toʻgʻrirogʻi», «ayniqsa» demakdir."
+],
+"s": [
+[
+"أَنْتَ أَحْرَى بِالِاعْتِذَارِ مِنِّي.",
+[
+"It is more fitting for you to apologise than me.",
+"Тебе скорее подобает извиниться, чем мне.",
+"Uzr soʻrash mendan koʻra senga loyiqroq."
+]
+],
+[
+"لَا يَكْفِي هٰذَا الْمَالُ شَخْصًا، وَبِالْأَحْرَى أُسْرَةً.",
+[
+"This money is not enough for one person, let alone a family.",
+"Этих денег не хватит и одному, тем более семье.",
+"Bu pul bir kishiga yetmaydi, oilaga-ku mutlaqo yetmaydi."
+]
+]
+]
+}
+}

@@ -1,0 +1,1 @@
+QTR[103]=["Asr bilan qasam.","Albatta, inson xusrondadir.","Illo, iymon keltirganlar va solih amallar qilganlar, bir-birlarini haq yoʻlga chaqirganlar va bir-birlarini sabrga chaqirganlar (undoq emasdir)."];

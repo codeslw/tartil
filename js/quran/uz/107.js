@@ -1,0 +1,1 @@
+QTR[107]=["Oxirat(jazosi)ni yolgʻonga chiqaruvchini koʻrdingmi?","U, yetimni qoʻpollik bilan haydaydir.","Va miskinlarga taom berishga qiziqtirmaydir.","Bir «namozxonlar»ga vayl boʻlsinki.","Ular namozlarini unutuvchilardir.","Undoq kishilar riyo qiladiganlardir.","Va maaʼuunni man qiladiganlardir."];

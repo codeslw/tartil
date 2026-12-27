@@ -1,0 +1,1 @@
+QTR[106]=["Qurayshning lozim tutishi uchun!","Ularning qish va yoz safarlarini lozim tutishi uchun!","Bas, ular mana shu Baytning Robbiga ibodat qilsinlar.","U ularni ochlikdan toʻq qilgan, xavfdan omon qilgandir."];

@@ -1,0 +1,1 @@
+QTR[1]=["Mehribon va rahmli Allohning nomi bilan boshlayman.","Hamd olamlarning Robbi — Allohgadir.","U Rohman va Rohiymdir.","Jazo-mukofot kunining Egasidir.","Faqat Sengagina ibodat qilamiz va faqat Sendangina yordam soʻraymiz.","Bizni toʻgʻri yoʻlga hidoyat qilgin.","Oʻzing neʼmat berganlarning yoʻliga. Gʻazabga qolganlarnikiga ham emas, adashganlarnikiga ham emas."];

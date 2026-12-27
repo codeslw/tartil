@@ -1,0 +1,1 @@
+QTR[112]=["Say, \"He is Allāh, [who is] One,","Allāh, the Eternal Refuge.","He neither begets nor is born,","Nor is there to Him any equivalent.\""];

@@ -1,0 +1,1 @@
+QTR[102]=["«Kimniki koʻp» sizni mashgʻul qildi.","To qabrlarni ziyorat qilguningizcha.","Yoʻq! Sizlar tezda bilasiz.","Yana yoʻq! Sizlar tezda bilasiz.","Yoʻq! Agar Siz aniq ilm ila bilganingizda edi.","Albatta, jahannamni koʻrasiz.","Va yana, albatta, uni ishonch koʻzi bilan koʻrasiz.","Soʻngra, oʻsha kunda, albatta, berilgan neʼmatlardan soʻralasiz."];

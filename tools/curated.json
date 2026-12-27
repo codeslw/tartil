@@ -1,0 +1,119 @@
+{
+"ra_heavy": [
+ ["1:2","رب","Ra with fatha → heavy"],
+ ["2:5","ربهم","Ra with fatha and shadda → heavy"],
+ ["108:2","وانحر","Stopping on ra after a fatha → heavy"],
+ ["105:1","ربك","Ra with fatha → heavy"],
+ ["54:1","القمر","Stopping on ra after a fatha → heavy"],
+ ["89:28","ارجعي","Kasra of the connecting hamza is temporary → ra stays heavy"],
+ ["103:2","خسر","Stopping: sakin ra after damma → heavy"],
+ ["103:1","والعصر","Stopping: sakin, the sakin sad before it, then fatha → heavy"]
+],
+"ra_light": [
+ ["2:22","رزقا","Ra with kasra → light"],
+ ["79:17","فرعون","Sakin ra after an original kasra → light"],
+ ["54:11","منهمر","Stopping on ra after kasra → light"],
+ ["106:2","رحلة","Ra with kasra → light"],
+ ["2:20","قدير","Stopping: ra after a yaa sakinah → light"]
+],
+"ra_heavy_isti": [
+ ["78:21","مرصادا","After kasra, but a heavy sad follows in the same word → heavy"],
+ ["6:7","قرطاس","A heavy ta follows → heavy"],
+ ["9:122","فرقة","A heavy qaf follows → heavy"]
+],
+"ra_both": [
+ ["26:63","فرق","Both allowed: the qaf that follows carries a kasra"],
+ ["12:99","مصر","Both allowed when stopping; heavy preferred"],
+ ["34:12","القطر","Both allowed when stopping; light preferred"],
+ ["89:4","يسر","Both allowed when stopping; light preferred"]
+],
+"allah_heavy": [
+ ["112:1","الله احد","After a fatha → heavy"],
+ ["8:32","اللهم","After a damma → heavy"],
+ ["110:1","نصر الله","After a damma → heavy"],
+ ["2:255","الله لا","Starting with the Name → heavy"]
+],
+"allah_light": [
+ ["1:1","بسم الله","After a kasra → light"],
+ ["1:2","لله","After a kasra → light"],
+ ["110:2","دين الله","After a kasra → light"]
+],
+"lam_verb": [
+ ["37:18","قل نعم","Lam of a verb: said clearly"],
+ ["113:1","قل اعوذ","Lam of a verb: said clearly"],
+ ["23:118","وقل رب","Exception: merges into ra"],
+ ["4:158","بل رفعه","Lam of a particle merging into ra"],
+ ["83:14","كلا بل","Exception: sakt on bal, so no merging"]
+],
+"mithlayn": [
+ ["2:16","ربحت تجرتهم","ta into ta"],
+ ["21:87","اذ ذهب","dhal into dhal"],
+ ["5:61","وقد دخلوا","dal into dal"],
+ ["2:60","اضرب بعصاك","ba into ba"],
+ ["18:78","تستطع عليه","ayn into ayn"],
+ ["4:78","يدرككم","kaf into kaf inside one word"]
+],
+"jinsayn": [
+ ["2:256","قد تبين","dal into ta"],
+ ["7:189","اثقلت دعوا","ta into dal"],
+ ["3:72","وقالت طائفة","ta into Ta"],
+ ["5:28","بسطت","Ta into ta, incomplete: keep the heaviness of Ta without bouncing it"],
+ ["43:39","اذ ظلمتم","dhal into Dha"],
+ ["7:176","يلهث ذلك","tha into dhal"],
+ ["11:42","اركب معنا","ba into mim, with ghunnah"]
+],
+"qaribayn": [
+ ["23:118","وقل رب","lam into ra"],
+ ["4:158","بل رفعه","lam into ra"],
+ ["77:20","نخلقكم","qaf into kaf (complete merging is preferred)"]
+],
+"istiadha": [
+ ["16:98","قرات القرءان فاستعذ بالله","The command to seek refuge before reciting"],
+ ["1:1","بسم الله الرحمن الرحيم","The basmala"]
+],
+"tartil": [
+ ["73:4","ورتل القرءان ترتيلا","\"And recite the Quran with measured recitation\""]
+],
+"heavy": [
+ ["1:7","الضالين","Dad: heavy"],
+ ["1:6","الصرط","Sad, ra and Ta: heavy"],
+ ["113:2","خلق","Kha and qaf heavy, lam light"],
+ ["89:14","لبالمرصاد","Ra and sad heavy inside a light word"],
+ ["2:238","الصلوت","Sad heavy, lam light"]
+],
+"sifat_safir": [["114:4","الوسواس","Sin: whistle"],["112:2","الصمد","Sad: heavy whistle"],["99:1","زلزلت","Zay: voiced whistle"]],
+"sifat_tafashshi": [["91:1","والشمس","Shin spreads through the mouth"]],
+"sifat_lin": [["106:4","خوف","Soft waw"],["106:3","البيت","Soft yaa"]],
+"sifat_istitala": [["1:7","المغضوب","Dad stretches along the side of the tongue"]],
+"sifat_takrir": [["105:1","ربك","Ra: one light tap, never a rolled rrrr"]],
+"sifat_inhiraf": [["112:3","يلد","Lam: sound bends to the sides"]],
+"sifat_hams": [["114:4","الخناس","Breath flows on the sin and kha"],["93:2","سجى","Sin whispered, jim voiced"]],
+"sifat_shidda": [["111:5","مسد","Dal: sound is cut off (strong)"],["96:1","اقرا","Qaf strong; hamza strong"]],
+"wasl": [
+ ["1:6","اهدنا","Start: ihdina (kasra): the third letter of the verb has kasra"],
+ ["96:1","اقرا","Start: iqra' (kasra): third letter has fatha"],
+ ["96:3","اقرا وربك","Start: iqra' (kasra)"],
+ ["16:125","ادع","Start: ud'u (damma): third letter has damma"],
+ ["112:2","الله الصمد","Al- always starts with fatha"],
+ ["2:5","المفلحون","Joined: the hamza disappears"]
+],
+"qat": [
+ ["108:1","انا اعطينك","Written with أ / إ: always pronounced"],
+ ["1:5","اياك","Always pronounced, starting or joining"]
+],
+"waqf_tam": [["2:5","المفلحون","End of the description of believers: a complete stop"],["1:4","الدين","Praise is complete; a new address begins"]],
+"waqf_kafi": [["2:6","تنذرهم","Grammar is complete; meaning continues"],["2:3","ينفقون","Complete sentence, same topic goes on"]],
+"waqf_hasan": [["1:2","الحمد لله","Good to stop, but 'Lord of the worlds' depends on what came before: at mid-ayah, go back"]],
+"waqf_qabih": [["4:43","تقربوا ٱلصلوة","Never stop here: it reverses the meaning"],["107:4","فويل للمصلين","End of an ayah (allowed by sunnah) but continue: the next ayat explain who"]],
+"madd_tamkin": [["4:86","حييتم","Kasra-shadda yaa followed by a sakin yaa"],["83:18","عليين","Keep both yaas, stretch the second 2 counts"]],
+"sp_imala": [["11:41","مجرىها","Imala: tilt the fatha toward kasra: majr-ey-haa"]],
+"sp_tasheel": [["41:44","ءاعجمي","Tasheel: the second hamza is softened, between hamza and alif"]],
+"sp_ishmam": [["12:11","تامنا","Ishmam: round the lips silently during the ghunnah (or rawm)"]],
+"sp_sakt": [["18:1","عوجا","Sakt on 'iwaja before 'qayyiman'"],["36:52","مرقدنا هذا","Sakt on marqadina"],["75:27","من راق","Sakt on man, so no idgham"],["83:14","بل ران","Sakt on bal, so no idgham"]],
+"sp_sin": [["2:245","ويبصط","Written with sad, read with SIN"],["7:69","بصطة","Written with sad, read with SIN"],["52:37","المصيطرون","Both sin and sad allowed (sad better known)"],["88:22","بمصيطر","Read with SAD"]],
+"sp_naql": [["49:11","الاسم","Start as 'lism' or 'alism': the hamza's kasra moves to the lam"]],
+"sp_duf": [["30:54","ضعف","Du'f or da'f: both allowed (all three times in this ayah)"]],
+"sp_ataan": [["27:36","ءاتىن","When stopping: with or without the yaa (aataan / aataanee)"]],
+"sp_alifat": [["18:38","لكنا","Alif said only when stopping"],["33:10","الظنونا","Alif said only when stopping"],["76:4","سلسلا","Joining: no alif. Stopping: with alif or a sakin lam"],["76:15","قواريرا","Alif said only when stopping"]],
+"muqattaat": [["2:1","الم","Alif (no madd) · Laaam (6) · Meeem (6)"],["19:1","كهيعص","Kaf 6 · Ha 2 · Ya 2 · 'Ayn 4 or 6 · Sad 6"],["36:1","يس","Ya 2 · Siiin 6 (izhar before the next word)"],["50:1","ق","Qaaaf: 6"],["20:1","طه","Ta 2 · Ha 2"],["40:1","حم","Ha 2 · Miiim 6"]]
+}

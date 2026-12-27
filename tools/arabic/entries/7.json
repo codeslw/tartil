@@ -1,0 +1,2772 @@
+{
+"768": {
+"d": [
+"To say yes to a proposal or request, or to share the same opinion as someone.",
+"Отвечать согласием на предложение или просьбу либо разделять чьё-то мнение.",
+"Taklif yoki iltimosga rozilik bildirmoq yoki birovning fikriga qoʻshilmoq."
+],
+"s": [
+[
+"وَافَقَ الْمُدِيرُ عَلَى طَلَبِي.",
+[
+"The manager approved my request.",
+"Директор одобрил мою просьбу.",
+"Direktor iltimosimni maʼqulladi."
+]
+],
+[
+"هَلْ تُوَافِقُونَ عَلَى هَذِهِ الْفِكْرَةِ؟",
+[
+"Do you all agree with this idea?",
+"Вы согласны с этой идеей?",
+"Bu fikrga rozimisizlar?"
+]
+]
+],
+"n": [
+"The thing approved takes عَلَى; the person you agree with is a direct object: أُوَافِقُكَ (I agree with you).",
+"То, что одобряют, вводится через عَلَى, а человек стоит прямым дополнением: أُوَافِقُكَ (я с тобой согласен).",
+"Maʼqullangan narsa عَلَى bilan keladi, shaxs esa vositasiz toʻldiruvchi boʻladi: أُوَافِقُكَ (fikringga qoʻshilaman)."
+]
+},
+"769": {
+"d": [
+"Describes a person who does not tell the truth, or news and claims that are untrue.",
+"Так говорят о человеке, который говорит неправду, а также о неверных словах и известиях.",
+"Rost gapirmaydigan odam yoki haqiqatga toʻgʻri kelmaydigan xabar va gap haqida aytiladi."
+],
+"s": [
+[
+"هَذَا الْخَبَرُ كَاذِبٌ.",
+[
+"This news is false.",
+"Эта новость ложная.",
+"Bu xabar yolgʻon."
+]
+],
+[
+"لَا يُصَدِّقُ النَّاسُ الرَّجُلَ الْكَاذِبَ.",
+[
+"People do not believe a lying man.",
+"Люди не верят лживому человеку.",
+"Odamlar yolgʻonchi kishiga ishonmaydi."
+]
+]
+]
+},
+"770": {
+"d": [
+"To hold something and take it from place to place, in the hands, arms or on the back.",
+"Держать что-то в руках или на спине и перемещать с одного места на другое.",
+"Biror narsani qoʻlda yoki yelkada ushlab, bir joydan boshqa joyga olib bormoq."
+],
+"s": [
+[
+"حَمَلَ أَخِي الْحَقِيبَةَ الثَّقِيلَةَ.",
+[
+"My brother carried the heavy bag.",
+"Мой брат нёс тяжёлую сумку.",
+"Akam ogʻir sumkani koʻtardi."
+]
+],
+[
+"تَحْمِلُ الْأُمُّ طِفْلَهَا بَيْنَ ذِرَاعَيْهَا.",
+[
+"The mother is carrying her child in her arms.",
+"Мать держит ребёнка на руках.",
+"Ona bolasini qoʻlida koʻtarib turibdi."
+]
+]
+],
+"n": [
+"The same verb also means to be pregnant: حَمَلَتِ الْمَرْأَةُ (the woman became pregnant).",
+"Этот же глагол значит «забеременеть»: حَمَلَتِ الْمَرْأَةُ (женщина забеременела).",
+"Bu feʼl homilador boʻlmoq maʼnosida ham keladi: حَمَلَتِ الْمَرْأَةُ (ayol homilador boʻldi)."
+]
+},
+"772": {
+"d": [
+"To stop sleeping and become awake, usually in the morning.",
+"Переставать спать, пробуждаться, обычно утром.",
+"Uyqudan turmoq, koʻzini ochib hushyor holatga kelmoq, odatda ertalab."
+],
+"s": [
+[
+"اِسْتَيْقَظْتُ مُبَكِّرًا هَذَا الصَّبَاحَ.",
+[
+"I woke up early this morning.",
+"Сегодня утром я проснулся рано.",
+"Bugun ertalab erta uygʻondim."
+]
+],
+[
+"يَسْتَيْقِظُ أَبِي قَبْلَ الْفَجْرِ كُلَّ يَوْمٍ.",
+[
+"My father wakes up before dawn every day.",
+"Мой отец каждый день просыпается до рассвета.",
+"Otam har kuni tong otmasdan uygʻonadi."
+]
+]
+],
+"n": [
+"It means to wake up yourself; to wake another person is أَيْقَظَ.",
+"Значит «проснуться самому»; «разбудить кого-то» будет أَيْقَظَ.",
+"Oʻzi uygʻonish maʼnosida; boshqani uygʻotish uchun أَيْقَظَ ishlatiladi."
+]
+},
+"773": {
+"d": [
+"To get something that is sent, given or taught to you, such as a letter, news or treatment.",
+"Получать то, что присылают, дают или преподают: письмо, известие, лечение, знания.",
+"Yuborilgan, berilgan yoki oʻrgatilgan narsani, masalan, xat, xabar yoki davoni olmoq."
+],
+"s": [
+[
+"تَلَقَّيْتُ رِسَالَةً مِنْ صَدِيقِي.",
+[
+"I received a letter from my friend.",
+"Я получил письмо от друга.",
+"Doʻstimdan xat oldim."
+]
+],
+[
+"يَتَلَقَّى الْمَرِيضُ الْعِلَاجَ فِي الْمُسْتَشْفَى.",
+[
+"The patient is receiving treatment in the hospital.",
+"Больной получает лечение в больнице.",
+"Bemor kasalxonada davolanmoqda."
+]
+]
+]
+},
+"774": {
+"d": [
+"To offer or present something to someone, or to introduce a person, a work or a programme.",
+"Предлагать или вручать что-то кому-то, а также представлять человека, работу или передачу.",
+"Kimgadir biror narsa taklif qilmoq yoki bermoq, shuningdek odam yoki ishni tanishtirmoq."
+],
+"s": [
+[
+"قَدَّمَتْ لَنَا الْجَدَّةُ الشَّايَ وَالتَّمْرَ.",
+[
+"Grandmother offered us tea and dates.",
+"Бабушка угостила нас чаем и финиками.",
+"Buvimiz bizga choy va xurmo tortdi."
+]
+],
+[
+"سَيُقَدِّمُ الطَّالِبُ مَشْرُوعَهُ غَدًا.",
+[
+"The student will present his project tomorrow.",
+"Студент представит свой проект завтра.",
+"Talaba loyihasini ertaga taqdim etadi."
+]
+]
+],
+"n": [
+"Do not confuse it with form I قَدِمَ (to arrive).",
+"Не путайте с глаголом I породы قَدِمَ (прибывать).",
+"Uni I bobdagi قَدِمَ (yetib kelmoq) bilan adashtirmang."
+]
+},
+"775": {
+"d": [
+"A shop where goods are sold; more generally, the place or position of something.",
+"Магазин, где продают товары; в более общем смысле место или положение чего-либо.",
+"Mol sotiladigan doʻkon; kengroq maʼnoda biror narsaning joyi yoki oʻrni."
+],
+"s": [
+[
+"فَتَحَ عَمِّي مَحَلًّا لِبَيْعِ الْأَحْذِيَةِ.",
+[
+"My uncle opened a shoe shop.",
+"Мой дядя открыл магазин обуви.",
+"Amakim poyabzal doʻkoni ochdi."
+]
+],
+[
+"تُغْلَقُ الْمَحَلَّاتُ فِي السَّاعَةِ الْعَاشِرَةِ.",
+[
+"The shops close at ten o'clock.",
+"Магазины закрываются в десять часов.",
+"Doʻkonlar soat oʻnda yopiladi."
+]
+]
+]
+},
+"776": {
+"d": [
+"Describes a good and pious person; also something that is fit or valid for a purpose.",
+"Так говорят о добром и благочестивом человеке, а также о том, что пригодно или действительно.",
+"Yaxshi va taqvodor inson haqida; shuningdek biror ishga yaroqli yoki kuchda boʻlgan narsa haqida."
+],
+"s": [
+[
+"كَانَ جَدِّي رَجُلًا صَالِحًا.",
+[
+"My grandfather was a righteous man.",
+"Мой дедушка был праведным человеком.",
+"Bobom solih inson edi."
+]
+],
+[
+"هَذَا الْمَاءُ غَيْرُ صَالِحٍ لِلشُّرْبِ.",
+[
+"This water is not fit for drinking.",
+"Эта вода непригодна для питья.",
+"Bu suv ichishga yaroqsiz."
+]
+]
+],
+"n": [
+"In the sense of fit or suitable it is followed by لِـ.",
+"В значении «пригодный» после него ставится لِـ.",
+"Yaroqli maʼnosida undan keyin لِـ keladi."
+]
+},
+"777": {
+"d": [
+"To think of someone or something as being a certain thing or having a certain quality.",
+"Считать кого-то или что-то кем-либо, чем-либо или каким-либо.",
+"Kimnidir yoki nimanidir maʼlum bir narsa yoki sifatga ega deb bilmoq."
+],
+"s": [
+[
+"أَعْتَبِرُكَ أَخًا لِي.",
+[
+"I consider you a brother.",
+"Я считаю тебя своим братом.",
+"Seni oʻzimga aka-uka deb bilaman."
+]
+],
+[
+"اِعْتَبَرَ الْمُعَلِّمُ الْجَوَابَ صَحِيحًا.",
+[
+"The teacher considered the answer correct.",
+"Учитель счёл ответ правильным.",
+"Oʻqituvchi javobni toʻgʻri deb hisobladi."
+]
+]
+],
+"n": [
+"It takes two objects, both in the accusative, with no word for \"as\".",
+"Требует двух дополнений, оба в винительном падеже, без слова «как».",
+"Ikkita toʻldiruvchi oladi, ikkalasi ham nasb holatida boʻladi."
+]
+},
+"778": {
+"d": [
+"Easy to understand or do, or plain and without luxury or decoration.",
+"Лёгкий для понимания или выполнения, а также скромный, без роскоши и украшений.",
+"Tushunish yoki bajarish oson boʻlgan, shuningdek dabdabasiz va bezaksiz."
+],
+"s": [
+[
+"هَذَا السُّؤَالُ بَسِيطٌ جِدًّا.",
+[
+"This question is very simple.",
+"Этот вопрос очень простой.",
+"Bu savol juda oddiy."
+]
+],
+[
+"نَعِيشُ حَيَاةً بَسِيطَةً فِي الْقَرْيَةِ.",
+[
+"We live a simple life in the village.",
+"Мы живём простой жизнью в деревне.",
+"Biz qishloqda oddiy hayot kechiramiz."
+]
+]
+]
+},
+"779": {
+"d": [
+"A person who accompanies you on a journey, in work or in life; a comrade.",
+"Тот, кто сопровождает вас в пути, в работе или в жизни; товарищ.",
+"Safarda, ishda yoki hayotda sizga yoʻldosh boʻladigan odam, oʻrtoq."
+],
+"s": [
+[
+"كَانَ خَالِدٌ رَفِيقِي فِي السَّفَرِ.",
+[
+"Khalid was my companion on the journey.",
+"Халид был моим спутником в поездке.",
+"Xolid safarda hamrohim edi."
+]
+],
+[
+"لَعِبَ الْوَلَدُ مَعَ رِفَاقِهِ فِي الْحَدِيقَةِ.",
+[
+"The boy played with his friends in the park.",
+"Мальчик играл с товарищами в парке.",
+"Bola oʻrtoqlari bilan bogʻda oʻynadi."
+]
+]
+]
+},
+"x77": {
+"d": [
+"Shows that something happens in the course of an event; a noun in the genitive follows it.",
+"Показывает, что нечто происходит в ходе события; после него стоит имя в родительном падеже.",
+"Bir ish boshqa voqea davomida yuz berishini bildiradi; undan keyin qaratqich kelishigidagi ot keladi."
+],
+"s": [
+[
+"لَا تَتَكَلَّمْ أَثْنَاءَ الدَّرْسِ.",
+[
+"Do not talk during the lesson.",
+"Не разговаривай во время урока.",
+"Dars paytida gapirma."
+]
+],
+[
+"قَابَلْتُ صَدِيقِي فِي أَثْنَاءِ الرِّحْلَةِ.",
+[
+"I met my friend during the trip.",
+"Я встретил друга во время поездки.",
+"Sayohat davomida doʻstimni uchratdim."
+]
+]
+],
+"n": [
+"Both أَثْنَاءَ and فِي أَثْنَاءِ are used; a noun follows, not a verb.",
+"Употребляются и أَثْنَاءَ, и فِي أَثْنَاءِ; дальше следует имя, а не глагол.",
+"أَثْنَاءَ ham, فِي أَثْنَاءِ ham ishlatiladi; undan keyin feʼl emas, ot keladi."
+]
+},
+"780": {
+"d": [
+"A person who shares a business, a task or a property with someone else.",
+"Человек, который вместе с другим ведёт дело, выполняет работу или владеет имуществом.",
+"Boshqa odam bilan birga biznes, ish yoki mulkka egalik qiladigan kishi."
+],
+"s": [
+[
+"مُحَمَّدٌ شَرِيكِي فِي الْعَمَلِ.",
+[
+"Muhammad is my business partner.",
+"Мухаммад – мой партнёр по работе.",
+"Muhammad ishda mening sherigim."
+]
+],
+[
+"اِجْتَمَعَ الشُّرَكَاءُ فِي مَكْتَبِ الشَّرِكَةِ.",
+[
+"The partners met in the company's office.",
+"Партнёры собрались в офисе компании.",
+"Sheriklar kompaniya idorasida yigʻilishdi."
+]
+]
+]
+},
+"781": {
+"d": [
+"The organised body of soldiers that defends a country, especially on land.",
+"Организованные вооружённые силы, которые защищают страну, особенно на суше.",
+"Mamlakatni, ayniqsa quruqlikda himoya qiladigan uyushgan askarlar kuchi."
+],
+"s": [
+[
+"خَدَمَ أَخِي فِي الْجَيْشِ سَنَتَيْنِ.",
+[
+"My brother served in the army for two years.",
+"Мой брат служил в армии два года.",
+"Akam armiyada ikki yil xizmat qildi."
+]
+],
+[
+"تَحْمِي الْجُيُوشُ حُدُودَ بِلَادِهَا.",
+[
+"Armies protect the borders of their countries.",
+"Армии охраняют границы своих стран.",
+"Qoʻshinlar oʻz yurtlarining chegaralarini himoya qiladi."
+]
+]
+]
+},
+"782": {
+"d": [
+"Said of a person whose opinion or action is correct and justified.",
+"Говорится о человеке, чьё мнение или поступок верны и обоснованны.",
+"Fikri yoki ishi toʻgʻri va asosli boʻlgan odam haqida aytiladi."
+],
+"s": [
+[
+"أَنْتَ مُحِقٌّ فِي هَذَا الْأَمْرِ.",
+[
+"You are right about this matter.",
+"Ты прав в этом деле.",
+"Bu masalada sen haqsan."
+]
+],
+[
+"كَانَتْ أُمِّي مُحِقَّةً دَائِمًا.",
+[
+"My mother was always right.",
+"Моя мама всегда была права.",
+"Onam har doim haq edi."
+]
+]
+],
+"n": [
+"Use it for people; a correct answer or statement is صَحِيح.",
+"Употребляется о людях; о верном ответе или утверждении говорят صَحِيح.",
+"Odamlarga nisbatan ishlatiladi; toʻgʻri javob yoki gap uchun صَحِيح deyiladi."
+]
+},
+"783": {
+"d": [
+"To put words on paper or a screen, or to compose a letter, book or article.",
+"Наносить слова на бумагу или экран, а также сочинять письмо, книгу или статью.",
+"Soʻzlarni qogʻozga yoki ekranga tushirmoq, shuningdek xat, kitob yoki maqola yaratmoq."
+],
+"s": [
+[
+"كَتَبْتُ رِسَالَةً إِلَى جَدَّتِي.",
+[
+"I wrote a letter to my grandmother.",
+"Я написал письмо бабушке.",
+"Buvimga xat yozdim."
+]
+],
+[
+"اُكْتُبِ اسْمَكَ هُنَا مِنْ فَضْلِكَ.",
+[
+"Write your name here, please.",
+"Напиши здесь своё имя, пожалуйста.",
+"Iltimos, ismingni shu yerga yoz."
+]
+]
+]
+},
+"784": {
+"d": [
+"The person or party who puts their signature on a document, contract or agreement.",
+"Человек или сторона, которые ставят свою подпись под документом, договором или соглашением.",
+"Hujjat, shartnoma yoki kelishuvga oʻz imzosini qoʻygan shaxs yoki tomon."
+],
+"s": [
+[
+"اِسْمُ الْمُوَقِّعِ فِي أَسْفَلِ الْوَثِيقَةِ.",
+[
+"The signatory's name is at the bottom of the document.",
+"Имя подписавшего указано внизу документа.",
+"Imzo chekuvchining ismi hujjatning pastida."
+]
+],
+[
+"اِتَّفَقَ الْمُوَقِّعُونَ عَلَى شُرُوطِ الْعَقْدِ.",
+[
+"The signatories agreed on the terms of the contract.",
+"Подписавшие стороны согласовали условия договора.",
+"Imzo chekuvchilar shartnoma shartlariga kelishdilar."
+]
+]
+],
+"n": [
+"Without vowels it looks like the much more common مَوْقِع (site, location, website).",
+"Без огласовок совпадает с гораздо более частым словом مَوْقِع (место, сайт).",
+"Harakatsiz yozuvda ancha koʻp uchraydigan مَوْقِع (joy, sayt) soʻzi bilan bir xil koʻrinadi."
+]
+},
+"785": {
+"d": [
+"The act of counting numbers; also a bank or online account, or the bill you pay.",
+"Действие с числами, подсчёт; также счёт в банке, учётная запись или счёт к оплате.",
+"Sonlar bilan hisoblash; shuningdek bankdagi yoki internetdagi hisob hamda toʻlanadigan hisob."
+],
+"s": [
+[
+"أَخِي مَاهِرٌ فِي الْحِسَابِ.",
+[
+"My brother is good at arithmetic.",
+"Мой брат хорошо считает.",
+"Ukam hisob-kitobga usta."
+]
+],
+[
+"فَتَحْتُ حِسَابًا فِي الْبَنْكِ.",
+[
+"I opened an account at the bank.",
+"Я открыл счёт в банке.",
+"Bankda hisob ochdim."
+]
+]
+],
+"n": [
+"In religious usage يَوْمُ الْحِسَابِ is the Day of Reckoning.",
+"В религиозной речи يَوْمُ الْحِسَابِ означает «День расчёта», Судный день.",
+"Diniy matnlarda يَوْمُ الْحِسَابِ hisob-kitob kuni, yaʼni qiyomatni bildiradi."
+]
+},
+"787": {
+"d": [
+"Coming or happening after the expected time, or far on in the day or night.",
+"Приходящий или происходящий позже ожидаемого времени, а также поздний по часу.",
+"Kutilgan vaqtdan keyin kelgan yoki boʻlgan; shuningdek kunning kech payti haqida."
+],
+"s": [
+[
+"وَصَلَ الْقِطَارُ مُتَأَخِّرًا.",
+[
+"The train arrived late.",
+"Поезд прибыл с опозданием.",
+"Poyezd kechikib keldi."
+]
+],
+[
+"نَامَتِ الْبِنْتُ فِي سَاعَةٍ مُتَأَخِّرَةٍ.",
+[
+"The girl went to sleep at a late hour.",
+"Девочка уснула в поздний час.",
+"Qiz juda kech uxladi."
+]
+]
+]
+},
+"790": {
+"d": [
+"Belonging to or concerning one particular person, not the public or a group.",
+"Принадлежащий одному человеку или касающийся только его, а не всех.",
+"Hammaga emas, faqat bir kishiga tegishli yoki unga aloqador boʻlgan."
+],
+"s": [
+[
+"هَذَا رَأْيِي الشَّخْصِيُّ.",
+[
+"This is my personal opinion.",
+"Это моё личное мнение.",
+"Bu mening shaxsiy fikrim."
+]
+],
+[
+"لَا تَسْأَلْهُ أَسْئِلَةً شَخْصِيَّةً.",
+[
+"Do not ask him personal questions.",
+"Не задавай ему личных вопросов.",
+"Unga shaxsiy savollar berma."
+]
+]
+],
+"n": [
+"The feminine شَخْصِيَّة is also a noun: personality, character.",
+"Форма женского рода شَخْصِيَّة бывает и существительным: личность, персонаж.",
+"Muannas shakli شَخْصِيَّة ot ham boʻladi: shaxsiyat, qahramon."
+]
+},
+"791": {
+"d": [
+"Shows that something is at the back of another thing; a genitive noun or suffix pronoun follows.",
+"Указывает на положение позади чего-либо; далее следует имя в родительном падеже или слитное местоимение.",
+"Biror narsaning orqa tomonida ekanini bildiradi; undan keyin qaratqich kelishigidagi ot yoki olmosh keladi."
+],
+"s": [
+[
+"اِخْتَبَأَ الْقِطُّ خَلْفَ الْبَابِ.",
+[
+"The cat hid behind the door.",
+"Кот спрятался за дверью.",
+"Mushuk eshik orqasiga yashirindi."
+]
+],
+[
+"جَلَسَتْ مَرْيَمُ خَلْفِي فِي الصَّفِّ.",
+[
+"Maryam sat behind me in class.",
+"Марьям сидела позади меня в классе.",
+"Maryam sinfda mening orqamda oʻtirdi."
+]
+]
+]
+},
+"793": {
+"d": [
+"What the eye sees as red, blue, green and so on; the shade of a thing.",
+"То, что глаз видит как красное, синее, зелёное и так далее; окраска предмета.",
+"Koʻzga qizil, koʻk, yashil va hokazo boʻlib koʻrinadigan xususiyat; narsaning tusi."
+],
+"s": [
+[
+"مَا لَوْنُ سَيَّارَتِكَ؟",
+[
+"What colour is your car?",
+"Какого цвета твоя машина?",
+"Mashinangning rangi qanaqa?"
+]
+],
+[
+"أُحِبُّ أَلْوَانَ الزُّهُورِ فِي الرَّبِيعِ.",
+[
+"I love the colours of the flowers in spring.",
+"Я люблю краски цветов весной.",
+"Bahorda gullarning ranglarini yaxshi koʻraman."
+]
+]
+]
+},
+"794": {
+"d": [
+"Likely to cause harm, injury or serious problems.",
+"Такой, который может причинить вред, травму или серьёзные неприятности.",
+"Zarar, jarohat yoki jiddiy muammo keltirib chiqarishi mumkin boʻlgan."
+],
+"s": [
+[
+"هَذَا الطَّرِيقُ خَطِرٌ فِي اللَّيْلِ.",
+[
+"This road is dangerous at night.",
+"Эта дорога опасна ночью.",
+"Bu yoʻl kechasi xavfli."
+]
+],
+[
+"السِّبَاحَةُ هُنَا خَطِرَةٌ عَلَى الْأَطْفَالِ.",
+[
+"Swimming here is dangerous for children.",
+"Плавать здесь опасно для детей.",
+"Bu yerda suzish bolalar uchun xavfli."
+]
+]
+],
+"n": [
+"Compare the noun خَطَر (danger) and the adjective خَطِير (serious, grave).",
+"Сравните существительное خَطَر (опасность) и прилагательное خَطِير (серьёзный, тяжёлый).",
+"خَطَر (xavf) oti va خَطِير (jiddiy, ogʻir) sifati bilan solishtiring."
+]
+},
+"795": {
+"d": [
+"To be a member or part of a group, family, party or category.",
+"Быть членом или частью группы, семьи, партии или разряда.",
+"Biror guruh, oila, partiya yoki turkumning aʼzosi yoki qismi boʻlmoq."
+],
+"s": [
+[
+"يَنْتَمِي الْقِطُّ وَالْأَسَدُ إِلَى عَائِلَةٍ وَاحِدَةٍ.",
+[
+"The cat and the lion belong to one family.",
+"Кошка и лев принадлежат к одному семейству.",
+"Mushuk va sher bitta oilaga mansub."
+]
+],
+[
+"اِنْتَمَى جَدِّي إِلَى قَبِيلَةٍ كَبِيرَةٍ.",
+[
+"My grandfather belonged to a large tribe.",
+"Мой дед принадлежал к большому племени.",
+"Bobom katta qabilaga mansub edi."
+]
+]
+],
+"n": [
+"It is about membership; for owning things say هَذَا لِي (this belongs to me).",
+"Речь о членстве, а не о владении вещью: «это принадлежит мне» будет هَذَا لِي.",
+"Bu aʼzolik haqida; narsaga egalik uchun هَذَا لِي (bu meniki) deyiladi."
+]
+},
+"796": {
+"d": [
+"A set of steps thought out in advance in order to reach a goal.",
+"Заранее продуманный порядок действий для достижения цели.",
+"Maqsadga erishish uchun oldindan oʻylab qoʻyilgan ishlar tartibi."
+],
+"s": [
+[
+"عِنْدِي خُطَّةٌ جَيِّدَةٌ لِلْعُطْلَةِ.",
+[
+"I have a good plan for the holiday.",
+"У меня есть хороший план на каникулы.",
+"Taʼtil uchun yaxshi rejam bor."
+]
+],
+[
+"نَاقَشْنَا خُطَطَنَا لِلسَّنَةِ الْجَدِيدَةِ.",
+[
+"We discussed our plans for the new year.",
+"Мы обсудили наши планы на новый год.",
+"Yangi yil uchun rejalarimizni muhokama qildik."
+]
+]
+]
+},
+"798": {
+"d": [
+"Introduces what is given in exchange for something, or the place facing it; a genitive noun follows.",
+"Вводит то, что дают в обмен, или место напротив; далее следует имя в родительном падеже.",
+"Biror narsa evaziga berilganini yoki roʻparadagi joyni bildiradi; undan keyin qaratqich kelishigidagi ot keladi."
+],
+"s": [
+[
+"أَعْطَانِي الْبَائِعُ الْكِتَابَ مُقَابِلَ عَشَرَةِ دَنَانِيرَ.",
+[
+"The seller gave me the book for ten dinars.",
+"Продавец отдал мне книгу за десять динаров.",
+"Sotuvchi menga kitobni oʻn dinor evaziga berdi."
+]
+],
+[
+"يَقَعُ الْمَسْجِدُ مُقَابِلَ الْمَدْرَسَةِ.",
+[
+"The mosque is opposite the school.",
+"Мечеть находится напротив школы.",
+"Masjid maktabning qarshisida joylashgan."
+]
+]
+]
+},
+"799": {
+"d": [
+"To create an object from materials, by hand or in a factory.",
+"Создавать предмет из материалов вручную или на заводе.",
+"Materiallardan qoʻlda yoki zavodda biror buyum tayyorlamoq."
+],
+"s": [
+[
+"صَنَعَ النَّجَّارُ طَاوِلَةً جَمِيلَةً.",
+[
+"The carpenter made a beautiful table.",
+"Плотник сделал красивый стол.",
+"Duradgor chiroyli stol yasadi."
+]
+],
+[
+"تَصْنَعُ أُمِّي الْخُبْزَ فِي الْبَيْتِ.",
+[
+"My mother makes bread at home.",
+"Моя мама печёт хлеб дома.",
+"Onam uyda non yopadi."
+]
+]
+]
+},
+"800": {
+"d": [
+"To know or be aware of something; it is used mostly in negative sentences and questions.",
+"Знать о чём-то, быть осведомлённым; употребляется в основном в отрицаниях и вопросах.",
+"Biror narsadan xabardor boʻlmoq, bilmoq; asosan inkor va soʻroq gaplarda ishlatiladi."
+],
+"s": [
+[
+"لَا أَدْرِي أَيْنَ الْمِفْتَاحُ.",
+[
+"I do not know where the key is.",
+"Я не знаю, где ключ.",
+"Kalit qayerdaligini bilmayman."
+]
+],
+[
+"مَا دَرَى أَحَدٌ بِسَفَرِهِ.",
+[
+"No one knew about his journey.",
+"Никто не знал о его отъезде.",
+"Uning safaridan hech kim xabar topmadi."
+]
+]
+],
+"n": [
+"لَا أَدْرِي is a very common way to say \"I don't know\"; in other cases عَرَفَ or عَلِمَ is more usual.",
+"لَا أَدْرِي очень часто значит «не знаю»; в других случаях обычнее عَرَفَ или عَلِمَ.",
+"لَا أَدْرِي \"bilmayman\" maʼnosida juda koʻp ishlatiladi; boshqa hollarda عَرَفَ yoki عَلِمَ odatiyroq."
+]
+},
+"801": {
+"d": [
+"A strong word for a mean, dishonest person who treats others badly.",
+"Резкое слово о подлом, бесчестном человеке, который плохо поступает с другими.",
+"Boshqalarga yomonlik qiladigan past, vijdonsiz odam haqida aytiladigan keskin soʻz."
+],
+"s": [
+[
+"سَرَقَ ذَلِكَ الْوَغْدُ مَالَ الْفَقِيرِ.",
+[
+"That scoundrel stole the poor man's money.",
+"Тот негодяй украл деньги бедняка.",
+"Oʻsha yaramas kambagʻalning pulini oʻgʻirladi."
+]
+],
+[
+"اِبْتَعِدْ عَنْ هَؤُلَاءِ الْأَوْغَادِ.",
+[
+"Stay away from those scoundrels.",
+"Держись подальше от этих негодяев.",
+"Bu yaramaslardan uzoqroq yur."
+]
+]
+],
+"n": [
+"It is an insult, common in films and novels; learn to recognise it rather than use it.",
+"Это оскорбление, частое в фильмах и романах; его полезно узнавать, но не употреблять.",
+"Bu haqorat soʻzi, film va romanlarda koʻp uchraydi; uni tushunish kerak, lekin ishlatmagan maʼqul."
+]
+},
+"802": {
+"d": [
+"To travel or wander all through a place, going from one part to another.",
+"Ездить или ходить по какой-либо местности из конца в конец.",
+"Biror joyni boshdan oxirigacha aylanib, kezib chiqmoq."
+],
+"s": [
+[
+"جَابَ الرَّحَّالَةُ بِلَادًا كَثِيرَةً.",
+[
+"The traveller journeyed through many countries.",
+"Путешественник объездил много стран.",
+"Sayyoh koʻp yurtlarni kezib chiqdi."
+]
+],
+[
+"يَجُوبُ السُّيَّاحُ شَوَارِعَ الْمَدِينَةِ الْقَدِيمَةِ.",
+[
+"The tourists roam the streets of the old city.",
+"Туристы бродят по улицам старого города.",
+"Sayyohlar eski shahar koʻchalarini kezmoqda."
+]
+]
+],
+"n": [
+"In many dialects جَابَ (present يِجِيب) means \"to bring\", which is a different verb from this one.",
+"Во многих диалектах جَابَ (наст. вр. يِجِيب) значит «приносить»; это другой глагол.",
+"Koʻp lahjalarda جَابَ (hozirgi zamoni يِجِيب) \"olib kelmoq\" degani; u boshqa feʼl."
+]
+},
+"803": {
+"d": [
+"To look after a person, animal or thing and give it the attention it needs.",
+"Ухаживать за человеком, животным или вещью, уделяя им нужное внимание.",
+"Odam, hayvon yoki narsaga qarab, unga kerakli eʼtiborni bermoq."
+],
+"s": [
+[
+"اِعْتَنَتِ الْمُمَرِّضَةُ بِالْمَرِيضِ.",
+[
+"The nurse took care of the patient.",
+"Медсестра ухаживала за больным.",
+"Hamshira bemorga qaradi."
+]
+],
+[
+"يَعْتَنِي أَبِي بِالْحَدِيقَةِ كُلَّ صَبَاحٍ.",
+[
+"My father takes care of the garden every morning.",
+"Мой отец каждое утро ухаживает за садом.",
+"Otam har kuni ertalab bogʻga qaraydi."
+]
+]
+]
+},
+"804": {
+"d": [
+"The details of where someone lives or works; also the name of a book, article or film.",
+"Сведения о том, где кто-то живёт или работает; также название книги, статьи или фильма.",
+"Kimningdir yashash yoki ish joyi maʼlumoti; shuningdek kitob, maqola yoki filmning nomi."
+],
+"s": [
+[
+"أَعْطِنِي عُنْوَانَ بَيْتِكَ مِنْ فَضْلِكَ.",
+[
+"Give me your home address, please.",
+"Дай мне, пожалуйста, твой домашний адрес.",
+"Iltimos, uyingning manzilini ber."
+]
+],
+[
+"قَرَأْتُ عَنَاوِينَ الْأَخْبَارِ فِي الصَّبَاحِ.",
+[
+"I read the news headlines in the morning.",
+"Утром я прочитал заголовки новостей.",
+"Ertalab yangiliklar sarlavhalarini oʻqidim."
+]
+]
+]
+},
+"806": {
+"d": [
+"A large road vehicle used for transporting goods.",
+"Большая машина для перевозки грузов по дорогам.",
+"Yuk tashish uchun ishlatiladigan katta avtomobil."
+],
+"s": [
+[
+"تَنْقُلُ الشَّاحِنَةُ الْفَوَاكِهَ إِلَى السُّوقِ.",
+[
+"The truck transports fruit to the market.",
+"Грузовик везёт фрукты на рынок.",
+"Yuk mashinasi mevalarni bozorga tashiydi."
+]
+],
+[
+"تَمُرُّ شَاحِنَاتٌ كَثِيرَةٌ مِنْ هَذَا الطَّرِيقِ.",
+[
+"Many trucks pass along this road.",
+"По этой дороге проезжает много грузовиков.",
+"Bu yoʻldan koʻp yuk mashinalari oʻtadi."
+]
+]
+]
+},
+"807": {
+"d": [
+"A written or spoken account that gives information about an event, a study or some work.",
+"Письменное или устное сообщение со сведениями о событии, исследовании или работе.",
+"Voqea, tadqiqot yoki bajarilgan ish haqida yozma yoki ogʻzaki maʼlumot."
+],
+"s": [
+[
+"كَتَبَ الْمُوَظَّفُ تَقْرِيرًا عَنِ الْمَشْرُوعِ.",
+[
+"The employee wrote a report about the project.",
+"Сотрудник написал отчёт о проекте.",
+"Xodim loyiha haqida hisobot yozdi."
+]
+],
+[
+"يَقْرَأُ الْمُدِيرُ التَّقَارِيرَ كُلَّ أُسْبُوعٍ.",
+[
+"The manager reads the reports every week.",
+"Директор читает отчёты каждую неделю.",
+"Direktor har hafta hisobotlarni oʻqiydi."
+]
+]
+]
+},
+"808": {
+"d": [
+"Shows nearness in place or time, or possession; a genitive noun or suffix pronoun follows it.",
+"Указывает на близость по месту или времени либо на обладание; далее идёт имя в родительном падеже или местоимение.",
+"Joy yoki vaqt jihatidan yaqinlikni yoki egalikni bildiradi; undan keyin qaratqich kelishigidagi ot yoki olmosh keladi."
+],
+"s": [
+[
+"سَأَنْتَظِرُكَ عِنْدَ بَابِ الْمَسْجِدِ.",
+[
+"I will wait for you at the door of the mosque.",
+"Я буду ждать тебя у двери мечети.",
+"Seni masjid eshigi oldida kutaman."
+]
+],
+[
+"عِنْدِي أَخٌ وَأُخْتَانِ.",
+[
+"I have one brother and two sisters.",
+"У меня есть брат и две сестры.",
+"Mening bitta ukam va ikkita singlim bor."
+]
+]
+],
+"n": [
+"Arabic has no everyday verb \"to have\": say عِنْدِي, عِنْدَكَ, عِنْدَهُ (I, you, he has).",
+"В арабском обладание обычно выражают не глаголом, а так: عِنْدِي, عِنْدَكَ, عِنْدَهُ (у меня, у тебя, у него).",
+"Arabchada egalik odatda feʼl bilan emas, shunday ifodalanadi: عِنْدِي, عِنْدَكَ, عِنْدَهُ (menda, senda, unda bor)."
+]
+},
+"809": {
+"d": [
+"To come first in a game, contest or election, or to gain a prize or something desired.",
+"Занять первое место в игре, конкурсе или на выборах либо получить приз или желаемое.",
+"Oʻyin, tanlov yoki saylovda birinchi boʻlmoq yoki sovrin va istagan narsasiga erishmoq."
+],
+"s": [
+[
+"فَازَ فَرِيقُنَا فِي الْمُبَارَاةِ.",
+[
+"Our team won the match.",
+"Наша команда выиграла матч.",
+"Jamoamiz oʻyinda gʻalaba qozondi."
+]
+],
+[
+"مَنْ يَجْتَهِدْ يَفُزْ بِالْجَائِزَةِ.",
+[
+"Whoever works hard wins the prize.",
+"Кто старается, тот получает приз.",
+"Kim harakat qilsa, sovrinni yutadi."
+]
+]
+],
+"n": [
+"Win a match: فَازَ فِي; win a prize: فَازَ بِـ; beat an opponent: فَازَ عَلَى.",
+"Выиграть матч: فَازَ فِي; выиграть приз: فَازَ بِـ; победить соперника: فَازَ عَلَى.",
+"Oʻyinda yutmoq: فَازَ فِي; sovrin yutmoq: فَازَ بِـ; raqibni yengmoq: فَازَ عَلَى."
+]
+},
+"810": {
+"d": [
+"A very close and sincere friend whom one loves and trusts; a rather literary word.",
+"Очень близкий и искренний друг, которого любят и которому доверяют; слово скорее книжное.",
+"Yaxshi koʻriladigan va ishoniladigan juda yaqin, samimiy doʻst; koʻproq kitobiy soʻz."
+],
+"s": [
+[
+"هُوَ خَلِيلِي مُنْذُ الطُّفُولَةِ.",
+[
+"He has been my close friend since childhood.",
+"Он мой близкий друг с детства.",
+"U bolalikdan mening yaqin doʻstim."
+]
+],
+[
+"اِجْتَمَعَ الْأَخِلَّاءُ بَعْدَ سَنَوَاتٍ طَوِيلَةٍ.",
+[
+"The close friends met after many years.",
+"Близкие друзья встретились спустя долгие годы.",
+"Yaqin doʻstlar uzoq yillardan keyin yigʻilishdi."
+]
+]
+],
+"n": [
+"The Prophet Ibrahim is called خَلِيلُ اللهِ (the close friend of Allah); it is also a man's name.",
+"Пророка Ибрахима называют خَلِيلُ اللهِ (близкий друг Аллаха); это также мужское имя.",
+"Ibrohim paygʻambar خَلِيلُ اللهِ (Allohning doʻsti) deb ataladi; bu erkaklar ismi hamdir."
+]
+},
+"811": {
+"d": [
+"The view or stance someone takes, or a situation one is in; also a parking place or stop.",
+"Позиция человека по какому-то вопросу или ситуация; также стоянка или остановка.",
+"Kishining biror masaladagi nuqtai nazari yoki vaziyat; shuningdek mashina turar joyi yoki bekat."
+],
+"s": [
+[
+"مَا مَوْقِفُكَ مِنْ هَذِهِ الْمَسْأَلَةِ؟",
+[
+"What is your position on this issue?",
+"Какова твоя позиция по этому вопросу?",
+"Bu masalada sening munosabating qanday?"
+]
+],
+[
+"وَجَدْتُ مَوْقِفًا لِلسَّيَّارَةِ قُرْبَ السُّوقِ.",
+[
+"I found a parking space near the market.",
+"Я нашёл место для машины возле рынка.",
+"Bozor yaqinida mashina uchun joy topdim."
+]
+]
+]
+},
+"812": {
+"d": [
+"The act of fixing or stating something exactly, such as a date, a price or a cause.",
+"Точное установление или указание чего-либо: даты, цены, причины.",
+"Sana, narx yoki sabab kabi narsani aniq belgilash yoki koʻrsatish."
+],
+"s": [
+[
+"يَجِبُ تَحْدِيدُ مَوْعِدِ الِاجْتِمَاعِ.",
+[
+"The date of the meeting must be set.",
+"Нужно определить время собрания.",
+"Yigʻilish vaqtini belgilash kerak."
+]
+],
+[
+"لَا أَعْرِفُ السَّبَبَ بِالتَّحْدِيدِ.",
+[
+"I do not know the reason exactly.",
+"Я точно не знаю причину.",
+"Sababini aniq bilmayman."
+]
+]
+],
+"n": [
+"بِالتَّحْدِيدِ is a set phrase: exactly, specifically.",
+"بِالتَّحْدِيدِ является устойчивым выражением: точно, именно.",
+"بِالتَّحْدِيدِ turgʻun ibora: aniq, aynan."
+]
+},
+"813": {
+"d": [
+"To meet a difficulty, danger or opponent and have to deal with it.",
+"Встретиться с трудностью, опасностью или противником и иметь с ними дело.",
+"Qiyinchilik, xavf yoki raqibga roʻpara kelib, u bilan ish koʻrishga majbur boʻlmoq."
+],
+"s": [
+[
+"وَاجَهْنَا صُعُوبَاتٍ كَثِيرَةً فِي الْبِدَايَةِ.",
+[
+"We faced many difficulties at the beginning.",
+"Вначале мы столкнулись со многими трудностями.",
+"Boshida koʻp qiyinchiliklarga duch keldik."
+]
+],
+[
+"يُوَاجِهُ الْفَلَّاحُونَ نَقْصًا فِي الْمَاءِ.",
+[
+"The farmers are facing a shortage of water.",
+"Крестьяне сталкиваются с нехваткой воды.",
+"Dehqonlar suv tanqisligiga duch kelmoqda."
+]
+]
+],
+"n": [
+"It takes a direct object with no preposition.",
+"Требует прямого дополнения без предлога.",
+"Predlogsiz, vositasiz toʻldiruvchi bilan ishlatiladi."
+]
+},
+"814": {
+"d": [
+"To behave towards someone in a certain way, or to do business or work with them.",
+"Вести себя с кем-либо определённым образом либо вести с кем-либо дела.",
+"Kimgadir maʼlum tarzda munosabatda boʻlmoq yoki u bilan ish yuritmoq."
+],
+"s": [
+[
+"يَتَعَامَلُ الطَّبِيبُ مَعَ الْمَرْضَى بِلُطْفٍ.",
+[
+"The doctor treats the patients kindly.",
+"Врач обращается с больными ласково.",
+"Shifokor bemorlarga muloyim muomala qiladi."
+]
+],
+[
+"تَعَامَلْتُ مَعَ هَذِهِ الشَّرِكَةِ مِنْ قَبْلُ.",
+[
+"I have dealt with this company before.",
+"Я уже имел дело с этой компанией.",
+"Men bu kompaniya bilan ilgari ishlaganman."
+]
+]
+]
+},
+"815": {
+"d": [
+"Joins two clauses and shows that they happen at the same time; a verb follows it.",
+"Соединяет два предложения и показывает, что действия связаны по времени; далее следует глагол.",
+"Ikki gapni bogʻlab, ishlar bir vaqtda yuz berishini bildiradi; undan keyin feʼl keladi."
+],
+"s": [
+[
+"حِينَمَا وَصَلْتُ كَانَ الْجَمِيعُ نَائِمِينَ.",
+[
+"When I arrived, everyone was asleep.",
+"Когда я пришёл, все спали.",
+"Yetib kelganimda hamma uxlayotgan edi."
+]
+],
+[
+"اِتَّصِلْ بِي حِينَمَا تَصِلُ إِلَى الْبَيْتِ.",
+[
+"Call me when you get home.",
+"Позвони мне, когда доберёшься домой.",
+"Uyga yetib borganingda menga qoʻngʻiroq qil."
+]
+]
+],
+"n": [
+"It means the same as عِنْدَمَا; it is not used to ask a question, where مَتَى is needed.",
+"Значит то же, что عِنْدَمَا; в вопросе «когда?» нужно مَتَى.",
+"عِنْدَمَا bilan maʼnodosh; \"qachon?\" degan savolda esa مَتَى ishlatiladi."
+]
+},
+"816": {
+"d": [
+"Foolish or unreasonable in a way that does not deserve to be taken seriously.",
+"Глупый или неразумный настолько, что его нельзя принимать всерьёз.",
+"Jiddiy qabul qilib boʻlmaydigan darajada ahmoqona yoki mantiqsiz."
+],
+"s": [
+[
+"هَذِهِ فِكْرَةٌ سَخِيفَةٌ.",
+[
+"This is a silly idea.",
+"Это нелепая идея.",
+"Bu bemaʼni fikr."
+]
+],
+[
+"ضَحِكْنَا مِنْ سُؤَالِهِ السَّخِيفِ.",
+[
+"We laughed at his silly question.",
+"Мы посмеялись над его глупым вопросом.",
+"Uning bemaʼni savolidan kuldik."
+]
+]
+]
+},
+"817": {
+"d": [
+"Shows a place at the back of or on the far side of something; a genitive noun follows.",
+"Указывает на место позади или по ту сторону чего-либо; далее следует имя в родительном падеже.",
+"Biror narsaning orqasidagi yoki narigi tomonidagi joyni bildiradi; undan keyin qaratqich kelishigidagi ot keladi."
+],
+"s": [
+[
+"تَقَعُ الْقَرْيَةُ وَرَاءَ الْجَبَلِ.",
+[
+"The village lies beyond the mountain.",
+"Деревня находится за горой.",
+"Qishloq togʻ ortida joylashgan."
+]
+],
+[
+"أَغْلِقِ الْبَابَ وَرَاءَكَ.",
+[
+"Close the door behind you.",
+"Закрой за собой дверь.",
+"Orqangdan eshikni yop."
+]
+]
+],
+"n": [
+"It is close in meaning to خَلْفَ; the opposite is أَمَامَ (in front of).",
+"По значению близко к خَلْفَ; противоположное слово أَمَامَ (перед).",
+"Maʼnosi خَلْفَ ga yaqin; ziddi أَمَامَ (oldida)."
+]
+},
+"818": {
+"d": [
+"To come, happen or do something after the planned or expected time.",
+"Прийти, произойти или сделать что-то позже назначенного или ожидаемого времени.",
+"Belgilangan yoki kutilgan vaqtdan keyin kelmoq, yuz bermoq yoki bajarmoq."
+],
+"s": [
+[
+"تَأَخَّرَتِ الْحَافِلَةُ نِصْفَ سَاعَةٍ.",
+[
+"The bus was half an hour late.",
+"Автобус опоздал на полчаса.",
+"Avtobus yarim soat kechikdi."
+]
+],
+[
+"لَا تَتَأَخَّرْ عَنِ الدَّرْسِ.",
+[
+"Do not be late for the lesson.",
+"Не опаздывай на урок.",
+"Darsga kechikma."
+]
+]
+],
+"n": [
+"\"Late for\" something is expressed with عَنْ.",
+"«Опаздывать на что-то» выражается предлогом عَنْ.",
+"\"Biror narsaga kechikmoq\" عَنْ bilan ifodalanadi."
+]
+},
+"819": {
+"d": [
+"To move a door, window or lid so that it is shut, or to stop a shop or service working.",
+"Закрыть дверь, окно или крышку, а также прекратить работу магазина или учреждения.",
+"Eshik, deraza yoki qopqoqni berkitmoq, shuningdek doʻkon yoki muassasa ishini toʻxtatmoq."
+],
+"s": [
+[
+"أَغْلَقَ الْحَارِسُ بَابَ الْمَدْرَسَةِ.",
+[
+"The guard closed the school gate.",
+"Сторож закрыл дверь школы.",
+"Qorovul maktab eshigini yopdi."
+]
+],
+[
+"أَغْلِقِي النَّافِذَةَ، فَالْجَوُّ بَارِدٌ.",
+[
+"Close the window, it is cold.",
+"Закрой окно, холодно.",
+"Derazani yop, havo sovuq."
+]
+]
+]
+},
+"820": {
+"d": [
+"A group of pupils taught together or their classroom; also a straight line of people or things.",
+"Группа учеников или их классная комната; также прямой ряд людей или предметов.",
+"Birga oʻqiydigan oʻquvchilar guruhi yoki sinfxona; shuningdek odam yoki narsalarning toʻgʻri qatori."
+],
+"s": [
+[
+"فِي صَفِّنَا عِشْرُونَ طَالِبًا.",
+[
+"There are twenty students in our class.",
+"В нашем классе двадцать учеников.",
+"Sinfimizda yigirmata oʻquvchi bor."
+]
+],
+[
+"وَقَفَ الْمُصَلُّونَ فِي صُفُوفٍ مُسْتَقِيمَةٍ.",
+[
+"The worshippers stood in straight rows.",
+"Молящиеся встали ровными рядами.",
+"Namozxonlar toʻgʻri saflarda turishdi."
+]
+]
+]
+},
+"821": {
+"d": [
+"So surprising, beautiful or impressive that it leaves people full of wonder.",
+"Настолько неожиданный, красивый или впечатляющий, что вызывает изумление.",
+"Shu qadar kutilmagan, chiroyli yoki taʼsirliki, odamni hayratda qoldiradi."
+],
+"s": [
+[
+"مَنْظَرُ الْجِبَالِ مُذْهِلٌ.",
+[
+"The view of the mountains is amazing.",
+"Вид гор изумительный.",
+"Togʻlar manzarasi hayratlanarli."
+]
+],
+[
+"حَقَّقَ الْعُلَمَاءُ نَتَائِجَ مُذْهِلَةً.",
+[
+"The scientists achieved astonishing results.",
+"Учёные достигли поразительных результатов.",
+"Olimlar hayratlanarli natijalarga erishdi."
+]
+]
+]
+},
+"822": {
+"d": [
+"What comes out of an action or event, including the score of a match or an exam.",
+"То, к чему приводит действие или событие, в том числе счёт матча или оценка за экзамен.",
+"Biror ish yoki voqeadan kelib chiqqan narsa, jumladan oʻyin hisobi yoki imtihon bahosi."
+],
+"s": [
+[
+"مَا نَتِيجَةُ الْمُبَارَاةِ؟",
+[
+"What is the result of the match?",
+"Какой результат матча?",
+"Oʻyin natijasi qanday?"
+]
+],
+[
+"ظَهَرَتْ نَتَائِجُ الِامْتِحَانِ أَمْسِ.",
+[
+"The exam results came out yesterday.",
+"Результаты экзамена стали известны вчера.",
+"Imtihon natijalari kecha chiqdi."
+]
+]
+]
+},
+"824": {
+"d": [
+"A wild, dangerous animal, or a frightening imaginary creature in stories.",
+"Дикий опасный зверь, а также страшное вымышленное существо в сказках.",
+"Yovvoyi, xavfli hayvon yoki ertaklardagi qoʻrqinchli xayoliy maxluq."
+],
+"s": [
+[
+"يَخَافُ الطِّفْلُ مِنَ الْوَحْشِ فِي الْقِصَّةِ.",
+[
+"The child is afraid of the monster in the story.",
+"Ребёнок боится чудовища из сказки.",
+"Bola ertakdagi maxluqdan qoʻrqadi."
+]
+],
+[
+"تَعِيشُ الْوُحُوشُ فِي الْغَابَةِ.",
+[
+"Wild beasts live in the forest.",
+"Дикие звери живут в лесу.",
+"Yirtqich hayvonlar oʻrmonda yashaydi."
+]
+]
+]
+},
+"825": {
+"d": [
+"A person with rank and authority in the army or the police.",
+"Человек, имеющий звание и командные полномочия в армии или полиции.",
+"Armiya yoki politsiyada unvon va buyruq berish vakolatiga ega shaxs."
+],
+"s": [
+[
+"يَعْمَلُ عَمِّي ضَابِطًا فِي الشُّرْطَةِ.",
+[
+"My uncle works as a police officer.",
+"Мой дядя работает офицером полиции.",
+"Amakim politsiyada zobit boʻlib ishlaydi."
+]
+],
+[
+"شَكَرَ النَّاسُ الضُّبَّاطَ عَلَى مُسَاعَدَتِهِمْ.",
+[
+"The people thanked the officers for their help.",
+"Люди поблагодарили офицеров за помощь.",
+"Odamlar zobitlarga yordami uchun rahmat aytishdi."
+]
+]
+],
+"n": [
+"The plural ضُبَّاط means officers; ضَوَابِط means rules or controls.",
+"Множественное число ضُبَّاط значит «офицеры», а ضَوَابِط значит «правила, нормы».",
+"ضُبَّاط koʻpligi zobitlarni, ضَوَابِط esa qoida va meʼyorlarni bildiradi."
+]
+},
+"826": {
+"d": [
+"A collection of papers about one subject kept together, or a document stored on a computer.",
+"Собранные вместе бумаги по одному делу или документ, сохранённый в компьютере.",
+"Bir mavzuga oid birga saqlanadigan qogʻozlar yoki kompyuterda saqlangan hujjat."
+],
+"s": [
+[
+"اِحْفَظِ الْمِلَفَّ قَبْلَ إِغْلَاقِ الْحَاسُوبِ.",
+[
+"Save the file before shutting down the computer.",
+"Сохрани файл, прежде чем выключить компьютер.",
+"Kompyuterni oʻchirishdan oldin faylni saqla."
+]
+],
+[
+"وَضَعَتِ الْمُوَظَّفَةُ الْمِلَفَّاتِ عَلَى الْمَكْتَبِ.",
+[
+"The employee put the files on the desk.",
+"Сотрудница положила папки на стол.",
+"Xodima hujjat jildlarini stolga qoʻydi."
+]
+]
+]
+},
+"827": {
+"d": [
+"To become quiet or peaceful after noise, movement, anger or worry.",
+"Становиться тихим или спокойным после шума, движения, гнева или волнения.",
+"Shovqin, harakat, gʻazab yoki xavotirdan keyin tinch holatga kelmoq."
+],
+"s": [
+[
+"هَدَأَ الْبَحْرُ بَعْدَ الْعَاصِفَةِ.",
+[
+"The sea calmed down after the storm.",
+"Море успокоилось после бури.",
+"Boʻrondan keyin dengiz tinchidi."
+]
+],
+[
+"اِهْدَأْ مِنْ فَضْلِكَ وَاسْمَعْنِي.",
+[
+"Please calm down and listen to me.",
+"Успокойся, пожалуйста, и послушай меня.",
+"Iltimos, tinchlan va meni eshit."
+]
+]
+],
+"n": [
+"It means to become calm yourself; to calm someone else is هَدَّأَ.",
+"Значит «успокоиться самому»; «успокоить кого-то» будет هَدَّأَ.",
+"Oʻzi tinchlanish maʼnosida; boshqani tinchlantirish هَدَّأَ boʻladi."
+]
+},
+"828": {
+"d": [
+"To go from one home, place or state to another, or to pass from one person to another.",
+"Перемещаться из одного дома, места или состояния в другое либо передаваться от человека к человеку.",
+"Bir uy, joy yoki holatdan boshqasiga oʻtmoq yoki bir odamdan boshqasiga yuqmoq."
+],
+"s": [
+[
+"اِنْتَقَلْنَا إِلَى بَيْتٍ جَدِيدٍ.",
+[
+"We moved to a new house.",
+"Мы переехали в новый дом.",
+"Biz yangi uyga koʻchdik."
+]
+],
+[
+"يَنْتَقِلُ الْمَرَضُ مِنْ شَخْصٍ إِلَى آخَرَ.",
+[
+"The illness passes from one person to another.",
+"Болезнь передаётся от одного человека к другому.",
+"Kasallik bir odamdan boshqasiga oʻtadi."
+]
+]
+]
+},
+"830": {
+"d": [
+"Something wrong in a machine, system or body that stops it from working properly.",
+"Неполадка в машине, системе или организме, которая мешает нормальной работе.",
+"Mashina, tizim yoki tananing toʻgʻri ishlashiga xalaqit beradigan kamchilik."
+],
+"s": [
+[
+"يُوجَدُ خَلَلٌ فِي مُحَرِّكِ السَّيَّارَةِ.",
+[
+"There is a fault in the car's engine.",
+"В двигателе машины есть неисправность.",
+"Mashina motorida nosozlik bor."
+]
+],
+[
+"أَصْلَحَ الْمُهَنْدِسُ الْخَلَلَ بِسُرْعَةٍ.",
+[
+"The engineer fixed the fault quickly.",
+"Инженер быстро устранил неисправность.",
+"Muhandis nosozlikni tezda tuzatdi."
+]
+]
+]
+},
+"831": {
+"d": [
+"Tells that something happens in the evening; after a clock time it means p.m.",
+"Указывает, что действие происходит вечером; после указания часа значит «вечера».",
+"Ish kechqurun boʻlishini bildiradi; soatdan keyin kelsa, kechki vaqtni anglatadi."
+],
+"s": [
+[
+"سَأَزُورُكَ غَدًا مَسَاءً.",
+[
+"I will visit you tomorrow evening.",
+"Я навещу тебя завтра вечером.",
+"Ertaga kechqurun seni koʻrgani boraman."
+]
+],
+[
+"يَبْدَأُ الدَّرْسُ فِي السَّاعَةِ السَّابِعَةِ مَسَاءً.",
+[
+"The lesson starts at seven in the evening.",
+"Урок начинается в семь часов вечера.",
+"Dars kechqurun soat yettida boshlanadi."
+]
+]
+],
+"n": [
+"It is the accusative of the noun مَسَاء (evening) used as an adverb; the opposite is صَبَاحًا.",
+"Это винительный падеж слова مَسَاء (вечер) в роли наречия; противоположное слово صَبَاحًا.",
+"Bu مَسَاء (oqshom) otining ravish boʻlib kelgan nasb shakli; ziddi صَبَاحًا."
+]
+},
+"833": {
+"d": [
+"To continue in the same state or keep doing something; a predicate or present verb follows.",
+"Оставаться в том же состоянии или продолжать что-то делать; далее идёт сказуемое или глагол настоящего времени.",
+"Bir holatda qolmoq yoki ishni davom ettirmoq; undan keyin kesim yoki hozirgi zamon feʼli keladi."
+],
+"s": [
+[
+"ظَلَّ الْمَطَرُ يَنْزِلُ طَوَالَ اللَّيْلِ.",
+[
+"The rain kept falling all night.",
+"Дождь шёл всю ночь.",
+"Yomgʻir tun boʻyi yogʻib turdi."
+]
+],
+[
+"سَيَظَلُّ هَذَا الْيَوْمُ فِي ذَاكِرَتِي.",
+[
+"This day will remain in my memory.",
+"Этот день останется в моей памяти.",
+"Bu kun xotiramda qoladi."
+]
+]
+],
+"n": [
+"It works like كَانَ: a noun or adjective predicate is accusative. With \"I\" it splits: ظَلِلْتُ.",
+"Ведёт себя как كَانَ: именное сказуемое стоит в винительном падеже. С «я» удвоение раскрывается: ظَلِلْتُ.",
+"كَانَ kabi ishlaydi: ot-kesim nasb holatida boʻladi. \"Men\" bilan ظَلِلْتُ shaklini oladi."
+]
+},
+"834": {
+"d": [
+"Connected with real action and not only theory, or useful and convenient in practice.",
+"Связанный с делом, а не только с теорией, либо удобный и полезный на практике.",
+"Faqat nazariya emas, amaliyot bilan bogʻliq yoki ishda qulay va foydali."
+],
+"s": [
+[
+"نَحْتَاجُ إِلَى حَلٍّ عَمَلِيٍّ.",
+[
+"We need a practical solution.",
+"Нам нужно практичное решение.",
+"Bizga amaliy yechim kerak."
+]
+],
+[
+"الدُّرُوسُ الْعَمَلِيَّةُ مُفِيدَةٌ لِلطُّلَّابِ.",
+[
+"Practical lessons are useful for students.",
+"Практические занятия полезны для студентов.",
+"Amaliy darslar talabalar uchun foydali."
+]
+]
+],
+"n": [
+"The noun عَمَلِيَّة means operation or process.",
+"Существительное عَمَلِيَّة значит «операция, процесс».",
+"عَمَلِيَّة ot sifatida operatsiya yoki jarayon degani."
+]
+},
+"835": {
+"d": [
+"Names the tool, means or person through which something is done; a genitive noun follows.",
+"Называет средство, орудие или лицо, через которое что-то делается; далее имя в родительном падеже.",
+"Ish qaysi vosita yoki kim orqali bajarilishini bildiradi; undan keyin qaratqich kelishigidagi ot keladi."
+],
+"s": [
+[
+"أَرْسَلْتُ الصُّوَرَ بِوَاسِطَةِ الْهَاتِفِ.",
+[
+"I sent the pictures by phone.",
+"Я отправил фотографии с помощью телефона.",
+"Rasmlarni telefon orqali yubordim."
+]
+],
+[
+"يَصِلُ النَّاسُ إِلَى الْجَزِيرَةِ بِوَاسِطَةِ السَّفِينَةِ.",
+[
+"People reach the island by ship.",
+"Люди добираются на остров на корабле.",
+"Odamlar orolga kema orqali yetib boradi."
+]
+]
+]
+},
+"836": {
+"d": [
+"Of very high quality; much better than usual. It is also a top grade at school.",
+"Очень высокого качества, намного лучше обычного; также высшая оценка в учёбе.",
+"Juda yuqori sifatli, odatdagidan ancha yaxshi; oʻqishdagi eng yuqori baho ham shunday ataladi."
+],
+"s": [
+[
+"هَذَا الطَّعَامُ مُمْتَازٌ.",
+[
+"This food is excellent.",
+"Эта еда превосходная.",
+"Bu taom ajoyib."
+]
+],
+[
+"حَصَلَتْ مَرْيَمُ عَلَى دَرَجَةٍ مُمْتَازَةٍ.",
+[
+"Maryam got an excellent grade.",
+"Марьям получила отличную оценку.",
+"Maryam aʼlo baho oldi."
+]
+]
+]
+},
+"837": {
+"d": [
+"The art of arranging sounds in rhythm and melody, or the sounds made in this way.",
+"Искусство сочетать звуки в ритме и мелодии, а также само такое звучание.",
+"Tovushlarni ritm va ohangda uygʻunlashtirish sanʼati yoki shunday hosil boʻlgan ohanglar."
+],
+"s": [
+[
+"هَذِهِ مُوسِيقَى هَادِئَةٌ.",
+[
+"This is calm music.",
+"Это спокойная музыка.",
+"Bu sokin musiqa."
+]
+],
+[
+"تَدْرُسُ الْبِنْتُ الْمُوسِيقَى فِي الْمَدْرَسَةِ.",
+[
+"The girl studies music at school.",
+"Девочка изучает музыку в школе.",
+"Qiz maktabda musiqani oʻrganadi."
+]
+]
+],
+"n": [
+"A loanword from Greek; it is feminine and its ending never changes for case.",
+"Заимствование из греческого; слово женского рода, его окончание не меняется по падежам.",
+"Yunonchadan oʻzlashgan; muannas soʻz, oxiri kelishikka qarab oʻzgarmaydi."
+]
+},
+"838": {
+"d": [
+"To put your hand or another part of the body on something and feel it.",
+"Прикладывать руку или другую часть тела к чему-либо и ощущать это.",
+"Qoʻlini yoki tananing boshqa qismini biror narsaga tekkizib his qilmoq."
+],
+"s": [
+[
+"لَا تَلْمُسِ الْإِبْرِيقَ، فَهُوَ سَاخِنٌ.",
+[
+"Do not touch the teapot, it is hot.",
+"Не трогай чайник, он горячий.",
+"Choynakka tegma, u issiq."
+]
+],
+[
+"لَمَسَتِ الْأُمُّ جَبِينَ طِفْلِهَا.",
+[
+"The mother touched her child's forehead.",
+"Мать коснулась лба своего ребёнка.",
+"Ona bolasining peshonasiga qoʻlini tekkizdi."
+]
+]
+]
+},
+"839": {
+"d": [
+"Means an indefinite small number from three to nine; a plural noun in the genitive follows.",
+"Обозначает неопределённое небольшое число от трёх до девяти; далее имя во множественном числе родительного падежа.",
+"Uchdan toʻqqizgacha boʻlgan noaniq kichik sonni bildiradi; undan keyin koʻplikdagi ot qaratqich kelishigida keladi."
+],
+"s": [
+[
+"اِنْتَظَرْتُ بِضْعَ دَقَائِقَ.",
+[
+"I waited a few minutes.",
+"Я подождал несколько минут.",
+"Bir necha daqiqa kutdim."
+]
+],
+[
+"بَقِينَا هُنَاكَ بِضْعَةَ أَيَّامٍ.",
+[
+"We stayed there for a few days.",
+"Мы пробыли там несколько дней.",
+"U yerda bir necha kun qoldik."
+]
+]
+],
+"n": [
+"Its gender is opposite to the noun, as with 3-10: بِضْعُ سَاعَاتٍ (fem.) but بِضْعَةُ أَيَّامٍ (masc.).",
+"Род противоположен роду имени, как у чисел 3-10: بِضْعُ سَاعَاتٍ (ж. р.), но بِضْعَةُ أَيَّامٍ (м. р.).",
+"Jinsi 3-10 sonlaridagi kabi otga teskari boʻladi: بِضْعُ سَاعَاتٍ (muannas), lekin بِضْعَةُ أَيَّامٍ (muzakkar)."
+]
+},
+"840": {
+"d": [
+"Free from noise, strong movement or excitement; used of places, voices and people.",
+"Без шума, резких движений и волнения; говорится о местах, голосе и людях.",
+"Shovqin, keskin harakat va hayajondan xoli; joy, ovoz va odamlar haqida aytiladi."
+],
+"s": [
+[
+"الْقَرْيَةُ هَادِئَةٌ فِي اللَّيْلِ.",
+[
+"The village is quiet at night.",
+"Ночью в деревне тихо.",
+"Qishloq kechasi sokin."
+]
+],
+[
+"تَكَلَّمَ الْمُعَلِّمُ بِصَوْتٍ هَادِئٍ.",
+[
+"The teacher spoke in a calm voice.",
+"Учитель говорил спокойным голосом.",
+"Oʻqituvchi xotirjam ovozda gapirdi."
+]
+]
+]
+},
+"841": {
+"d": [
+"The space above the earth where we see the sun, clouds and stars; also heaven.",
+"Пространство над землёй, где видны солнце, облака и звёзды; также небеса.",
+"Yer ustidagi quyosh, bulut va yulduzlar koʻrinadigan boʻshliq; shuningdek samo."
+],
+"s": [
+[
+"السَّمَاءُ زَرْقَاءُ الْيَوْمَ.",
+[
+"The sky is blue today.",
+"Сегодня небо голубое.",
+"Bugun osmon koʻm-koʻk."
+]
+],
+[
+"نَظَرْنَا إِلَى النُّجُومِ فِي السَّمَاءِ.",
+[
+"We looked at the stars in the sky.",
+"Мы смотрели на звёзды в небе.",
+"Osmondagi yulduzlarga qaradik."
+]
+]
+],
+"n": [
+"It is normally feminine even though it has no ة: سَمَاءٌ صَافِيَةٌ (a clear sky).",
+"Обычно женского рода, хотя не имеет ة: سَمَاءٌ صَافِيَةٌ (ясное небо).",
+"Oxirida ة boʻlmasa ham, odatda muannas: سَمَاءٌ صَافِيَةٌ (musaffo osmon)."
+]
+},
+"842": {
+"d": [
+"The base on which something rests; in maths, the small number showing how many times to multiply.",
+"Основа, на которой что-то держится; в математике показатель, указывающий, сколько раз умножать число на себя.",
+"Biror narsa tayanadigan asos; matematikada sonni necha marta koʻpaytirishni koʻrsatuvchi kichik raqam."
+],
+"s": [
+[
+"الْعَدْلُ أُسُّ الْمُجْتَمَعِ السَّلِيمِ.",
+[
+"Justice is the foundation of a healthy society.",
+"Справедливость есть основа здорового общества.",
+"Adolat sogʻlom jamiyatning asosidir."
+]
+],
+[
+"اُكْتُبِ الْأُسَّ فَوْقَ الْعَدَدِ.",
+[
+"Write the exponent above the number.",
+"Напиши показатель степени над числом.",
+"Daraja koʻrsatkichini sonning ustiga yoz."
+]
+]
+],
+"n": [
+"For \"basis, foundation\" the everyday word is أَسَاس, plural أُسُس.",
+"В значении «основа» обычно говорят أَسَاس, множественное число أُسُس.",
+"\"Asos\" maʼnosida odatda أَسَاس, koʻpligi أُسُس ishlatiladi."
+]
+},
+"843": {
+"d": [
+"Hard to understand or solve because it is unclear or can be taken in several ways.",
+"Трудный для понимания или решения, потому что неясен или допускает разные толкования.",
+"Noaniq yoki bir necha xil tushunilishi mumkinligi uchun anglash yoki yechish qiyin boʻlgan."
+],
+"s": [
+[
+"هَذَا سُؤَالٌ مُشْكِلٌ يَحْتَاجُ إِلَى شَرْحٍ.",
+[
+"This is a difficult question that needs explanation.",
+"Это непростой вопрос, который требует объяснения.",
+"Bu izoh talab qiladigan mushkul savol."
+]
+],
+[
+"شَرَحَ الْمُعَلِّمُ الْكَلِمَاتِ الْمُشْكِلَةَ فِي النَّصِّ.",
+[
+"The teacher explained the unclear words in the text.",
+"Учитель объяснил неясные слова в тексте.",
+"Oʻqituvchi matndagi tushunarsiz soʻzlarni izohladi."
+]
+]
+],
+"n": [
+"The noun مُشْكِلَة (problem), plural مُشْكِلَات or مَشَاكِل, is far more common.",
+"Гораздо чаще встречается существительное مُشْكِلَة (проблема), мн. ч. مُشْكِلَات или مَشَاكِل.",
+"مُشْكِلَة (muammo) oti, koʻpligi مُشْكِلَات yoki مَشَاكِل, ancha koʻp uchraydi."
+]
+},
+"844": {
+"d": [
+"The aim behind an action; in the plural it often means someone's things or belongings.",
+"Цель какого-либо действия; во множественном числе часто значит «вещи, пожитки».",
+"Biror ishdan koʻzlangan maqsad; koʻplikda koʻpincha kishining buyumlari, narsalari degani."
+],
+"s": [
+[
+"مَا غَرَضُكَ مِنْ هَذِهِ الزِّيَارَةِ؟",
+[
+"What is your purpose for this visit?",
+"Какова цель твоего визита?",
+"Bu tashrifdan maqsading nima?"
+]
+],
+[
+"وَضَعْتُ أَغْرَاضِي فِي الْحَقِيبَةِ.",
+[
+"I put my things in the bag.",
+"Я положил свои вещи в сумку.",
+"Narsalarimni sumkaga soldim."
+]
+]
+]
+},
+"845": {
+"d": [
+"The largest city in the United States, a port on the Atlantic coast.",
+"Крупнейший город США, порт на побережье Атлантического океана.",
+"AQSHning eng katta shahri, Atlantika okeani sohilidagi port."
+],
+"s": [
+[
+"نِيُويُورْك مَدِينَةٌ كَبِيرَةٌ جِدًّا.",
+[
+"New York is a very big city.",
+"Нью-Йорк – очень большой город.",
+"Nyu-York juda katta shahar."
+]
+],
+[
+"سَافَرَ خَالِدٌ إِلَى نِيُويُورْك فِي الصَّيْفِ.",
+[
+"Khalid travelled to New York in the summer.",
+"Летом Халид ездил в Нью-Йорк.",
+"Xolid yozda Nyu-Yorkka bordi."
+]
+]
+],
+"n": [
+"Like other city names it is feminine; as a foreign name it is usually read without case endings.",
+"Как и другие названия городов, женского рода; иностранное имя обычно читают без падежных окончаний.",
+"Boshqa shahar nomlari kabi muannas; chet nomi sifatida odatda kelishik qoʻshimchasisiz oʻqiladi."
+]
+},
+"846": {
+"d": [
+"With عَلَى, to find something, often after searching or by chance; without it, to stumble.",
+"С предлогом عَلَى: найти что-то, часто после поисков или случайно; без него: споткнуться.",
+"عَلَى bilan: biror narsani izlab yoki tasodifan topmoq; usiz: qoqilib ketmoq."
+],
+"s": [
+[
+"عَثَرْتُ عَلَى مِفْتَاحِي تَحْتَ السَّرِيرِ.",
+[
+"I found my key under the bed.",
+"Я нашёл свой ключ под кроватью.",
+"Kalitimni karavot tagidan topdim."
+]
+],
+[
+"لَمْ يَعْثُرُوا عَلَى الْكِتَابِ الْمَفْقُودِ.",
+[
+"They did not find the lost book.",
+"Они не нашли пропавшую книгу.",
+"Ular yoʻqolgan kitobni topishmadi."
+]
+]
+]
+},
+"847": {
+"d": [
+"The service that carries letters and parcels, or the letters and messages themselves.",
+"Служба, которая доставляет письма и посылки, а также сами письма и сообщения.",
+"Xat va posilkalarni yetkazib beradigan xizmat yoki xat va xabarlarning oʻzi."
+],
+"s": [
+[
+"وَصَلَتِ الرِّسَالَةُ بِالْبَرِيدِ.",
+[
+"The letter arrived by post.",
+"Письмо пришло по почте.",
+"Xat pochta orqali keldi."
+]
+],
+[
+"أَرْسَلْتُ الْمِلَفَّ إِلَى بَرِيدِكَ الْإِلِكْتُرُونِيِّ.",
+[
+"I sent the file to your email.",
+"Я отправил файл на твою электронную почту.",
+"Faylni elektron pochtangga yubordim."
+]
+]
+]
+},
+"848": {
+"d": [
+"To do an activity, sport or profession regularly, or to put something into practice.",
+"Регулярно заниматься делом, спортом или профессией либо применять что-то на практике.",
+"Biror mashgʻulot, sport yoki kasb bilan muntazam shugʻullanmoq yoki amalda qoʻllamoq."
+],
+"s": [
+[
+"يُمَارِسُ أَخِي الرِّيَاضَةَ كُلَّ صَبَاحٍ.",
+[
+"My brother does sport every morning.",
+"Мой брат каждое утро занимается спортом.",
+"Akam har kuni ertalab sport bilan shugʻullanadi."
+]
+],
+[
+"مَارَسَ جَدِّي مِهْنَةَ الطِّبِّ سِنِينَ طَوِيلَةً.",
+[
+"My grandfather practised medicine for many years.",
+"Мой дед много лет занимался врачебной практикой.",
+"Bobom uzoq yillar shifokorlik qilgan."
+]
+]
+],
+"n": [
+"It takes a direct object: يُمَارِسُ الرِّيَاضَةَ, with no preposition.",
+"Требует прямого дополнения без предлога: يُمَارِسُ الرِّيَاضَةَ.",
+"Predlogsiz ishlatiladi: يُمَارِسُ الرِّيَاضَةَ."
+]
+},
+"849": {
+"d": [
+"Feeling certain about something, or trusting in someone or in oneself.",
+"Твёрдо убеждённый в чём-либо либо доверяющий кому-то или самому себе.",
+"Biror narsaga ishonchi komil yoki kimgadir yoxud oʻziga ishonadigan."
+],
+"s": [
+[
+"أَنَا وَاثِقٌ مِنْ نَجَاحِكَ.",
+[
+"I am confident of your success.",
+"Я уверен в твоём успехе.",
+"Muvaffaqiyatingga ishonchim komil."
+]
+],
+[
+"كَانَتِ الطَّالِبَةُ وَاثِقَةً بِنَفْسِهَا.",
+[
+"The student was confident in herself.",
+"Студентка была уверена в себе.",
+"Talaba qiz oʻziga ishongan edi."
+]
+]
+],
+"n": [
+"Use مِنْ for being sure of a fact and بِـ for trusting a person.",
+"С مِنْ значит «уверен в факте», с بِـ значит «доверяющий человеку».",
+"مِنْ biror narsaga amin boʻlishni, بِـ esa kishiga ishonishni bildiradi."
+]
+},
+"850": {
+"d": [
+"A movement, light, mark or sign that gives a message or shows something.",
+"Движение, световой сигнал, знак или отметка, которые что-то сообщают или показывают.",
+"Biror xabar beradigan yoki nimanidir koʻrsatadigan harakat, chiroq, belgi."
+],
+"s": [
+[
+"تَوَقَّفَتِ السَّيَّارَةُ عِنْدَ إِشَارَةِ الْمُرُورِ.",
+[
+"The car stopped at the traffic light.",
+"Машина остановилась у светофора.",
+"Mashina svetofor oldida toʻxtadi."
+]
+],
+[
+"يَفْهَمُ السَّائِقُ إِشَارَاتِ الطَّرِيقِ.",
+[
+"The driver understands the road signs.",
+"Водитель понимает дорожные знаки.",
+"Haydovchi yoʻl belgilarini tushunadi."
+]
+]
+]
+},
+"851": {
+"d": [
+"A building where travellers pay to stay and sleep.",
+"Здание, где путешественники могут остановиться и переночевать за плату.",
+"Sayohatchilar haq toʻlab turadigan va tunaydigan bino."
+],
+"s": [
+[
+"نَزَلْنَا فِي فُنْدُقٍ قَرِيبٍ مِنَ الْبَحْرِ.",
+[
+"We stayed at a hotel near the sea.",
+"Мы остановились в гостинице недалеко от моря.",
+"Biz dengizga yaqin mehmonxonada turdik."
+]
+],
+[
+"فَنَادِقُ هَذِهِ الْمَدِينَةِ نَظِيفَةٌ.",
+[
+"The hotels of this city are clean.",
+"Гостиницы этого города чистые.",
+"Bu shaharning mehmonxonalari toza."
+]
+]
+],
+"n": [
+"\"To stay at a hotel\" is نَزَلَ فِي فُنْدُقٍ or أَقَامَ فِي فُنْدُقٍ.",
+"«Остановиться в гостинице» будет نَزَلَ فِي فُنْدُقٍ или أَقَامَ فِي فُنْدُقٍ.",
+"\"Mehmonxonada turmoq\" نَزَلَ فِي فُنْدُقٍ yoki أَقَامَ فِي فُنْدُقٍ deyiladi."
+]
+},
+"852": {
+"d": [
+"To be against something or refuse to allow it; often used in polite questions.",
+"Быть против чего-либо или не соглашаться на это; часто встречается в вежливых вопросах.",
+"Biror narsaga qarshi boʻlmoq yoki rozi boʻlmaslik; koʻpincha xushmuomala savollarda ishlatiladi."
+],
+"s": [
+[
+"هَلْ تُمَانِعُ إِذَا فَتَحْتُ النَّافِذَةَ؟",
+[
+"Do you mind if I open the window?",
+"Ты не против, если я открою окно?",
+"Derazani ochsam, qarshi emasmisan?"
+]
+],
+[
+"مَانَعَ أَبِي فِي الْبِدَايَةِ ثُمَّ وَافَقَ.",
+[
+"My father objected at first, then he agreed.",
+"Отец сначала возражал, а потом согласился.",
+"Otam avvaliga qarshi boʻldi, keyin rozi boʻldi."
+]
+]
+]
+},
+"853": {
+"d": [
+"Shows that something was very close to happening but did not; a present tense verb follows.",
+"Показывает, что действие чуть не произошло; далее следует глагол в настоящем времени.",
+"Ish sodir boʻlishiga sal qolganini bildiradi; undan keyin hozirgi zamon feʼli keladi."
+],
+"s": [
+[
+"كَادَ الطِّفْلُ يَسْقُطُ مِنَ السَّرِيرِ.",
+[
+"The child almost fell off the bed.",
+"Ребёнок чуть не упал с кровати.",
+"Bola karavotdan yiqilib tushay dedi."
+]
+],
+[
+"يَكَادُ الدَّرْسُ يَنْتَهِي.",
+[
+"The lesson is almost over.",
+"Урок почти закончился.",
+"Dars tugay deb qoldi."
+]
+]
+],
+"n": [
+"Its present is يَكَادُ. The present يَكِيدُ belongs to another verb كَادَ, \"to plot against\".",
+"Настоящее время этого глагола يَكَادُ. Форма يَكِيدُ относится к другому глаголу كَادَ, «строить козни».",
+"Hozirgi zamoni يَكَادُ. يَكِيدُ esa boshqa كَادَ feʼliga, \"hiyla qilmoq\" maʼnosiga tegishli."
+]
+},
+"854": {
+"d": [
+"A test done to find something out, or something a person has lived through and learned from.",
+"Проверка, которую проводят, чтобы что-то узнать, либо пережитое человеком и усвоенное им.",
+"Nimanidir aniqlash uchun oʻtkaziladigan sinov yoki inson boshidan kechirib saboq olgan narsa."
+],
+"s": [
+[
+"أَجْرَى الطُّلَّابُ تَجْرِبَةً فِي الْمُخْتَبَرِ.",
+[
+"The students carried out an experiment in the laboratory.",
+"Студенты провели опыт в лаборатории.",
+"Talabalar laboratoriyada tajriba oʻtkazdi."
+]
+],
+[
+"تَعَلَّمْتُ الْكَثِيرَ مِنْ تَجَارِبِي فِي الْحَيَاةِ.",
+[
+"I have learned a lot from my experiences in life.",
+"Я многому научился на своём жизненном опыте.",
+"Hayotiy tajribalarimdan koʻp narsa oʻrgandim."
+]
+]
+],
+"n": [
+"Skill gained over years of work is usually خِبْرَة, not تَجْرِبَة.",
+"Опыт как навык, накопленный за годы работы, обычно называют خِبْرَة, а не تَجْرِبَة.",
+"Yillar davomida ishda orttirilgan malaka odatda تَجْرِبَة emas, خِبْرَة deyiladi."
+]
+},
+"855": {
+"d": [
+"Not correct or not true; of a person, one who commits a sin or error.",
+"Неверный, не соответствующий истине; о человеке: совершающий грех или ошибку.",
+"Toʻgʻri yoki haqiqatga mos boʻlmagan; odam haqida: gunoh yoki xato qiluvchi."
+],
+"s": [
+[
+"هَذَا الْجَوَابُ خَاطِئٌ.",
+[
+"This answer is wrong.",
+"Этот ответ неправильный.",
+"Bu javob notoʻgʻri."
+]
+],
+[
+"عِنْدَكَ مَعْلُومَةٌ خَاطِئَةٌ عَنِ الْمَوْعِدِ.",
+[
+"You have wrong information about the appointment.",
+"У тебя неверные сведения о времени встречи.",
+"Uchrashuv vaqti haqida senda xato maʼlumot bor."
+]
+]
+],
+"n": [
+"To say that a person is mistaken, use مُخْطِئ: أَنْتَ مُخْطِئٌ.",
+"О человеке, который ошибается, говорят مُخْطِئ: أَنْتَ مُخْطِئٌ (ты ошибаешься).",
+"Yanglishayotgan odam haqida مُخْطِئ deyiladi: أَنْتَ مُخْطِئٌ (sen adashyapsan)."
+]
+},
+"856": {
+"d": [
+"Something that may happen or may be true, though it is not certain.",
+"То, что может произойти или оказаться верным, хотя это и не точно.",
+"Aniq boʻlmasa ham, yuz berishi yoki toʻgʻri chiqishi mumkin boʻlgan."
+],
+"s": [
+[
+"مِنَ الْمُحْتَمَلِ أَنْ يَنْزِلَ الْمَطَرُ غَدًا.",
+[
+"It is likely to rain tomorrow.",
+"Вероятно, завтра пойдёт дождь.",
+"Ertaga yomgʻir yogʻishi ehtimoli bor."
+]
+],
+[
+"هَذِهِ نَتِيجَةٌ مُحْتَمَلَةٌ.",
+[
+"This is a possible result.",
+"Это возможный результат.",
+"Bu ehtimoliy natija."
+]
+]
+],
+"n": [
+"The pattern مِنَ الْمُحْتَمَلِ أَنْ is followed by a subjunctive verb.",
+"После оборота مِنَ الْمُحْتَمَلِ أَنْ ставится глагол в сослагательном наклонении.",
+"مِنَ الْمُحْتَمَلِ أَنْ qolipidan keyin nasb holatidagi feʼl keladi."
+]
+},
+"857": {
+"d": [
+"The male of the domestic chicken, known for its loud crowing at dawn.",
+"Самец домашней курицы, известный громким криком на рассвете.",
+"Tong saharda baland qichqirishi bilan tanilgan xonaki tovuqning erkagi."
+],
+"s": [
+[
+"يَصِيحُ الدِّيكُ عِنْدَ الْفَجْرِ.",
+[
+"The rooster crows at dawn.",
+"Петух кричит на рассвете.",
+"Xoʻroz tongda qichqiradi."
+]
+],
+[
+"فِي الْمَزْرَعَةِ ثَلَاثَةُ دُيُوكٍ.",
+[
+"There are three roosters on the farm.",
+"На ферме три петуха.",
+"Fermada uchta xoʻroz bor."
+]
+]
+]
+},
+"858": {
+"d": [
+"The state of living, or the way a person lives and supports himself.",
+"Проживание, а также образ жизни человека и средства к его существованию.",
+"Yashash holati yoki insonning turmush tarzi va tirikchiligi."
+],
+"s": [
+[
+"عَيْشُ الْقَرْيَةِ هَادِئٌ وَبَسِيطٌ.",
+[
+"Village life is quiet and simple.",
+"Жизнь в деревне тихая и простая.",
+"Qishloqda yashash sokin va oddiy."
+]
+],
+[
+"لَا أَسْتَطِيعُ الْعَيْشَ بَعِيدًا عَنْ أَهْلِي.",
+[
+"I cannot live far from my family.",
+"Я не могу жить вдали от своей семьи.",
+"Oilamdan uzoqda yashay olmayman."
+]
+]
+],
+"n": [
+"In Egypt عَيْش is the everyday word for bread, and in the Gulf for rice.",
+"В Египте словом عَيْش называют хлеб, а в странах Залива рис.",
+"Misrda عَيْش deb nonni, Fors koʻrfazi mamlakatlarida esa guruchni aytishadi."
+]
+},
+"860": {
+"d": [
+"A rule that tells how something is done; also the base that supports something, or a military base.",
+"Правило, по которому что-то делается; также основание, опора или военная база.",
+"Biror ish qanday bajarilishini belgilovchi qoida; shuningdek tayanch asos yoki harbiy baza."
+],
+"s": [
+[
+"هَذِهِ قَاعِدَةٌ مُهِمَّةٌ فِي النَّحْوِ.",
+[
+"This is an important rule in grammar.",
+"Это важное правило грамматики.",
+"Bu grammatikadagi muhim qoida."
+]
+],
+[
+"نَتَعَلَّمُ قَوَاعِدَ التَّجْوِيدِ فِي الْمَسْجِدِ.",
+[
+"We learn the rules of tajweed at the mosque.",
+"Мы изучаем правила таджвида в мечети.",
+"Masjidda tajvid qoidalarini oʻrganamiz."
+]
+]
+]
+},
+"861": {
+"d": [
+"To move closer to someone or something, or to be near in time.",
+"Подходить ближе к кому-либо или чему-либо либо приближаться по времени.",
+"Kimgadir yoki nimagadir yaqin kelmoq yoki vaqt jihatidan yaqin qolmoq."
+],
+"s": [
+[
+"اِقْتَرَبَ مَوْعِدُ الِامْتِحَانِ.",
+[
+"The time of the exam has drawn near.",
+"Приблизилось время экзамена.",
+"Imtihon vaqti yaqinlashdi."
+]
+],
+[
+"لَا تَقْتَرِبْ مِنَ النَّارِ.",
+[
+"Do not go near the fire.",
+"Не подходи к огню.",
+"Olovga yaqinlashma."
+]
+]
+],
+"n": [
+"\"To\" is expressed with مِنْ here, not إِلَى.",
+"«К чему-то» здесь выражается предлогом مِنْ, а не إِلَى.",
+"Bu feʼl إِلَى bilan emas, مِنْ bilan ishlatiladi."
+]
+},
+"862": {
+"d": [
+"To say sorry for a mistake, or to politely excuse oneself from doing something.",
+"Просить прощения за ошибку либо вежливо отказываться от чего-либо.",
+"Xato uchun kechirim soʻramoq yoki biror ishdan xushmuomalalik bilan bosh tortmoq."
+],
+"s": [
+[
+"اِعْتَذَرَ الْوَلَدُ إِلَى أُمِّهِ.",
+[
+"The boy apologised to his mother.",
+"Мальчик извинился перед мамой.",
+"Bola onasidan uzr soʻradi."
+]
+],
+[
+"أَعْتَذِرُ عَنِ التَّأَخُّرِ.",
+[
+"I apologise for the delay.",
+"Прошу прощения за опоздание.",
+"Kechikkanim uchun uzr soʻrayman."
+]
+]
+],
+"n": [
+"Use إِلَى or لِـ for the person and عَنْ for the mistake.",
+"Человека вводят إِلَى или لِـ, а проступок вводит عَنْ.",
+"Kimdan uzr soʻralsa إِلَى yoki لِـ, nima uchun soʻralsa عَنْ ishlatiladi."
+]
+},
+"864": {
+"d": [
+"The act of picking one thing out of several, or the thing that is picked.",
+"Действие, когда из нескольких вещей берут одну, а также сам выбранный вариант.",
+"Bir nechta narsadan birini tanlab olish yoki tanlangan narsaning oʻzi."
+],
+"s": [
+[
+"كَانَ هَذَا اخْتِيَارًا جَيِّدًا.",
+[
+"This was a good choice.",
+"Это был хороший выбор.",
+"Bu yaxshi tanlov edi."
+]
+],
+[
+"لَدَيْنَا اخْتِيَارَاتٌ كَثِيرَةٌ.",
+[
+"We have many choices.",
+"У нас много вариантов выбора.",
+"Bizda tanlovlar koʻp."
+]
+]
+]
+},
+"865": {
+"d": [
+"Including everything, with nothing left out; the opposite of partial.",
+"Охватывающий всё без остатка; противоположность частичному.",
+"Hech narsani qoldirmay hammasini qamrab olgan; qismanning ziddi."
+],
+"s": [
+[
+"التَّكْلِفَةُ الْكُلِّيَّةُ أَلْفُ دِينَارٍ.",
+[
+"The total cost is one thousand dinars.",
+"Общая стоимость составляет тысячу динаров.",
+"Umumiy xarajat ming dinor."
+]
+],
+[
+"حَدَثَ كُسُوفٌ كُلِّيٌّ لِلشَّمْسِ.",
+[
+"There was a total eclipse of the sun.",
+"Произошло полное солнечное затмение.",
+"Quyosh toʻliq tutildi."
+]
+]
+],
+"n": [
+"The noun كُلِّيَّة means college or faculty; the adverb كُلِّيًّا means completely.",
+"Существительное كُلِّيَّة значит «факультет, колледж», а наречие كُلِّيًّا значит «полностью».",
+"كُلِّيَّة oti fakultet yoki kollej, كُلِّيًّا ravishi esa butunlay degani."
+]
+},
+"866": {
+"d": [
+"A small flat piece of stiff paper or plastic used for identity, payment, greetings or information.",
+"Небольшой кусок плотной бумаги или пластика для удостоверения личности, оплаты, поздравления или сведений.",
+"Shaxsni tasdiqlash, toʻlov, tabrik yoki maʼlumot uchun ishlatiladigan kichik qattiq qogʻoz yoki plastik."
+],
+"s": [
+[
+"نَسِيتُ بِطَاقَتِي فِي الْبَيْتِ.",
+[
+"I forgot my card at home.",
+"Я забыл свою карту дома.",
+"Kartamni uyda unutib qoldirdim."
+]
+],
+[
+"كَتَبَ الْأَطْفَالُ بِطَاقَاتٍ جَمِيلَةً لِلْمُعَلِّمَةِ.",
+[
+"The children wrote beautiful cards for the teacher.",
+"Дети написали красивые открытки учительнице.",
+"Bolalar oʻqituvchiga chiroyli tabriknomalar yozishdi."
+]
+]
+]
+},
+"867": {
+"d": [
+"To form a picture or idea in the mind of something that is not present or real.",
+"Создавать в уме образ того, чего нет перед глазами или на самом деле.",
+"Koʻz oldida yoki haqiqatda yoʻq narsani xayolda gavdalantirmoq."
+],
+"s": [
+[
+"تَخَيَّلْ أَنَّكَ تَطِيرُ فَوْقَ الْمَدِينَةِ.",
+[
+"Imagine that you are flying over the city.",
+"Представь, что ты летишь над городом.",
+"Shahar ustida uchayotganingni tasavvur qil."
+]
+],
+[
+"لَا أَتَخَيَّلُ حَيَاتِي بِلَا كُتُبٍ.",
+[
+"I cannot imagine my life without books.",
+"Я не представляю своей жизни без книг.",
+"Hayotimni kitoblarsiz tasavvur qilolmayman."
+]
+]
+]
+},
+"868": {
+"d": [
+"A place with houses and shops that is bigger than a village but smaller than a city.",
+"Населённый пункт больше деревни, но меньше города.",
+"Qishloqdan katta, lekin shahardan kichik aholi yashaydigan joy."
+],
+"s": [
+[
+"وُلِدَ أَبِي فِي بَلْدَةٍ صَغِيرَةٍ.",
+[
+"My father was born in a small town.",
+"Мой отец родился в маленьком городке.",
+"Otam kichik shaharchada tugʻilgan."
+]
+],
+[
+"تَشْتَهِرُ بَلْدَتُنَا بِالتُّفَّاحِ.",
+[
+"Our town is famous for its apples.",
+"Наш городок славится яблоками.",
+"Shaharchamiz olmasi bilan mashhur."
+]
+]
+],
+"n": [
+"The plural is بَلْدَات; do not confuse it with بَلَد (country), plural بِلَاد or بُلْدَان.",
+"Множественное число بَلْدَات; не путайте с بَلَد (страна), мн. ч. بِلَاد или بُلْدَان.",
+"Koʻpligi بَلْدَات; بَلَد (mamlakat, koʻpligi بِلَاد yoki بُلْدَان) bilan adashtirmang."
+]
+},
+"869": {
+"d": [
+"Before a past verb it means something happened often or for long; today also \"as long as\".",
+"Перед глаголом прошедшего времени значит «часто, давно»; сегодня также «пока, раз уж».",
+"Oʻtgan zamon feʼli oldida \"koʻpincha, anchadan beri\" degani; hozir \"modomiki\" maʼnosida ham keladi."
+],
+"s": [
+[
+"طَالَمَا حَلَمْتُ بِزِيَارَةِ مَكَّةَ.",
+[
+"I have long dreamed of visiting Mecca.",
+"Я давно мечтал посетить Мекку.",
+"Makkani ziyorat qilishni anchadan beri orzu qilganman."
+]
+],
+[
+"لَا تَقْلَقْ طَالَمَا أَنَا مَعَكَ.",
+[
+"Do not worry as long as I am with you.",
+"Не волнуйся, пока я с тобой.",
+"Modomiki men yoningda ekanman, xavotir olma."
+]
+]
+],
+"n": [
+"For \"as long as\", careful writers prefer مَا دَامَ.",
+"В значении «пока, раз» в строгом литературном языке предпочитают مَا دَامَ.",
+"\"Modomiki\" maʼnosida sof adabiy tilda مَا دَامَ afzal koʻriladi."
+]
+},
+"870": {
+"d": [
+"Something a person does regularly, almost without thinking, or a tradition shared by a people.",
+"То, что человек делает регулярно, почти не задумываясь, либо традиция народа.",
+"Inson muntazam, deyarli oʻylamasdan qiladigan ish yoki xalqning umumiy anʼanasi."
+],
+"s": [
+[
+"الْقِرَاءَةُ قَبْلَ النَّوْمِ عَادَةٌ جَمِيلَةٌ.",
+[
+"Reading before bed is a lovely habit.",
+"Чтение перед сном – хорошая привычка.",
+"Uxlashdan oldin kitob oʻqish yaxshi odat."
+]
+],
+[
+"لِكُلِّ شَعْبٍ عَادَاتُهُ وَتَقَالِيدُهُ.",
+[
+"Every people has its customs and traditions.",
+"У каждого народа свои обычаи и традиции.",
+"Har bir xalqning oʻz urf-odat va anʼanalari bor."
+]
+]
+],
+"n": [
+"The accusative عَادَةً is used as an adverb: usually.",
+"Форма винительного падежа عَادَةً употребляется как наречие: обычно.",
+"Nasb shakli عَادَةً ravish boʻlib keladi: odatda."
+]
+},
+"871": {
+"d": [
+"The person who owns or has something; also a friend or companion.",
+"Тот, кому что-то принадлежит или кто чем-то обладает; также друг, товарищ.",
+"Biror narsaning egasi; shuningdek doʻst, hamroh."
+],
+"s": [
+[
+"مَنْ صَاحِبُ هَذِهِ السَّيَّارَةِ؟",
+[
+"Who is the owner of this car?",
+"Кто хозяин этой машины?",
+"Bu mashinaning egasi kim?"
+]
+],
+[
+"خَرَجَ مُحَمَّدٌ مَعَ أَصْحَابِهِ.",
+[
+"Muhammad went out with his friends.",
+"Мухаммад вышел с друзьями.",
+"Muhammad doʻstlari bilan chiqib ketdi."
+]
+]
+],
+"n": [
+"The companions of the Prophet are called الصَّحَابَة, singular صَحَابِيّ.",
+"Сподвижников Пророка называют الصَّحَابَة, единственное число صَحَابِيّ.",
+"Paygʻambarning sahobalari الصَّحَابَة, birligi صَحَابِيّ deyiladi."
+]
+},
+"872": {
+"d": [
+"The star that gives the earth light and heat, or the light that comes from it.",
+"Звезда, дающая Земле свет и тепло, а также исходящий от неё свет.",
+"Yerga yorugʻlik va issiqlik beradigan yulduz yoki undan keladigan nur."
+],
+"s": [
+[
+"تُشْرِقُ الشَّمْسُ مِنَ الشَّرْقِ.",
+[
+"The sun rises in the east.",
+"Солнце восходит на востоке.",
+"Quyosh sharqdan chiqadi."
+]
+],
+[
+"جَلَسْنَا تَحْتَ شَمْسِ الرَّبِيعِ الدَّافِئَةِ.",
+[
+"We sat under the warm spring sun.",
+"Мы сидели под тёплым весенним солнцем.",
+"Bahorning iliq quyoshi ostida oʻtirdik."
+]
+]
+],
+"n": [
+"It is feminine without ة. Its ش assimilates the ل of ال, hence the name \"sun letters\".",
+"Слово женского рода без ة. Перед ش звук ل в ال уподобляется, отсюда название «солнечные буквы».",
+"ة siz muannas soʻz. ال dagi ل tovushi ش ga singib ketadi, \"shamsiy harflar\" nomi shundan."
+]
+},
+"873": {
+"d": [
+"To feel fear or worry that something bad may happen, or to fear with deep respect.",
+"Испытывать страх или опасение, что случится плохое, либо бояться с глубоким почтением.",
+"Yomon narsa yuz berishidan xavotirlanmoq yoki chuqur hurmat bilan qoʻrqmoq."
+],
+"s": [
+[
+"خَشِيَتِ الْأُمُّ عَلَى ابْنِهَا مِنَ الْبَرْدِ.",
+[
+"The mother feared that the cold would harm her son.",
+"Мать боялась, что сын замёрзнет.",
+"Ona oʻgʻlini sovuq urishidan qoʻrqdi."
+]
+],
+[
+"أَخْشَى أَنْ نَتَأَخَّرَ عَنِ الْقِطَارِ.",
+[
+"I am afraid we will be late for the train.",
+"Боюсь, что мы опоздаем на поезд.",
+"Poyezdga kechikib qolamizmi deb qoʻrqaman."
+]
+]
+]
+},
+"875": {
+"d": [
+"To tell someone that a mistake or bad result is their fault.",
+"Говорить кому-либо, что ошибка или плохой исход случились по его вине.",
+"Kimgadir xato yoki yomon natija uning aybi bilan boʻlganini aytmoq."
+],
+"s": [
+[
+"لَامَ الْمُدَرِّبُ اللَّاعِبَ عَلَى خَطَئِهِ.",
+[
+"The coach blamed the player for his mistake.",
+"Тренер упрекнул игрока за ошибку.",
+"Murabbiy oʻyinchini xatosi uchun koyidi."
+]
+],
+[
+"لَا تَلُمْ نَفْسَكَ عَلَى مَا حَدَثَ.",
+[
+"Do not blame yourself for what happened.",
+"Не вини себя в том, что случилось.",
+"Boʻlgan ish uchun oʻzingni ayblama."
+]
+]
+],
+"n": [
+"The person is a direct object; the reason takes عَلَى.",
+"Человек стоит прямым дополнением, а причина вводится через عَلَى.",
+"Shaxs vositasiz toʻldiruvchi boʻladi, sabab esa عَلَى bilan keladi."
+]
+},
+"876": {
+"d": [
+"The feeling that something good can happen, or the thing one wishes for.",
+"Чувство, что может случиться хорошее, а также то, чего человек желает.",
+"Yaxshi narsa yuz berishiga ishonch tuygʻusi yoki inson orzu qilgan narsa."
+],
+"s": [
+[
+"لَا تَفْقِدِ الْأَمَلَ أَبَدًا.",
+[
+"Never lose hope.",
+"Никогда не теряй надежду.",
+"Hech qachon umidingni yoʻqotma."
+]
+],
+[
+"لَنَا آمَالٌ كَبِيرَةٌ فِي الْمُسْتَقْبَلِ.",
+[
+"We have great hopes for the future.",
+"У нас большие надежды на будущее.",
+"Kelajakdan umidlarimiz katta."
+]
+]
+],
+"n": [
+"Do not confuse أَمَل (hope) with أَلَم (pain) or عَمَل (work).",
+"Не путайте أَمَل (надежда) с أَلَم (боль) и عَمَل (работа).",
+"أَمَل (umid) soʻzini أَلَم (ogʻriq) va عَمَل (ish) bilan adashtirmang."
+]
+},
+"877": {
+"d": [
+"Medical care or a method used to heal an illness or solve a problem.",
+"Медицинская помощь или способ, которыми лечат болезнь или устраняют проблему.",
+"Kasallikni tuzatish yoki muammoni bartaraf etish uchun qoʻllanadigan tibbiy yordam yoki usul."
+],
+"s": [
+[
+"يَحْتَاجُ الْمَرِيضُ إِلَى عِلَاجٍ طَوِيلٍ.",
+[
+"The patient needs long treatment.",
+"Больному нужно долгое лечение.",
+"Bemorga uzoq davolanish kerak."
+]
+],
+[
+"بَدَأَ الْعِلَاجُ فِي الْمُسْتَشْفَى أَمْسِ.",
+[
+"The treatment began at the hospital yesterday.",
+"Лечение в больнице началось вчера.",
+"Davolash kasalxonada kecha boshlandi."
+]
+]
+]
+},
+"878": {
+"d": [
+"Exact and free from mistakes; also very fine, small or delicate.",
+"Точный, без ошибок; также очень тонкий, мелкий или деликатный.",
+"Aniq va xatosiz; shuningdek juda mayda, ingichka yoki nozik."
+],
+"s": [
+[
+"أَعْطَانِي الطَّبِيبُ جَوَابًا دَقِيقًا.",
+[
+"The doctor gave me a precise answer.",
+"Врач дал мне точный ответ.",
+"Shifokor menga aniq javob berdi."
+]
+],
+[
+"هَذِهِ السَّاعَةُ دَقِيقَةٌ جِدًّا.",
+[
+"This watch is very accurate.",
+"Эти часы очень точные.",
+"Bu soat juda aniq."
+]
+]
+],
+"n": [
+"As nouns, دَقِيق means flour and دَقِيقَة means a minute.",
+"Как существительные دَقِيق значит «мука», а دَقِيقَة значит «минута».",
+"Ot sifatida دَقِيق un, دَقِيقَة esa daqiqa degani."
+]
+},
+"879": {
+"d": [
+"Having little length, height or duration; the opposite of long and tall.",
+"Имеющий малую длину, рост или продолжительность; противоположность длинному и высокому.",
+"Uzunligi, boʻyi yoki davomiyligi kam boʻlgan; uzun va balandning ziddi."
+],
+"s": [
+[
+"شَعْرُ أُخْتِي قَصِيرٌ.",
+[
+"My sister's hair is short.",
+"У моей сестры короткие волосы.",
+"Singlimning sochi kalta."
+]
+],
+[
+"قَرَأْنَا قِصَّةً قَصِيرَةً قَبْلَ النَّوْمِ.",
+[
+"We read a short story before sleeping.",
+"Перед сном мы прочитали короткий рассказ.",
+"Uxlashdan oldin qisqa hikoya oʻqidik."
+]
+]
+]
+}
+}

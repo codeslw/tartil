@@ -1,0 +1,2812 @@
+{
+"0": {
+"d": [
+"Links a verb to the word before it, like 'to' in 'want to go'; a present verb after it is subjunctive.",
+"Связывает глагол с предыдущим словом, как «чтобы» или инфинитив; глагол настоящего времени после него стоит в сослагательном наклонении (насб).",
+"Feʼlni oldingi soʻzga bogʻlaydi («-ish», «-ishni»); undan keyingi hozirgi zamon feʼli nasb holatida keladi."
+],
+"s": [
+[
+"أُرِيدُ أَنْ أَشْرَبَ الْمَاءَ.",
+[
+"I want to drink water.",
+"Я хочу выпить воды.",
+"Men suv ichmoqchiman."
+]
+],
+[
+"مِنَ الْمُهِمِّ أَنْ نَنَامَ مُبَكِّرًا.",
+[
+"It is important that we sleep early.",
+"Важно, чтобы мы ложились спать рано.",
+"Erta uxlashimiz muhim."
+]
+]
+],
+"n": [
+"Do not confuse it with أَنَّ, which is followed by a noun or pronoun, not a verb.",
+"Не путайте с أَنَّ, после которого идёт имя или местоимение, а не глагол.",
+"Uni أَنَّ bilan adashtirmang: أَنَّ dan keyin feʼl emas, ism yoki olmosh keladi."
+]
+},
+"1": {
+"d": [
+"Asks about a person ('who?') or refers to any person who does something ('whoever'); used only for people.",
+"Спрашивает о человеке («кто?») или обозначает любого, кто что-то делает («тот, кто»); употребляется только о людях.",
+"Odam haqida soʻraydi («kim?») yoki biror ishni qilgan har qanday kishini bildiradi («kimki»); faqat odamlarga ishlatiladi."
+],
+"s": [
+[
+"مَنْ هٰذَا الرَّجُلُ؟",
+[
+"Who is this man?",
+"Кто этот мужчина?",
+"Bu kishi kim?"
+]
+],
+[
+"مَنْ يَدْرُسْ يَنْجَحْ.",
+[
+"Whoever studies succeeds.",
+"Кто учится, тот добивается успеха.",
+"Kim oʻqisa, muvaffaqiyatga erishadi."
+]
+]
+],
+"n": [
+"Do not confuse مَنْ (who) with مِنْ (from); only the first vowel differs.",
+"Не путайте مَنْ (кто) с مِنْ (из, от): различается только первая гласная.",
+"مَنْ (kim) bilan مِنْ (-dan) ni adashtirmang: farqi faqat birinchi unlida."
+]
+},
+"2": {
+"d": [
+"Says that someone or something was, or will be, in a state or place; its predicate noun is accusative.",
+"Сообщает, что кто-то или что-то было или будет каким-то или где-то; именное сказуемое при нём стоит в винительном падеже.",
+"Kimdir yoki nimadir qandaydir holatda yoki joyda boʻlganini yoki boʻlishini bildiradi; uning ism kesimi nasb (tushum) holatida keladi."
+],
+"s": [
+[
+"كَانَ الْجَوُّ بَارِدًا أَمْسِ.",
+[
+"The weather was cold yesterday.",
+"Вчера погода была холодной.",
+"Kecha havo sovuq edi."
+]
+],
+[
+"سَيَكُونُ الدَّرْسُ سَهْلًا غَدًا.",
+[
+"The lesson will be easy tomorrow.",
+"Завтра урок будет лёгким.",
+"Ertaga dars oson boʻladi."
+]
+]
+],
+"n": [
+"Arabic uses no verb for 'is' in the present: الْجَوُّ بَارِدٌ means 'the weather is cold'.",
+"В настоящем времени глагол «быть» не нужен: الْجَوُّ بَارِدٌ значит «погода холодная».",
+"Hozirgi zamonda bu feʼl kerak emas: الْجَوُّ بَارِدٌ «havo sovuq» degani."
+]
+},
+"3": {
+"d": [
+"Answers 'no', makes a present verb negative ('do not'), or forbids an action when the verb after it is jussive.",
+"Означает «нет», отрицает глагол настоящего времени («не») или запрещает действие, если глагол после него стоит в усечённой форме.",
+"«Yoʻq» deb javob beradi, hozirgi zamon feʼlini inkor qiladi yoki jazm holatidagi feʼl bilan ishni taqiqlaydi."
+],
+"s": [
+[
+"لَا أَفْهَمُ هٰذِهِ الْكَلِمَةَ.",
+[
+"I do not understand this word.",
+"Я не понимаю это слово.",
+"Men bu soʻzni tushunmayapman."
+]
+],
+[
+"لَا تَلْعَبْ فِي الشَّارِعِ.",
+[
+"Do not play in the street.",
+"Не играй на улице.",
+"Koʻchada oʻynama."
+]
+]
+]
+},
+"4": {
+"d": [
+"Points to a masculine person or thing that is near; it stands alone or before a noun with ال.",
+"Указывает на близкий предмет или лицо мужского рода; стоит само по себе или перед именем с артиклем ال.",
+"Yaqindagi muzakkar (erkak jins) narsa yoki kishini koʻrsatadi; yakka oʻzi yoki ال li ism oldida keladi."
+],
+"s": [
+[
+"هٰذَا كِتَابٌ جَدِيدٌ.",
+[
+"This is a new book.",
+"Это новая книга.",
+"Bu yangi kitob."
+]
+],
+[
+"قَرَأْتُ هٰذَا الْكِتَابَ مَرَّتَيْنِ.",
+[
+"I read this book twice.",
+"Я прочитал эту книгу дважды.",
+"Men bu kitobni ikki marta oʻqidim."
+]
+]
+],
+"n": [
+"هٰذَا الْكِتَابُ means 'this book', but هٰذَا كِتَابٌ is a full sentence: 'this is a book'.",
+"هٰذَا الْكِتَابُ значит «эта книга», а هٰذَا كِتَابٌ уже целое предложение: «это книга».",
+"هٰذَا الْكِتَابُ «bu kitob» degani, هٰذَا كِتَابٌ esa toʻliq gap: «bu kitobdir»."
+]
+},
+"5": {
+"d": [
+"Shows the place inside which something is or the time during which it happens; the noun after it is genitive.",
+"Указывает место, внутри которого что-то находится, или время, когда что-то происходит; имя после него стоит в родительном падеже.",
+"Biror narsa ichida turgan joyni yoki ish boʻladigan vaqtni bildiradi; undan keyingi ism jar (qaratqich) holatida keladi."
+],
+"s": [
+[
+"أَخِي فِي الْمَدْرَسَةِ.",
+[
+"My brother is at school.",
+"Мой брат в школе.",
+"Akam maktabda."
+]
+],
+[
+"وُلِدْتُ فِي الصَّيْفِ.",
+[
+"I was born in the summer.",
+"Я родился летом.",
+"Men yozda tugʻilganman."
+]
+]
+]
+},
+"6": {
+"d": [
+"Shows that something is on or over a surface, or that a duty falls on someone; a genitive noun follows.",
+"Указывает, что нечто находится на поверхности или что на ком-то лежит обязанность; далее идёт имя в родительном падеже.",
+"Narsa biror yuza ustida ekanini yoki kimningdir zimmasida burch borligini bildiradi; undan keyin jar holatidagi ism keladi."
+],
+"s": [
+[
+"الْمِفْتَاحُ عَلَى الطَّاوِلَةِ.",
+[
+"The key is on the table.",
+"Ключ на столе.",
+"Kalit stol ustida."
+]
+],
+[
+"يَجِبُ عَلَى الطُّلَّابِ أَنْ يَحْضُرُوا.",
+[
+"The students must attend.",
+"Студенты обязаны присутствовать.",
+"Talabalar qatnashishi shart."
+]
+]
+],
+"n": [
+"Before attached pronouns the ending becomes ay: عَلَيْكَ (on you), عَلَيْهِ (on him).",
+"Перед слитными местоимениями конец меняется на «ай»: عَلَيْكَ (на тебе), عَلَيْهِ (на нём).",
+"Birikma olmoshlar oldida oxiri «ay» ga aylanadi: عَلَيْكَ (ustingda), عَلَيْهِ (ustida)."
+]
+},
+"7": {
+"d": [
+"Asks 'what?' before a noun, means 'what, that which' before a clause, or makes a past verb negative.",
+"Спрашивает «что?» перед именем, означает «то, что» перед придаточным предложением или отрицает глагол прошедшего времени.",
+"Ism oldida «nima?» deb soʻraydi, ergash gap oldida «nimaniki» maʼnosini beradi yoki oʻtgan zamon feʼlini inkor qiladi."
+],
+"s": [
+[
+"مَا اسْمُ هٰذَا الشَّارِعِ؟",
+[
+"What is the name of this street?",
+"Как называется эта улица?",
+"Bu koʻchaning nomi nima?"
+]
+],
+[
+"أَفْهَمُ مَا تَقُولُ.",
+[
+"I understand what you are saying.",
+"Я понимаю, что ты говоришь.",
+"Nima deyayotganingni tushunyapman."
+]
+]
+],
+"n": [
+"To ask 'what?' before a verb, use مَاذَا instead: مَاذَا تَفْعَلُ؟",
+"Чтобы спросить «что?» перед глаголом, используйте مَاذَا: مَاذَا تَفْعَلُ؟",
+"Feʼl oldida «nima?» deb soʻrash uchun مَاذَا ishlatiladi: مَاذَا تَفْعَلُ؟"
+]
+},
+"8": {
+"d": [
+"Points to a masculine person or thing that is far away, or refers back to something already mentioned.",
+"Указывает на далёкий предмет или лицо мужского рода либо отсылает к тому, о чём уже говорилось.",
+"Uzoqdagi muzakkar narsa yoki kishini koʻrsatadi yoki avval aytilgan gapga ishora qiladi."
+],
+"s": [
+[
+"ذٰلِكَ الْبَيْتُ قَدِيمٌ جِدًّا.",
+[
+"That house is very old.",
+"Тот дом очень старый.",
+"Oʻsha uy juda eski."
+]
+],
+[
+"مَنْ قَالَ لَكَ ذٰلِكَ؟",
+[
+"Who told you that?",
+"Кто тебе это сказал?",
+"Buni senga kim aytdi?"
+]
+]
+]
+},
+"10": {
+"d": [
+"Introduces a fact after verbs like 'know' or 'think'; the noun after it is accusative, or a pronoun is attached.",
+"Вводит сообщение после глаголов вроде «знать», «думать»; далее идёт имя в винительном падеже или слитное местоимение.",
+"«Bilmoq», «oʻylamoq» kabi feʼllardan keyin xabarni bogʻlaydi; undan keyin nasb holatidagi ism yoki birikma olmosh keladi."
+],
+"s": [
+[
+"أَعْرِفُ أَنَّ الِامْتِحَانَ صَعْبٌ.",
+[
+"I know that the exam is difficult.",
+"Я знаю, что экзамен трудный.",
+"Imtihon qiyinligini bilaman."
+]
+],
+[
+"أَظُنُّ أَنَّكَ عَلَى حَقٍّ.",
+[
+"I think that you are right.",
+"Я думаю, что ты прав.",
+"Menimcha, sen haqsan."
+]
+]
+],
+"n": [
+"After the verb قَالَ (to say) use إِنَّ, not أَنَّ.",
+"После глагола قَالَ (сказать) употребляется إِنَّ, а не أَنَّ.",
+"قَالَ (aytmoq) feʼlidan keyin أَنَّ emas, إِنَّ ishlatiladi."
+]
+},
+"11": {
+"d": [
+"Stands at the start of a sentence and turns it into a yes or no question without changing word order.",
+"Ставится в начале предложения и превращает его в вопрос с ответом «да» или «нет», не меняя порядка слов.",
+"Gap boshida kelib, soʻz tartibini oʻzgartirmasdan uni «ha» yoki «yoʻq» javobli soʻroqqa aylantiradi."
+],
+"s": [
+[
+"هَلْ تَتَكَلَّمُ الْعَرَبِيَّةَ؟",
+[
+"Do you speak Arabic?",
+"Ты говоришь по-арабски?",
+"Arabcha gapirasanmi?"
+]
+],
+[
+"هَلِ الْمَطْعَمُ مَفْتُوحٌ الْآنَ؟",
+[
+"Is the restaurant open now?",
+"Ресторан сейчас открыт?",
+"Restoran hozir ochiqmi?"
+]
+]
+],
+"n": [
+"Before a word with ال it is read هَلِ, with a helping kasra.",
+"Перед словом с артиклем ال читается هَلِ, со вспомогательной касрой.",
+"ال li soʻz oldida yordamchi kasra bilan هَلِ deb oʻqiladi."
+]
+},
+"12": {
+"d": [
+"Asks what someone does, says or wants; it is normally followed directly by a verb.",
+"Спрашивает, что кто-то делает, говорит или хочет; обычно сразу после него стоит глагол.",
+"Kimdir nima qilishi, aytishi yoki xohlashini soʻraydi; odatda undan keyin darhol feʼl keladi."
+],
+"s": [
+[
+"مَاذَا تَفْعَلُ الْآنَ؟",
+[
+"What are you doing now?",
+"Что ты сейчас делаешь?",
+"Hozir nima qilyapsan?"
+]
+],
+[
+"لَا أَعْرِفُ مَاذَا أَقُولُ.",
+[
+"I do not know what to say.",
+"Я не знаю, что сказать.",
+"Nima deyishni bilmayman."
+]
+]
+]
+},
+"13": {
+"d": [
+"Joins words or sentences as 'and'; it is written attached to the next word, which keeps the same case.",
+"Соединяет слова или предложения («и»); пишется слитно со следующим словом, которое стоит в том же падеже.",
+"Soʻz yoki gaplarni «va» deb bogʻlaydi; keyingi soʻzga qoʻshib yoziladi va u oldingisi bilan bir xil holatda keladi."
+],
+"s": [
+[
+"أُحِبُّ الشَّايَ وَالْقَهْوَةَ.",
+[
+"I like tea and coffee.",
+"Я люблю чай и кофе.",
+"Men choy va qahvani yaxshi koʻraman."
+]
+],
+[
+"دَخَلَ خَالِدٌ وَجَلَسَ.",
+[
+"Khalid came in and sat down.",
+"Халид вошёл и сел.",
+"Xolid kirdi va oʻtirdi."
+]
+]
+],
+"n": [
+"In a list, Arabic repeats وَ before every item instead of using commas.",
+"При перечислении وَ повторяется перед каждым словом, а не заменяется запятой.",
+"Sanashda vergul oʻrniga وَ har bir soʻz oldida takrorlanadi."
+]
+},
+"14": {
+"d": [
+"Shows the place where the speaker is, close by; it never changes its form.",
+"Обозначает место, где находится говорящий, то есть рядом; форма слова никогда не меняется.",
+"Soʻzlovchi turgan yaqin joyni bildiradi; bu soʻzning shakli hech qachon oʻzgarmaydi."
+],
+"s": [
+[
+"نَحْنُ نَسْكُنُ هُنَا.",
+[
+"We live here.",
+"Мы живём здесь.",
+"Biz shu yerda yashaymiz."
+]
+],
+[
+"تَعَالَ إِلَى هُنَا مِنْ فَضْلِكَ.",
+[
+"Come here, please.",
+"Иди сюда, пожалуйста.",
+"Iltimos, bu yerga kel."
+]
+]
+]
+},
+"15": {
+"d": [
+"Placed before a name or title to call or address someone; a single name after it is nominative without tanwin.",
+"Ставится перед именем или званием при обращении; одиночное имя после него стоит в именительном падеже без танвина.",
+"Kimnidir chaqirish yoki unga murojaat qilishda ism oldidan qoʻyiladi; undan keyingi yakka ism tanvinsiz damma bilan keladi."
+],
+"s": [
+[
+"يَا مُحَمَّدُ، أَيْنَ أَنْتَ؟",
+[
+"Muhammad, where are you?",
+"Мухаммад, где ты?",
+"Ey Muhammad, qayerdasan?"
+]
+],
+[
+"يَا طَالِبَ الْعِلْمِ، لَا تَيْأَسْ.",
+[
+"O seeker of knowledge, do not despair.",
+"О ищущий знания, не отчаивайся.",
+"Ey ilm tolibi, umidsizlanma."
+]
+]
+],
+"n": [
+"If the person called is the first part of an idafa, it takes fatha: يَا طَالِبَ الْعِلْمِ. Before ال use أَيُّهَا.",
+"Если обращение является первой частью идафы, оно получает фатху: يَا طَالِبَ الْعِلْمِ. Перед ال нужно أَيُّهَا.",
+"Murojaat izofaning birinchi qismi boʻlsa, fatha oladi: يَا طَالِبَ الْعِلْمِ. ال oldidan أَيُّهَا ishlatiladi."
+]
+},
+"16": {
+"d": [
+"Stands before a past verb to stress that the action really happened or is already complete.",
+"Ставится перед глаголом прошедшего времени и подчёркивает, что действие действительно произошло или уже завершено.",
+"Oʻtgan zamon feʼli oldida kelib, ish haqiqatan sodir boʻlganini yoki allaqachon tugaganini taʼkidlaydi."
+],
+"s": [
+[
+"لَقَدْ نَسِيتُ مِفْتَاحِي فِي الْبَيْتِ.",
+[
+"I have forgotten my key at home.",
+"Я забыл свой ключ дома.",
+"Men kalitimni uyda unutibman."
+]
+],
+[
+"لَقَدْ وَصَلَ الضُّيُوفُ.",
+[
+"The guests have arrived.",
+"Гости уже прибыли.",
+"Mehmonlar yetib kelishdi."
+]
+]
+]
+},
+"17": {
+"d": [
+"Introduces a condition that may or may not happen; present verbs in both parts of the sentence are jussive.",
+"Вводит условие, которое может исполниться или нет; глаголы настоящего времени в обеих частях стоят в усечённой форме.",
+"Bajarilishi ham, bajarilmasligi ham mumkin boʻlgan shartni bildiradi; ikkala qismdagi hozirgi zamon feʼllari jazm holatida keladi."
+],
+"s": [
+[
+"إِنْ تَدْرُسْ تَنْجَحْ.",
+[
+"If you study, you will succeed.",
+"Если будешь учиться, добьёшься успеха.",
+"Agar oʻqisang, muvaffaqiyatga erishasan."
+]
+],
+[
+"سَأَزُورُكَ غَدًا إِنْ شَاءَ اللّٰهُ.",
+[
+"I will visit you tomorrow, God willing.",
+"Завтра я навещу тебя, если пожелает Аллах.",
+"Ertaga seni koʻrgani boraman, inshaalloh."
+]
+]
+],
+"n": [
+"In 'God willing' write إِنْ separately from شَاءَ; do not join them as إنشاء.",
+"В выражении «если пожелает Аллах» إِنْ пишется отдельно от شَاءَ, а не слитно إنشاء.",
+"«Inshaalloh» iborasida إِنْ soʻzi شَاءَ dan ajratib yoziladi, إنشاء deb qoʻshib yozilmaydi."
+]
+},
+"18": {
+"d": [
+"Attached to a noun it shows owner, receiver or purpose; attached to a present verb it means 'in order to'.",
+"С именем указывает на владельца, получателя или цель; с глаголом настоящего времени означает «чтобы».",
+"Ismga qoʻshilib ega, oluvchi yoki maqsadni bildiradi; hozirgi zamon feʼliga qoʻshilib «uchun» maʼnosini beradi."
+],
+"s": [
+[
+"هٰذَا الْكِتَابُ لِأُخْتِي.",
+[
+"This book belongs to my sister.",
+"Эта книга принадлежит моей сестре.",
+"Bu kitob opamniki."
+]
+],
+[
+"ذَهَبْتُ إِلَى السُّوقِ لِأَشْتَرِيَ الْخُبْزَ.",
+[
+"I went to the market to buy bread.",
+"Я пошёл на рынок, чтобы купить хлеб.",
+"Men non sotib olish uchun bozorga bordim."
+]
+]
+],
+"n": [
+"With ال the alif disappears: لِ + الْوَلَدِ gives لِلْوَلَدِ. With most pronouns it becomes لَـ: لَكَ, لَهُ.",
+"С артиклем ال алиф исчезает: لِ + الْوَلَدِ даёт لِلْوَلَدِ. С большинством местоимений звучит لَـ: لَكَ, لَهُ.",
+"ال bilan kelganda alif tushadi: لِ + الْوَلَدِ = لِلْوَلَدِ. Koʻp olmoshlar bilan لَـ boʻladi: لَكَ, لَهُ."
+]
+},
+"19": {
+"d": [
+"A prefix that adds strong emphasis; it is attached to a verb, or to the predicate after إِنَّ, without changing the case.",
+"Приставка, усиливающая утверждение; присоединяется к глаголу или к сказуемому после إِنَّ и не меняет падежа.",
+"Gapni kuchli taʼkidlovchi old qoʻshimcha; feʼlga yoki إِنَّ dan keyingi kesimga qoʻshiladi va holatni oʻzgartirmaydi."
+],
+"s": [
+[
+"إِنَّ الْجَوَّ لَجَمِيلٌ الْيَوْمَ.",
+[
+"The weather is truly beautiful today.",
+"Погода сегодня поистине прекрасная.",
+"Bugun havo haqiqatan ham ajoyib."
+]
+],
+[
+"لَأُسَاعِدَنَّكَ فِي هٰذَا الْعَمَلِ.",
+[
+"I will certainly help you with this work.",
+"Я непременно помогу тебе в этой работе.",
+"Bu ishda senga albatta yordam beraman."
+]
+]
+],
+"n": [
+"Do not confuse it with لِـ (for, to), which has a kasra and puts the noun in the genitive.",
+"Не путайте с لِـ (для, к): у него касра, и имя после него стоит в родительном падеже.",
+"Uni kasrali لِـ (uchun, -ga) bilan adashtirmang: undan keyingi ism jar holatida keladi."
+]
+},
+"20": {
+"d": [
+"Any object, matter or fact that is not named exactly; with a negative it means 'nothing'.",
+"Любой предмет, дело или явление, не названное точно; с отрицанием означает «ничего».",
+"Aniq nomi aytilmagan har qanday buyum, ish yoki hodisa; inkor bilan «hech narsa» maʼnosini beradi."
+],
+"s": [
+[
+"هٰذَا شَيْءٌ غَرِيبٌ.",
+[
+"This is a strange thing.",
+"Это странная вещь.",
+"Bu gʻalati narsa."
+]
+],
+[
+"اِشْتَرَيْتُ أَشْيَاءَ كَثِيرَةً مِنَ السُّوقِ.",
+[
+"I bought many things from the market.",
+"Я купил на рынке много вещей.",
+"Men bozordan koʻp narsa sotib oldim."
+]
+]
+],
+"n": [
+"The plural أَشْيَاء never takes tanwin.",
+"Множественное число أَشْيَاء никогда не принимает танвин.",
+"Koʻplik shakli أَشْيَاء hech qachon tanvin olmaydi."
+]
+},
+"21": {
+"d": [
+"To have a wish for something or intend to do it; followed by a direct object or by أَنْ with a verb.",
+"Желать чего-либо или намереваться что-то сделать; далее идёт прямое дополнение или أَنْ с глаголом.",
+"Biror narsani istamoq yoki qilishni niyat qilmoq; undan keyin toʻldiruvchi yoki أَنْ bilan feʼl keladi."
+],
+"s": [
+[
+"أُرِيدُ كُوبًا مِنَ الْمَاءِ.",
+[
+"I want a glass of water.",
+"Я хочу стакан воды.",
+"Men bir stakan suv xohlayman."
+]
+],
+[
+"أَرَادَتْ مَرْيَمُ أَنْ تَنَامَ.",
+[
+"Maryam wanted to sleep.",
+"Марьям хотела спать.",
+"Maryam uxlamoqchi edi."
+]
+]
+]
+},
+"22": {
+"d": [
+"Means 'every' before an indefinite singular noun and 'all, the whole' before a definite one; the noun after it is genitive.",
+"Перед неопределённым именем в единственном числе значит «каждый», перед определённым «весь, все»; имя после него в родительном падеже.",
+"Noaniq birlikdagi ism oldida «har bir», aniq ism oldida «hamma, butun» maʼnosini beradi; undan keyingi ism jar holatida keladi."
+],
+"s": [
+[
+"لِكُلِّ طَالِبٍ كِتَابٌ.",
+[
+"Every student has a book.",
+"У каждого ученика есть книга.",
+"Har bir oʻquvchining kitobi bor."
+]
+],
+[
+"أَكَلْنَا كُلَّ الْخُبْزِ.",
+[
+"We ate all the bread.",
+"Мы съели весь хлеб.",
+"Biz hamma nonni yeb qoʻydik."
+]
+]
+]
+},
+"23": {
+"d": [
+"Shows that people or things are together, or that someone has something on him; the noun after it is genitive.",
+"Показывает, что люди или предметы вместе или что у кого-то есть что-то при себе; имя после него в родительном падеже.",
+"Odamlar yoki narsalar birga ekanini yoki kimdadir biror narsa borligini bildiradi; undan keyingi ism jar holatida keladi."
+],
+"s": [
+[
+"ذَهَبْتُ مَعَ أَبِي إِلَى الْمَسْجِدِ.",
+[
+"I went with my father to the mosque.",
+"Я пошёл с отцом в мечеть.",
+"Men otam bilan masjidga bordim."
+]
+],
+[
+"هَلْ مَعَكَ قَلَمٌ؟",
+[
+"Do you have a pen with you?",
+"У тебя есть с собой ручка?",
+"Yoningda ruchka bormi?"
+]
+]
+],
+"n": [
+"Use مَعَ for company, but بِـ for a tool: كَتَبْتُ بِالْقَلَمِ (I wrote with the pen).",
+"مَعَ означает «вместе с кем-то», а для орудия нужно بِـ: كَتَبْتُ بِالْقَلَمِ (я писал ручкой).",
+"مَعَ hamrohlikni bildiradi, vosita uchun esa بِـ ishlatiladi: كَتَبْتُ بِالْقَلَمِ (ruchka bilan yozdim)."
+]
+},
+"24": {
+"d": [
+"Said to accept something or agree, or to move on to the next step in a conversation.",
+"Говорят, чтобы согласиться с чем-то или перейти к следующему шагу в разговоре.",
+"Biror narsaga rozi boʻlganda yoki suhbatda keyingi ishga oʻtayotganda aytiladi."
+],
+"s": [
+[
+"حَسَنًا، سَأَنْتَظِرُكَ هُنَا.",
+[
+"Okay, I will wait for you here.",
+"Хорошо, я подожду тебя здесь.",
+"Xoʻp, seni shu yerda kutaman."
+]
+],
+[
+"حَسَنًا، لِنَبْدَأِ الدَّرْسَ.",
+[
+"All right, let us start the lesson.",
+"Ладно, давайте начнём урок.",
+"Mayli, darsni boshlaylik."
+]
+]
+]
+},
+"26": {
+"d": [
+"Introduces the topic of speech ('about') or shows moving away from something; the noun after it is genitive.",
+"Вводит тему речи («о, об») или показывает удаление от чего-либо; имя после него в родительном падеже.",
+"Gap mavzusini («haqida») yoki biror narsadan uzoqlashishni bildiradi; undan keyingi ism jar holatida keladi."
+],
+"s": [
+[
+"سَأَلَنِي الْمُعَلِّمُ عَنْ وَاجِبِي.",
+[
+"The teacher asked me about my homework.",
+"Учитель спросил меня о домашнем задании.",
+"Oʻqituvchi mendan uy vazifam haqida soʻradi."
+]
+],
+[
+"اِبْتَعِدْ عَنِ النَّارِ.",
+[
+"Stay away from the fire.",
+"Отойди от огня.",
+"Olovdan uzoqroq tur."
+]
+]
+],
+"n": [
+"Before ال it is read عَنِ, with a helping kasra.",
+"Перед артиклем ال читается عَنِ, со вспомогательной касрой.",
+"ال oldida yordamchi kasra bilan عَنِ deb oʻqiladi."
+]
+},
+"x1": {
+"d": [
+"Points to a feminine person or thing that is near, and also to a group of things (non-human plural).",
+"Указывает на близкий предмет или лицо женского рода, а также на множество предметов (не людей).",
+"Yaqindagi muannas (ayol jins) narsa yoki kishini, shuningdek, koʻplikdagi narsalarni (odam emas) koʻrsatadi."
+],
+"s": [
+[
+"هٰذِهِ السَّيَّارَةُ سَرِيعَةٌ.",
+[
+"This car is fast.",
+"Эта машина быстрая.",
+"Bu mashina tez yuradi."
+]
+],
+[
+"هٰذِهِ كُتُبٌ مُفِيدَةٌ.",
+[
+"These are useful books.",
+"Это полезные книги.",
+"Bular foydali kitoblar."
+]
+]
+],
+"n": [
+"For plurals of people use هٰؤُلَاءِ, not هٰذِهِ.",
+"О нескольких людях говорят هٰؤُلَاءِ, а не هٰذِهِ.",
+"Bir necha odam haqida هٰذِهِ emas, هٰؤُلَاءِ ishlatiladi."
+]
+},
+"28": {
+"d": [
+"A prefix showing the tool, means or place of an action ('with, by, in'); the noun after it is genitive.",
+"Приставной предлог, указывающий орудие, способ или место действия; имя после него стоит в родительном падеже.",
+"Ishning quroli, usuli yoki joyini bildiruvchi old koʻmakchi («bilan», «-da»); undan keyingi ism jar holatida keladi."
+],
+"s": [
+[
+"أَكْتُبُ اسْمِي بِالْقَلَمِ.",
+[
+"I write my name with the pen.",
+"Я пишу своё имя ручкой.",
+"Men ismimni ruchka bilan yozaman."
+]
+],
+[
+"سَافَرْنَا إِلَى الْمَدِينَةِ بِقِطَارٍ سَرِيعٍ.",
+[
+"We travelled to the city by a fast train.",
+"Мы поехали в город на скором поезде.",
+"Biz shaharga tezyurar poyezdda bordik."
+]
+]
+]
+},
+"29": {
+"d": [
+"Shows that someone has something or that something is at a person or place; the noun after it is genitive.",
+"Показывает, что у кого-то что-то есть или что нечто находится при ком-то; имя после него в родительном падеже.",
+"Kimdadir biror narsa borligini yoki narsa kimningdir huzurida ekanini bildiradi; undan keyingi ism jar holatida keladi."
+],
+"s": [
+[
+"لَدَى أَخِي سَيَّارَةٌ جَدِيدَةٌ.",
+[
+"My brother has a new car.",
+"У моего брата новая машина.",
+"Akamning yangi mashinasi bor."
+]
+],
+[
+"لَدَيَّ سُؤَالٌ يَا أُسْتَاذُ.",
+[
+"I have a question, teacher.",
+"У меня есть вопрос, учитель.",
+"Ustoz, menda savol bor."
+]
+]
+],
+"n": [
+"With pronouns the ending becomes ay: لَدَيَّ (I have), لَدَيْكَ (you have), لَدَيْهِ (he has).",
+"С местоимениями конец меняется на «ай»: لَدَيَّ (у меня), لَدَيْكَ (у тебя), لَدَيْهِ (у него).",
+"Olmoshlar bilan oxiri «ay» ga aylanadi: لَدَيَّ (menda), لَدَيْكَ (senda), لَدَيْهِ (unda)."
+]
+},
+"30": {
+"d": [
+"To express something in words; it introduces direct speech or a report beginning with إِنَّ.",
+"Выражать что-либо словами; вводит прямую речь или сообщение, начинающееся с إِنَّ.",
+"Fikrni soʻz bilan ifodalamoq; koʻchirma gapni yoki إِنَّ bilan boshlanadigan xabarni kiritadi."
+],
+"s": [
+[
+"قَالَ أَبِي إِنَّ الطَّرِيقَ طَوِيلٌ.",
+[
+"My father said that the road is long.",
+"Отец сказал, что дорога длинная.",
+"Otam yoʻl uzoq ekanini aytdi."
+]
+],
+[
+"مَاذَا تَقُولُ أُمُّكَ؟",
+[
+"What does your mother say?",
+"Что говорит твоя мама?",
+"Onang nima deydi?"
+]
+]
+],
+"n": [
+"The person you speak to takes لِـ: قُلْتُ لَهُ (I said to him).",
+"Тот, кому говорят, вводится предлогом لِـ: قُلْتُ لَهُ (я сказал ему).",
+"Gap aytilgan kishi لِـ bilan keladi: قُلْتُ لَهُ (unga aytdim)."
+]
+},
+"31": {
+"d": [
+"Addresses one male person as the subject of the sentence; no verb 'are' is needed after it.",
+"Обращение к одному лицу мужского пола в роли подлежащего; глагол-связка после него не нужен.",
+"Bir erkak kishiga murojaat qilib, gapning egasi boʻlib keladi; undan keyin bogʻlama feʼl kerak emas."
+],
+"s": [
+[
+"أَنْتَ صَدِيقٌ مُخْلِصٌ.",
+[
+"You are a loyal friend.",
+"Ты верный друг.",
+"Sen sodiq doʻstsan."
+]
+],
+[
+"هَلْ أَنْتَ مِنْ مِصْرَ؟",
+[
+"Are you from Egypt?",
+"Ты из Египта?",
+"Sen Misrdanmisan?"
+]
+]
+]
+},
+"32": {
+"d": [
+"Addresses one female person as the subject of the sentence; adjectives and verbs after it are feminine.",
+"Обращение к одному лицу женского пола в роли подлежащего; прилагательные и глаголы после него стоят в женском роде.",
+"Bir ayol kishiga murojaat qilib, gapning egasi boʻlib keladi; undan keyingi sifat va feʼllar muannas boʻladi."
+],
+"s": [
+[
+"أَنْتِ طَالِبَةٌ مُجْتَهِدَةٌ.",
+[
+"You are a hardworking student.",
+"Ты старательная ученица.",
+"Sen tirishqoq oʻquvchisan."
+]
+],
+[
+"مِنْ أَيْنَ أَنْتِ يَا مَرْيَمُ؟",
+[
+"Where are you from, Maryam?",
+"Откуда ты, Марьям?",
+"Sen qayerdansan, Maryam?"
+]
+]
+],
+"n": [
+"Only the last vowel differs from the masculine: أَنْتَ (man), أَنْتِ (woman).",
+"От мужской формы отличается только последней гласной: أَنْتَ (мужчина), أَنْتِ (женщина).",
+"Erkak shaklidan faqat oxirgi unlisi bilan farq qiladi: أَنْتَ (erkak), أَنْتِ (ayol)."
+]
+},
+"33": {
+"d": [
+"Introduces an explanation of the word before it, like 'that is'; the explaining noun takes the same case.",
+"Вводит пояснение к предыдущему слову («то есть»); поясняющее имя стоит в том же падеже.",
+"Oldingi soʻzning izohini kiritadi («yaʼni»); izohlovchi ism oʻsha soʻz bilan bir xil holatda keladi."
+],
+"s": [
+[
+"سَأُسَافِرُ بَعْدَ يَوْمَيْنِ، أَيْ يَوْمَ الْجُمُعَةِ.",
+[
+"I will travel in two days, that is, on Friday.",
+"Я уеду через два дня, то есть в пятницу.",
+"Ikki kundan keyin, yaʼni juma kuni safarga chiqaman."
+]
+],
+[
+"زُرْنَا الْعَاصِمَةَ، أَيِ الْقَاهِرَةَ.",
+[
+"We visited the capital, that is, Cairo.",
+"Мы посетили столицу, то есть Каир.",
+"Biz poytaxtga, yaʼni Qohiraga bordik."
+]
+]
+],
+"n": [
+"Do not confuse it with أَيّ (which, any), which has a shadda and case endings.",
+"Не путайте с أَيّ (какой, любой): у него шадда и падежные окончания.",
+"Uni أَيّ (qaysi, har qanday) bilan adashtirmang: unda tashdid va holat qoʻshimchalari bor."
+]
+},
+"34": {
+"d": [
+"Gives a positive answer to a question or confirms what someone has just said.",
+"Даёт утвердительный ответ на вопрос или подтверждает только что сказанное.",
+"Savolga tasdiq javobini beradi yoki hozirgina aytilgan gapni tasdiqlaydi."
+],
+"s": [
+[
+"نَعَمْ، أَنَا جَاهِزٌ.",
+[
+"Yes, I am ready.",
+"Да, я готов.",
+"Ha, men tayyorman."
+]
+],
+[
+"قَالَتِ الْمُعَلِّمَةُ: نَعَمْ، هٰذَا صَحِيحٌ.",
+[
+"The teacher said: yes, this is correct.",
+"Учительница сказала: да, это верно.",
+"Oʻqituvchi dedi: ha, bu toʻgʻri."
+]
+]
+],
+"n": [
+"To contradict a negative question ('Isn't it...?' 'Yes, it is') use بَلَى, not نَعَمْ.",
+"Чтобы возразить на отрицательный вопрос («Разве не...?» «Нет, да!»), говорят بَلَى, а не نَعَمْ.",
+"Inkorli savolga («...emasmi?») tasdiq javobi berishda نَعَمْ emas, بَلَى ishlatiladi."
+]
+},
+"35": {
+"d": [
+"An old short word for 'this', now used mostly in fixed phrases such as مَنْ ذَا (who is it) and هَا أَنَا ذَا.",
+"Старая краткая форма слова «этот»; сейчас встречается в основном в устойчивых оборотах: مَنْ ذَا (кто же) и هَا أَنَا ذَا.",
+"«Bu» soʻzining qadimgi qisqa shakli; hozir asosan مَنْ ذَا (kim ekan) va هَا أَنَا ذَا kabi turgʻun iboralarda uchraydi."
+],
+"s": [
+[
+"مَنْ ذَا الَّذِي يَطْرُقُ الْبَابَ؟",
+[
+"Who is it that is knocking at the door?",
+"Кто же это стучит в дверь?",
+"Eshikni taqillatayotgan kim ekan?"
+]
+],
+[
+"هَا أَنَا ذَا، مَاذَا تُرِيدُ؟",
+[
+"Here I am, what do you want?",
+"Вот и я, чего ты хочешь?",
+"Mana men, nima istaysan?"
+]
+]
+],
+"n": [
+"The same spelling ذَا is also the accusative of ذُو (having): رَجُلًا ذَا عِلْمٍ (a man of knowledge).",
+"Так же пишется винительный падеж слова ذُو (обладающий): رَجُلًا ذَا عِلْمٍ (человека знания).",
+"ذُو (ega) soʻzining nasb holati ham xuddi shunday yoziladi: رَجُلًا ذَا عِلْمٍ (ilmli kishini)."
+]
+},
+"36": {
+"d": [
+"Makes the past negative ('did not'), although the verb after it has the present form in the jussive.",
+"Отрицает действие в прошлом («не сделал»), хотя глагол после него стоит в усечённой форме настоящего времени.",
+"Oʻtgan zamondagi ishni inkor qiladi («-madi»), lekin undan keyingi feʼl hozirgi zamon shaklida, jazm holatida keladi."
+],
+"s": [
+[
+"لَمْ أَنَمْ جَيِّدًا أَمْسِ.",
+[
+"I did not sleep well yesterday.",
+"Вчера я плохо спал.",
+"Kecha yaxshi uxlamadim."
+]
+],
+[
+"لَمْ يَصِلِ الْقِطَارُ بَعْدُ.",
+[
+"The train has not arrived yet.",
+"Поезд ещё не прибыл.",
+"Poyezd hali yetib kelmadi."
+]
+]
+],
+"n": [
+"Never put a past verb after it: say لَمْ يَذْهَبْ, not لَمْ ذَهَبَ.",
+"После него нельзя ставить глагол прошедшего времени: لَمْ يَذْهَبْ, а не لَمْ ذَهَبَ.",
+"Undan keyin oʻtgan zamon feʼli kelmaydi: لَمْ ذَهَبَ emas, لَمْ يَذْهَبْ deyiladi."
+]
+},
+"37": {
+"d": [
+"Asks for the reason or purpose of something; it is a short form of لِمَاذَا and stands before a verb.",
+"Спрашивает о причине или цели; это краткая форма слова لِمَاذَا, которая стоит перед глаголом.",
+"Biror ishning sababi yoki maqsadini soʻraydi; لِمَاذَا soʻzining qisqa shakli boʻlib, feʼl oldida keladi."
+],
+"s": [
+[
+"لِمَ تَأَخَّرْتَ الْيَوْمَ؟",
+[
+"Why were you late today?",
+"Почему ты сегодня опоздал?",
+"Nega bugun kechikding?"
+]
+],
+[
+"لِمَ لَا تَأْكُلُ مَعَنَا؟",
+[
+"Why don't you eat with us?",
+"Почему бы тебе не поесть с нами?",
+"Nega biz bilan ovqatlanmaysan?"
+]
+]
+],
+"n": [
+"Do not confuse لِمَ (why) with لَمْ (did not).",
+"Не путайте لِمَ (почему) с لَمْ (не, о прошлом).",
+"لِمَ (nega) bilan لَمْ (-madi) ni adashtirmang."
+]
+},
+"38": {
+"d": [
+"A matter or affair that concerns someone; also an instruction that a person must obey.",
+"Дело или вопрос, который кого-то касается; также приказ, который нужно выполнить.",
+"Kimgadir tegishli ish yoki masala; shuningdek, bajarilishi shart boʻlgan buyruq."
+],
+"s": [
+[
+"هٰذَا أَمْرٌ مُهِمٌّ.",
+[
+"This is an important matter.",
+"Это важное дело.",
+"Bu muhim masala."
+]
+],
+[
+"نَاقَشَ الْمُدِيرُ أُمُورًا كَثِيرَةً.",
+[
+"The director discussed many matters.",
+"Директор обсудил много вопросов.",
+"Direktor koʻp masalalarni muhokama qildi."
+]
+]
+],
+"n": [
+"The plural depends on the meaning: أُمُور are matters, أَوَامِر are orders.",
+"Множественное число зависит от значения: أُمُور означает «дела», أَوَامِر означает «приказы».",
+"Koʻpligi maʼnoga bogʻliq: أُمُور ishlar, أَوَامِر esa buyruqlar."
+]
+},
+"39": {
+"d": [
+"Before a past verb it shows the action is already done; before a present verb it means 'may, might'.",
+"Перед глаголом прошедшего времени показывает, что действие уже совершилось; перед настоящим означает «возможно, может».",
+"Oʻtgan zamon feʼli oldida ish allaqachon boʻlganini, hozirgi zamon feʼli oldida esa «ehtimol» maʼnosini bildiradi."
+],
+"s": [
+[
+"قَدْ بَدَأَ الدَّرْسُ.",
+[
+"The lesson has already begun.",
+"Урок уже начался.",
+"Dars allaqachon boshlandi."
+]
+],
+[
+"قَدْ يَنْزِلُ الْمَطَرُ غَدًا.",
+[
+"It may rain tomorrow.",
+"Завтра может пойти дождь.",
+"Ertaga yomgʻir yogʻishi mumkin."
+]
+]
+]
+},
+"40": {
+"d": [
+"Limits what is said to one thing or amount and no more; it usually comes after the word it limits.",
+"Ограничивает сказанное одним предметом или количеством; обычно ставится после слова, к которому относится.",
+"Aytilgan gapni faqat bir narsa yoki miqdor bilan cheklaydi; odatda oʻzi cheklagan soʻzdan keyin keladi."
+],
+"s": [
+[
+"أُرِيدُ كُوبًا وَاحِدًا فَقَطْ.",
+[
+"I want only one glass.",
+"Я хочу только один стакан.",
+"Men faqat bitta stakan xohlayman."
+]
+],
+[
+"نَدْرُسُ خَمْسَةَ أَيَّامٍ فَقَطْ.",
+[
+"We study only five days.",
+"Мы учимся только пять дней.",
+"Biz faqat besh kun oʻqiymiz."
+]
+]
+]
+},
+"41": {
+"d": [
+"To carry out an action of any kind; grammar books also use it as the model for verb patterns.",
+"Совершать какое-либо действие; в грамматике этот глагол служит образцом для глагольных моделей.",
+"Har qanday ishni bajarmoq; grammatikada bu feʼl boshqa feʼl qoliplari uchun namuna boʻlib xizmat qiladi."
+],
+"s": [
+[
+"مَاذَا فَعَلْتَ أَمْسِ؟",
+[
+"What did you do yesterday?",
+"Что ты делал вчера?",
+"Kecha nima qilding?"
+]
+],
+[
+"يَفْعَلُ أَبِي الْخَيْرَ دَائِمًا.",
+[
+"My father always does good.",
+"Мой отец всегда делает добро.",
+"Otam doimo yaxshilik qiladi."
+]
+]
+]
+},
+"42": {
+"d": [
+"Offers a choice between two or more words or sentences; the noun after it keeps the same case.",
+"Предлагает выбор между двумя или более словами либо предложениями; имя после него сохраняет тот же падеж.",
+"Ikki yoki undan ortiq soʻz yoki gap orasida tanlovni bildiradi; undan keyingi ism oldingisi bilan bir xil holatda keladi."
+],
+"s": [
+[
+"سَأَصِلُ الْيَوْمَ أَوْ غَدًا.",
+[
+"I will arrive today or tomorrow.",
+"Я приеду сегодня или завтра.",
+"Men bugun yoki ertaga yetib boraman."
+]
+],
+[
+"خُذْ تُفَّاحَةً أَوْ مَوْزَةً.",
+[
+"Take an apple or a banana.",
+"Возьми яблоко или банан.",
+"Olma yoki banan ol."
+]
+]
+],
+"n": [
+"In a question where one of two must be chosen, careful Arabic uses أَمْ: أَشَايًا تُرِيدُ أَمْ قَهْوَةً؟",
+"В вопросе, где нужно выбрать одно из двух, строгая норма требует أَمْ: أَشَايًا تُرِيدُ أَمْ قَهْوَةً؟",
+"Ikkitadan birini tanlash soʻralganda adabiy tilda أَمْ ishlatiladi: أَشَايًا تُرِيدُ أَمْ قَهْوَةً؟"
+]
+},
+"43": {
+"d": [
+"An adult male human being, as opposed to a woman or a child.",
+"Взрослый человек мужского пола, в отличие от женщины или ребёнка.",
+"Ayol yoki boladan farqli oʻlaroq, voyaga yetgan erkak kishi."
+],
+"s": [
+[
+"هٰذَا الرَّجُلُ طَبِيبٌ مَشْهُورٌ.",
+[
+"This man is a famous doctor.",
+"Этот мужчина является известным врачом.",
+"Bu kishi mashhur shifokor."
+]
+],
+[
+"رَأَيْتُ ثَلَاثَةَ رِجَالٍ أَمَامَ الْبَابِ.",
+[
+"I saw three men in front of the door.",
+"Я увидел трёх мужчин перед дверью.",
+"Men eshik oldida uch erkakni koʻrdim."
+]
+]
+],
+"n": [
+"Do not confuse رَجُل (man) with رِجْل (leg, foot).",
+"Не путайте رَجُل (мужчина) с رِجْل (нога).",
+"رَجُل (erkak) bilan رِجْل (oyoq) ni adashtirmang."
+]
+},
+"44": {
+"d": [
+"To notice something with the eyes; also to hold an opinion, usually with أَنَّ after it.",
+"Воспринимать что-либо глазами; также иметь мнение, обычно с последующим أَنَّ.",
+"Biror narsani koʻz bilan payqamoq; shuningdek, biror fikrda boʻlmoq, bunda koʻpincha أَنَّ keladi."
+],
+"s": [
+[
+"رَأَيْتُ الْقَمَرَ فَوْقَ الْجَبَلِ.",
+[
+"I saw the moon above the mountain.",
+"Я увидел луну над горой.",
+"Men togʻ ustida oyni koʻrdim."
+]
+],
+[
+"أَرَى أَنَّ كَلَامَكَ صَحِيحٌ.",
+[
+"I think that what you say is right.",
+"Я считаю, что твои слова верны.",
+"Menimcha, gaping toʻgʻri."
+]
+]
+],
+"n": [
+"The hamza drops in the present: يَرَى, not يَرْأَى.",
+"В настоящем времени хамза выпадает: يَرَى, а не يَرْأَى.",
+"Hozirgi zamonda hamza tushib qoladi: يَرْأَى emas, يَرَى."
+]
+},
+"45": {
+"d": [
+"Describes one more or a different person or thing of the same kind; it follows its noun without tanwin.",
+"Обозначает ещё одного или другого из того же рода; стоит после существительного и не принимает танвина.",
+"Shu turdagi yana bir yoki boshqa kishi, narsani bildiradi; otdan keyin keladi va tanvin olmaydi."
+],
+"s": [
+[
+"سَأَزُورُكَ فِي يَوْمٍ آخَرَ.",
+[
+"I will visit you another day.",
+"Я навещу тебя в другой день.",
+"Seni boshqa kuni koʻrgani boraman."
+]
+],
+[
+"هَلْ عِنْدَكَ فِكْرَةٌ أُخْرَى؟",
+[
+"Do you have another idea?",
+"У тебя есть другая идея?",
+"Senda boshqa fikr bormi?"
+]
+]
+],
+"n": [
+"Do not confuse آخَر (other, feminine أُخْرَى) with آخِر (last).",
+"Не путайте آخَر (другой, ж. р. أُخْرَى) с آخِر (последний).",
+"آخَر (boshqa, muannasi أُخْرَى) bilan آخِر (oxirgi) ni adashtirmang."
+]
+},
+"46": {
+"d": [
+"To hold something to be true or likely; what is believed is introduced by أَنَّ.",
+"Считать что-либо верным или вероятным; содержание мнения вводится словом أَنَّ.",
+"Biror narsani toʻgʻri yoki ehtimolli deb hisoblamoq; fikrning mazmuni أَنَّ bilan keladi."
+],
+"s": [
+[
+"أَعْتَقِدُ أَنَّ الْمَطَرَ سَيَنْزِلُ.",
+[
+"I think that it will rain.",
+"Я думаю, что пойдёт дождь.",
+"Menimcha, yomgʻir yogʻadi."
+]
+],
+[
+"اِعْتَقَدَ خَالِدٌ أَنَّ الِامْتِحَانَ سَهْلٌ.",
+[
+"Khalid believed that the exam was easy.",
+"Халид полагал, что экзамен лёгкий.",
+"Xolid imtihon oson deb oʻyladi."
+]
+]
+]
+},
+"47": {
+"d": [
+"To move from one place to another; the destination comes after إِلَى.",
+"Двигаться из одного места в другое; место назначения вводится предлогом إِلَى.",
+"Bir joydan boshqa joyga yoʻl olmoq; boriladigan joy إِلَى bilan aytiladi."
+],
+"s": [
+[
+"ذَهَبَ خَالِدٌ إِلَى الْمَكْتَبَةِ.",
+[
+"Khalid went to the library.",
+"Халид пошёл в библиотеку.",
+"Xolid kutubxonaga ketdi."
+]
+],
+[
+"نَذْهَبُ إِلَى الْمَدْرَسَةِ كُلَّ صَبَاحٍ.",
+[
+"We go to school every morning.",
+"Мы ходим в школу каждое утро.",
+"Biz har kuni ertalab maktabga boramiz."
+]
+]
+]
+},
+"48": {
+"d": [
+"Makes a sentence without a verb negative in the present ('is not'); its predicate noun is accusative.",
+"Отрицает именное предложение в настоящем времени («не является»); именное сказуемое стоит в винительном падеже.",
+"Hozirgi zamondagi feʼlsiz gapni inkor qiladi («emas»); uning ism kesimi nasb holatida keladi."
+],
+"s": [
+[
+"لَيْسَ الْبَيْتُ بَعِيدًا.",
+[
+"The house is not far.",
+"Дом недалеко.",
+"Uy uzoq emas."
+]
+],
+[
+"لَسْتُ مُتْعَبًا الْيَوْمَ.",
+[
+"I am not tired today.",
+"Сегодня я не устал.",
+"Bugun men charchagan emasman."
+]
+]
+],
+"n": [
+"It has only past forms (لَسْتُ, لَسْتَ, لَيْسَتْ) but a present meaning.",
+"Имеет только формы прошедшего времени (لَسْتُ, لَسْتَ, لَيْسَتْ), но значение настоящего.",
+"Faqat oʻtgan zamon shakllari bor (لَسْتُ, لَسْتَ, لَيْسَتْ), lekin maʼnosi hozirgi zamon."
+]
+},
+"49": {
+"d": [
+"To have knowledge of a person, place or fact, or to recognise someone by a sign.",
+"Иметь знание о человеке, месте или факте либо узнавать кого-то по какому-либо признаку.",
+"Biror kishi, joy yoki narsa haqida bilimga ega boʻlmoq yoki kimnidir belgisidan tanimoq."
+],
+"s": [
+[
+"هَلْ تَعْرِفُ هٰذَا الرَّجُلَ؟",
+[
+"Do you know this man?",
+"Ты знаешь этого мужчину?",
+"Bu kishini taniysanmi?"
+]
+],
+[
+"عَرَفْتُ صَدِيقِي مِنْ صَوْتِهِ.",
+[
+"I recognised my friend by his voice.",
+"Я узнал своего друга по голосу.",
+"Men doʻstimni ovozidan tanidim."
+]
+]
+]
+},
+"50": {
+"d": [
+"Strongly denies a future action ('will not'); the present verb after it is subjunctive.",
+"Решительно отрицает действие в будущем; глагол настоящего времени после него стоит в сослагательном наклонении (насб).",
+"Kelasi zamondagi ishni qatʼiy inkor qiladi; undan keyingi hozirgi zamon feʼli nasb holatida keladi."
+],
+"s": [
+[
+"لَنْ أَنْسَى هٰذَا الْيَوْمَ.",
+[
+"I will not forget this day.",
+"Я не забуду этот день.",
+"Bu kunni unutmayman."
+]
+],
+[
+"لَنْ نَتَأَخَّرَ عَنِ الدَّرْسِ.",
+[
+"We will not be late for the lesson.",
+"Мы не опоздаем на урок.",
+"Biz darsga kechikmaymiz."
+]
+]
+],
+"n": [
+"Do not add سَـ or سَوْفَ after it; لَنْ already carries the future meaning.",
+"После него не ставят سَـ или سَوْفَ: لَنْ уже выражает будущее время.",
+"Undan keyin سَـ yoki سَوْفَ qoʻshilmaydi: لَنْ ning oʻzi kelasi zamonni bildiradi."
+]
+},
+"51": {
+"d": [
+"To give a certain impression to someone who looks; also to become visible.",
+"Производить определённое впечатление на того, кто смотрит; также становиться видимым.",
+"Qaragan kishida maʼlum taassurot qoldirmoq; shuningdek, koʻzga koʻrinadigan boʻlmoq."
+],
+"s": [
+[
+"تَبْدُو مُتْعَبًا الْيَوْمَ.",
+[
+"You look tired today.",
+"Ты сегодня выглядишь усталым.",
+"Bugun charchagan koʻrinasan."
+]
+],
+[
+"بَدَا الطَّرِيقُ طَوِيلًا جِدًّا.",
+[
+"The road seemed very long.",
+"Дорога казалась очень длинной.",
+"Yoʻl juda uzoq tuyuldi."
+]
+]
+],
+"n": [
+"Do not confuse بَدَا (seemed) with بَدَأَ (began), which ends in a hamza.",
+"Не путайте بَدَا (казался) с بَدَأَ (начал), где в конце хамза.",
+"بَدَا (tuyuldi) bilan oxirida hamzasi bor بَدَأَ (boshladi) ni adashtirmang."
+]
+},
+"53": {
+"d": [
+"At the present moment, at the time when someone is speaking; it always ends in fatha.",
+"В настоящий момент, в то время, когда говорят; всегда оканчивается на фатху.",
+"Hozirgi paytda, gapirilayotgan vaqtda; bu soʻz doim fatha bilan tugaydi."
+],
+"s": [
+[
+"أَيْنَ أَنْتَ الْآنَ؟",
+[
+"Where are you now?",
+"Где ты сейчас?",
+"Hozir qayerdasan?"
+]
+],
+[
+"لَمْ يَصِلْ أَحَدٌ حَتَّى الْآنَ.",
+[
+"No one has arrived until now.",
+"До сих пор никто не пришёл.",
+"Hozirgacha hech kim kelmadi."
+]
+]
+]
+},
+"54": {
+"d": [
+"To make a service, account or device start working, or to put a plan into effect.",
+"Включать услугу, учётную запись или устройство либо приводить план в действие.",
+"Xizmat, hisob yoki qurilmani ishga tushirmoq yoxud rejani amalga oshira boshlamoq."
+],
+"s": [
+[
+"فَعَّلْتُ حِسَابِي الْجَدِيدَ أَمْسِ.",
+[
+"I activated my new account yesterday.",
+"Вчера я активировал свою новую учётную запись.",
+"Kecha yangi hisobimni faollashtirdim."
+]
+],
+[
+"كَيْفَ أُفَعِّلُ هٰذِهِ الْبِطَاقَةَ؟",
+[
+"How do I activate this card?",
+"Как мне активировать эту карту?",
+"Bu kartani qanday faollashtiraman?"
+]
+]
+],
+"n": [
+"The shadda changes the meaning: فَعَلَ is 'to do', فَعَّلَ is 'to activate'.",
+"Шадда меняет значение: فَعَلَ «делать», فَعَّلَ «активировать».",
+"Tashdid maʼnoni oʻzgartiradi: فَعَلَ «qilmoq», فَعَّلَ «faollashtirmoq»."
+]
+},
+"55": {
+"d": [
+"The speaker together with one or more other people, as subject; the same form serves men and women.",
+"Говорящий вместе с одним или несколькими людьми в роли подлежащего; форма одна для мужчин и женщин.",
+"Soʻzlovchi va u bilan birga boʻlgan kishilar, gapning egasi sifatida; erkak va ayollar uchun shakli bir xil."
+],
+"s": [
+[
+"نَحْنُ طُلَّابٌ جُدُدٌ.",
+[
+"We are new students.",
+"Мы новые студенты.",
+"Biz yangi talabalarmiz."
+]
+],
+[
+"نَحْنُ نُحِبُّ اللُّغَةَ الْعَرَبِيَّةَ.",
+[
+"We love the Arabic language.",
+"Мы любим арабский язык.",
+"Biz arab tilini yaxshi koʻramiz."
+]
+]
+]
+},
+"56": {
+"d": [
+"Refers to one woman, a feminine noun, or a group of things, as the subject of the sentence.",
+"Обозначает одну женщину, имя женского рода или группу предметов в роли подлежащего.",
+"Bir ayolni, muannas ismni yoki narsalar guruhini gapning egasi sifatida bildiradi."
+],
+"s": [
+[
+"هِيَ طَبِيبَةٌ فِي الْمُسْتَشْفَى.",
+[
+"She is a doctor at the hospital.",
+"Она врач в больнице.",
+"U kasalxonada shifokor."
+]
+],
+[
+"هٰذِهِ سَيَّارَتِي، وَهِيَ جَدِيدَةٌ.",
+[
+"This is my car, and it is new.",
+"Это моя машина, и она новая.",
+"Bu mening mashinam, u yangi."
+]
+]
+]
+},
+"57": {
+"d": [
+"To have the strength, skill or chance to do something; followed by أَنْ with a verb or by a verbal noun.",
+"Иметь силы, умение или возможность что-то сделать; далее идёт أَنْ с глаголом или масдар.",
+"Biror ishni qilishga kuchi, mahorati yoki imkoni yetmoq; undan keyin أَنْ bilan feʼl yoki masdar keladi."
+],
+"s": [
+[
+"لَا أَسْتَطِيعُ أَنْ أَنَامَ.",
+[
+"I cannot sleep.",
+"Я не могу уснуть.",
+"Men uxlay olmayapman."
+]
+],
+[
+"اِسْتَطَاعَ الطَّالِبُ حَلَّ الْمَسْأَلَةِ.",
+[
+"The student was able to solve the problem.",
+"Ученик смог решить задачу.",
+"Oʻquvchi masalani yecha oldi."
+]
+]
+]
+},
+"58": {
+"d": [
+"To rise to one's feet; with the preposition بِـ it means to carry out a task or activity.",
+"Подниматься на ноги; с предлогом بِـ означает выполнять какое-либо дело.",
+"Oʻrnidan turmoq; بِـ koʻmakchisi bilan biror ish yoki vazifani bajarmoq."
+],
+"s": [
+[
+"قَامَ الطَّالِبُ مِنْ مَكَانِهِ.",
+[
+"The student stood up from his place.",
+"Ученик встал со своего места.",
+"Oʻquvchi oʻrnidan turdi."
+]
+],
+[
+"يَقُومُ الْمُهَنْدِسُ بِعَمَلٍ مُهِمٍّ.",
+[
+"The engineer is carrying out important work.",
+"Инженер выполняет важную работу.",
+"Muhandis muhim ishni bajaryapti."
+]
+]
+]
+},
+"59": {
+"d": [
+"Asks in what state someone is or in what way something is done; it always ends in fatha.",
+"Спрашивает, в каком состоянии кто-то находится или каким способом что-то делается; всегда оканчивается на фатху.",
+"Kimningdir ahvolini yoki ish qay tarzda qilinishini soʻraydi; doim fatha bilan tugaydi."
+],
+"s": [
+[
+"كَيْفَ حَالُكَ الْيَوْمَ؟",
+[
+"How are you today?",
+"Как у тебя дела сегодня?",
+"Bugun ahvoling qanday?"
+]
+],
+[
+"عَلَّمَتْنِي أُمِّي كَيْفَ أَطْبُخُ.",
+[
+"My mother taught me how to cook.",
+"Мама научила меня готовить.",
+"Onam menga ovqat pishirishni oʻrgatdi."
+]
+]
+]
+},
+"60": {
+"d": [
+"What passes in minutes, hours and days; also a particular moment set for something.",
+"То, что проходит минутами, часами и днями; также определённый момент, назначенный для чего-либо.",
+"Daqiqa, soat va kunlar bilan oʻtadigan narsa; shuningdek, biror ish uchun belgilangan payt."
+],
+"s": [
+[
+"لَيْسَ عِنْدِي وَقْتٌ الْآنَ.",
+[
+"I do not have time now.",
+"У меня сейчас нет времени.",
+"Hozir vaqtim yoʻq."
+]
+],
+[
+"أَقْرَأُ الْقِصَصَ فِي أَوْقَاتِ الْفَرَاغِ.",
+[
+"I read stories in my free time.",
+"В свободное время я читаю рассказы.",
+"Boʻsh vaqtlarimda hikoyalar oʻqiyman."
+]
+]
+]
+},
+"61": {
+"d": [
+"Shows the place, person or time that a movement or period reaches; the noun after it is genitive.",
+"Указывает место, лицо или время, к которому направлено движение или до которого длится срок; имя после него в родительном падеже.",
+"Harakat yoki muddat yetib boradigan joy, kishi yoki vaqtni bildiradi; undan keyingi ism jar holatida keladi."
+],
+"s": [
+[
+"سَافَرْنَا إِلَى مَكَّةَ بِالطَّائِرَةِ.",
+[
+"We travelled to Mecca by plane.",
+"Мы полетели в Мекку на самолёте.",
+"Biz Makkaga samolyotda bordik."
+]
+],
+[
+"أَعْمَلُ مِنَ الصَّبَاحِ إِلَى الْمَسَاءِ.",
+[
+"I work from morning until evening.",
+"Я работаю с утра до вечера.",
+"Men ertalabdan kechgacha ishlayman."
+]
+]
+],
+"n": [
+"With pronouns the ending becomes ay: إِلَيَّ (to me), إِلَيْكَ (to you), إِلَيْهِ (to him).",
+"С местоимениями конец меняется на «ай»: إِلَيَّ (ко мне), إِلَيْكَ (к тебе), إِلَيْهِ (к нему).",
+"Olmoshlar bilan oxiri «ay» ga aylanadi: إِلَيَّ (menga), إِلَيْكَ (senga), إِلَيْهِ (unga)."
+]
+},
+"63": {
+"d": [
+"Describes something of high quality or someone who does a thing well; it agrees with its noun.",
+"Описывает нечто высокого качества или того, кто хорошо что-то делает; согласуется с существительным.",
+"Sifati yuqori narsani yoki ishini yaxshi bajaradigan kishini bildiradi; oʻzi bogʻlangan otga moslashadi."
+],
+"s": [
+[
+"هٰذَا كِتَابٌ جَيِّدٌ.",
+[
+"This is a good book.",
+"Это хорошая книга.",
+"Bu yaxshi kitob."
+]
+],
+[
+"عِنْدِي فِكْرَةٌ جَيِّدَةٌ.",
+[
+"I have a good idea.",
+"У меня есть хорошая идея.",
+"Menda yaxshi fikr bor."
+]
+]
+],
+"n": [
+"The accusative جَيِّدًا also works as an adverb: نِمْتُ جَيِّدًا (I slept well).",
+"Форма винительного падежа جَيِّدًا служит и наречием: نِمْتُ جَيِّدًا (я хорошо спал).",
+"Nasb shakli جَيِّدًا ravish boʻlib ham keladi: نِمْتُ جَيِّدًا (yaxshi uxladim)."
+]
+},
+"64": {
+"d": [
+"Stands before a present verb and moves its meaning to the future; the verb stays indicative.",
+"Ставится перед глаголом настоящего времени и переносит действие в будущее; глагол остаётся в изъявительном наклонении.",
+"Hozirgi zamon feʼli oldida kelib, maʼnosini kelasi zamonga koʻchiradi; feʼl rafʼ (damma) holatida qoladi."
+],
+"s": [
+[
+"سَوْفَ أَتَّصِلُ بِكَ غَدًا.",
+[
+"I will call you tomorrow.",
+"Я позвоню тебе завтра.",
+"Ertaga senga qoʻngʻiroq qilaman."
+]
+],
+[
+"سَوْفَ يُسَافِرُ أَبِي فِي الصَّيْفِ.",
+[
+"My father will travel in the summer.",
+"Мой отец уедет летом.",
+"Otam yozda safarga chiqadi."
+]
+]
+],
+"n": [
+"The short form سَـ is attached to the verb: سَأَتَّصِلُ. Both mean the future.",
+"Краткая форма سَـ пишется слитно с глаголом: سَأَتَّصِلُ. Обе формы означают будущее.",
+"Qisqa shakli سَـ feʼlga qoʻshib yoziladi: سَأَتَّصِلُ. Ikkalasi ham kelasi zamonni bildiradi."
+]
+},
+"65": {
+"d": [
+"One human being, man or woman, without saying who exactly.",
+"Один человек, мужчина или женщина, без уточнения, кто именно.",
+"Aniq kimligi aytilmagan bir inson, erkak yoki ayol."
+],
+"s": [
+[
+"هُوَ شَخْصٌ كَرِيمٌ.",
+[
+"He is a generous person.",
+"Он щедрый человек.",
+"U saxiy inson."
+]
+],
+[
+"حَضَرَ الدَّرْسَ عَشَرَةُ أَشْخَاصٍ.",
+[
+"Ten people attended the lesson.",
+"На уроке присутствовало десять человек.",
+"Darsda oʻn kishi qatnashdi."
+]
+]
+],
+"n": [
+"The noun is always masculine, even when the person is a woman.",
+"Это слово всегда мужского рода, даже если речь о женщине.",
+"Bu soʻz ayol haqida boʻlsa ham doim muzakkar hisoblanadi."
+]
+},
+"66": {
+"d": [
+"Introduces an expected condition ('if, when'); a past verb usually follows it but refers to the present or future.",
+"Вводит ожидаемое условие («если, когда»); после него обычно стоит глагол прошедшего времени со значением настоящего или будущего.",
+"Kutilayotgan shartni bildiradi («agar, qachonki»); undan keyin odatda oʻtgan zamon feʼli keladi, maʼnosi esa hozirgi yoki kelasi zamon."
+],
+"s": [
+[
+"إِذَا نَزَلَ الْمَطَرُ بَقِينَا فِي الْبَيْتِ.",
+[
+"If it rains, we will stay at home.",
+"Если пойдёт дождь, мы останемся дома.",
+"Yomgʻir yogʻsa, uyda qolamiz."
+]
+],
+[
+"اِتَّصِلْ بِي إِذَا احْتَجْتَ إِلَى مُسَاعَدَةٍ.",
+[
+"Call me if you need help.",
+"Позвони мне, если понадобится помощь.",
+"Yordam kerak boʻlsa, menga qoʻngʻiroq qil."
+]
+]
+]
+},
+"67": {
+"d": [
+"Shows an unspecified part of a group or amount; the noun after it is genitive and usually has ال.",
+"Обозначает неопределённую часть группы или количества; имя после него в родительном падеже, обычно с ال.",
+"Guruh yoki miqdorning aniq aytilmagan bir qismini bildiradi; undan keyingi ism jar holatida, odatda ال bilan keladi."
+],
+"s": [
+[
+"بَعْضُ النَّاسِ يُحِبُّونَ الشِّتَاءَ.",
+[
+"Some people love winter.",
+"Некоторые люди любят зиму.",
+"Baʼzi odamlar qishni yaxshi koʻradi."
+]
+],
+[
+"يُسَاعِدُ الْجِيرَانُ بَعْضُهُمْ بَعْضًا.",
+[
+"The neighbours help one another.",
+"Соседи помогают друг другу.",
+"Qoʻshnilar bir-biriga yordam beradi."
+]
+]
+],
+"n": [
+"Repeated, it means 'one another': بَعْضُهُمْ بَعْضًا.",
+"При повторе означает «друг друга»: بَعْضُهُمْ بَعْضًا.",
+"Takrorlanganda «bir-birini» maʼnosini beradi: بَعْضُهُمْ بَعْضًا."
+]
+},
+"68": {
+"d": [
+"To have sure knowledge of a fact, or to find out a piece of news.",
+"Иметь достоверное знание о чём-либо или узнать какую-либо новость.",
+"Biror narsani aniq bilmoq yoki biror xabardan voqif boʻlmoq."
+],
+"s": [
+[
+"عَلِمْتُ بِالْخَبَرِ هٰذَا الصَّبَاحَ.",
+[
+"I learned of the news this morning.",
+"Я узнал об этой новости сегодня утром.",
+"Men bu xabarni bugun ertalab bildim."
+]
+],
+[
+"لَا يَعْلَمُ أَحَدٌ مَتَى يَعُودُ.",
+[
+"No one knows when he will return.",
+"Никто не знает, когда он вернётся.",
+"Uning qachon qaytishini hech kim bilmaydi."
+]
+]
+],
+"n": [
+"Do not confuse عَلِمَ (to know) with عَلَّمَ (to teach).",
+"Не путайте عَلِمَ (знать) с عَلَّمَ (учить кого-то).",
+"عَلِمَ (bilmoq) bilan عَلَّمَ (oʻrgatmoq) ni adashtirmang."
+]
+},
+"69": {
+"d": [
+"Joins two ideas that contrast ('but'); a verb or a nominative noun can follow this light form.",
+"Соединяет две противопоставленные мысли («но»); после этой лёгкой формы может стоять глагол или имя в именительном падеже.",
+"Bir-biriga zid ikki fikrni bogʻlaydi («lekin»); bu yengil shakldan keyin feʼl yoki rafʼ holatidagi ism kelishi mumkin."
+],
+"s": [
+[
+"دَرَسْتُ كَثِيرًا، لٰكِنْ لَمْ أَنْجَحْ.",
+[
+"I studied a lot, but I did not succeed.",
+"Я много учился, но у меня не получилось.",
+"Koʻp oʻqidim, lekin muvaffaqiyat qozona olmadim."
+]
+],
+[
+"الْبَيْتُ صَغِيرٌ، لٰكِنِ الْحَدِيقَةُ كَبِيرَةٌ.",
+[
+"The house is small, but the garden is big.",
+"Дом маленький, но сад большой.",
+"Uy kichkina, lekin bogʻ katta."
+]
+]
+],
+"n": [
+"The heavy form لٰكِنَّ needs an accusative noun or a pronoun after it: لٰكِنَّهُ جَمِيلٌ.",
+"Усиленная форма لٰكِنَّ требует после себя имени в винительном падеже или местоимения: لٰكِنَّهُ جَمِيلٌ.",
+"Tashdidli لٰكِنَّ dan keyin nasb holatidagi ism yoki olmosh keladi: لٰكِنَّهُ جَمِيلٌ."
+]
+},
+"70": {
+"d": [
+"To come or go back to a place, person or state where one was before.",
+"Приходить обратно в место, к человеку или в состояние, где уже был раньше.",
+"Avval boʻlgan joyi, kishisi yoki holatiga yana kelmoq."
+],
+"s": [
+[
+"عَادَ أَبِي مِنَ الْعَمَلِ.",
+[
+"My father came back from work.",
+"Папа вернулся с работы.",
+"Otam ishdan qaytdi."
+]
+],
+[
+"سَنَعُودُ إِلَى الْبَيْتِ قَبْلَ الْمَغْرِبِ.",
+[
+"We will return home before sunset.",
+"Мы вернёмся домой до захода солнца.",
+"Biz uyga shomdan oldin qaytamiz."
+]
+]
+],
+"n": [
+"After a negative it means 'no longer': لَمْ يَعُدْ هُنَا (he is no longer here).",
+"С отрицанием означает «больше не»: لَمْ يَعُدْ هُنَا (его здесь больше нет).",
+"Inkor bilan «endi ... emas» maʼnosini beradi: لَمْ يَعُدْ هُنَا (u endi bu yerda emas)."
+]
+},
+"71": {
+"d": [
+"To discover something lost, needed or unknown; also to consider that something has a certain quality.",
+"Обнаруживать потерянное, нужное или неизвестное; также считать что-либо каким-то.",
+"Yoʻqolgan, kerakli yoki nomaʼlum narsani topmoq; shuningdek, biror narsani qandaydir deb bilmoq."
+],
+"s": [
+[
+"وَجَدْتُ مِفْتَاحِي تَحْتَ السَّرِيرِ.",
+[
+"I found my key under the bed.",
+"Я нашёл свой ключ под кроватью.",
+"Kalitimni karavot ostidan topdim."
+]
+],
+[
+"لَا أَجِدُ هَاتِفِي فِي الْغُرْفَةِ.",
+[
+"I cannot find my phone in the room.",
+"Я не могу найти свой телефон в комнате.",
+"Telefonimni xonadan topa olmayapman."
+]
+]
+],
+"n": [
+"The first letter و drops in the present: يَجِدُ. The passive يُوجَدُ means 'there is'.",
+"Первая буква و выпадает в настоящем времени: يَجِدُ. Страдательная форма يُوجَدُ значит «имеется».",
+"Hozirgi zamonda birinchi و harfi tushadi: يَجِدُ. Majhul shakli يُوجَدُ «bor, mavjud» degani."
+]
+},
+"72": {
+"d": [
+"Introduces the time at which something happens; a verb, past or present, follows it directly.",
+"Вводит время, когда что-то происходит; сразу после него стоит глагол прошедшего или настоящего времени.",
+"Biror ish sodir boʻladigan vaqtni bildiradi; undan keyin darhol oʻtgan yoki hozirgi zamon feʼli keladi."
+],
+"s": [
+[
+"كُنْتُ نَائِمًا عِنْدَمَا اتَّصَلْتَ.",
+[
+"I was asleep when you called.",
+"Я спал, когда ты позвонил.",
+"Sen qoʻngʻiroq qilganingda uxlayotgan edim."
+]
+],
+[
+"عِنْدَمَا أَصِلُ سَأَكْتُبُ لَكَ رِسَالَةً.",
+[
+"When I arrive, I will write you a message.",
+"Когда приеду, я напишу тебе сообщение.",
+"Yetib borganimda senga xabar yozaman."
+]
+]
+],
+"n": [
+"It does not ask a question; to ask 'when?' use مَتَى.",
+"Это слово не задаёт вопрос; чтобы спросить «когда?», нужно مَتَى.",
+"Bu soʻz savol bermaydi; «qachon?» deb soʻrash uchun مَتَى ishlatiladi."
+]
+},
+"73": {
+"d": [
+"Means 'until' before a genitive noun, 'until' or 'so that' before a subjunctive verb, and also 'even'.",
+"Перед именем в родительном падеже значит «до», перед глаголом в сослагательном наклонении «пока не» или «чтобы»; также «даже».",
+"Jar holatidagi ism oldida «-gacha», nasb holatidagi feʼl oldida «-guncha» yoki «toki», shuningdek, «hatto» maʼnosini beradi."
+],
+"s": [
+[
+"نِمْتُ حَتَّى الظُّهْرِ.",
+[
+"I slept until noon.",
+"Я спал до полудня.",
+"Men peshingacha uxladim."
+]
+],
+[
+"اِنْتَظِرْ هُنَا حَتَّى أَعُودَ.",
+[
+"Wait here until I come back.",
+"Жди здесь, пока я не вернусь.",
+"Men qaytgunimcha shu yerda kut."
+]
+]
+]
+},
+"74": {
+"d": [
+"Describes a large number or amount of something; with مِنْ after it, it means 'a lot of'.",
+"Обозначает большое число или количество чего-либо; с последующим مِنْ значит «много чего-то».",
+"Biror narsaning soni yoki miqdori katta ekanini bildiradi; مِنْ bilan «koʻp miqdorda» maʼnosini beradi."
+],
+"s": [
+[
+"فِي الْمَدِينَةِ مَسَاجِدُ كَثِيرَةٌ.",
+[
+"There are many mosques in the city.",
+"В городе много мечетей.",
+"Shaharda koʻp masjid bor."
+]
+],
+[
+"يَشْرَبُ أَبِي الْكَثِيرَ مِنَ الْمَاءِ.",
+[
+"My father drinks a lot of water.",
+"Мой отец пьёт много воды.",
+"Otam koʻp suv ichadi."
+]
+]
+],
+"n": [
+"The accusative كَثِيرًا is an adverb: 'a lot, often'.",
+"Форма винительного падежа كَثِيرًا служит наречием: «много, часто».",
+"Nasb shakli كَثِيرًا ravish boʻlib keladi: «koʻp, tez-tez»."
+]
+},
+"x18": {
+"d": [
+"Shows that something happens later than an event or time; a genitive noun or أَنْ with a verb follows.",
+"Показывает, что нечто происходит позже какого-то события или времени; далее идёт имя в родительном падеже или أَنْ с глаголом.",
+"Ish biror voqea yoki vaqtdan keyin boʻlishini bildiradi; undan keyin jar holatidagi ism yoki أَنْ bilan feʼl keladi."
+],
+"s": [
+[
+"سَنَلْعَبُ بَعْدَ الْمَدْرَسَةِ.",
+[
+"We will play after school.",
+"Мы поиграем после школы.",
+"Maktabdan keyin oʻynaymiz."
+]
+],
+[
+"خَرَجْنَا بَعْدَ أَنْ أَكَلْنَا.",
+[
+"We went out after we had eaten.",
+"Мы вышли после того, как поели.",
+"Ovqatlanganimizdan keyin tashqariga chiqdik."
+]
+]
+],
+"n": [
+"With damma and nothing after it, بَعْدُ means 'yet': لَمْ يَصِلْ بَعْدُ (he has not arrived yet).",
+"С даммой и без продолжения بَعْدُ при отрицании значит «ещё»: لَمْ يَصِلْ بَعْدُ (он ещё не прибыл).",
+"Damma bilan yakka kelgan بَعْدُ inkorda «hali» degani: لَمْ يَصِلْ بَعْدُ (u hali kelmadi)."
+]
+},
+"76": {
+"d": [
+"Points to a place away from the speaker; at the start of a sentence it means 'there is, there are'.",
+"Указывает на место вдали от говорящего; в начале предложения означает «есть, имеется».",
+"Soʻzlovchidan uzoqdagi joyni koʻrsatadi; gap boshida «bor, mavjud» maʼnosini beradi."
+],
+"s": [
+[
+"مَنْ يَجْلِسُ هُنَاكَ؟",
+[
+"Who is sitting there?",
+"Кто там сидит?",
+"U yerda kim oʻtiribdi?"
+]
+],
+[
+"هُنَاكَ مَسْجِدٌ قَرِيبٌ مِنْ بَيْتِنَا.",
+[
+"There is a mosque near our house.",
+"Рядом с нашим домом есть мечеть.",
+"Uyimiz yaqinida masjid bor."
+]
+]
+]
+},
+"77": {
+"d": [
+"To give someone news or information; the person is a direct object, and the news follows بِـ or أَنَّ.",
+"Сообщать кому-либо новость или сведения; лицо стоит прямым дополнением, а новость вводится через بِـ или أَنَّ.",
+"Kimgadir yangilik yoki maʼlumot yetkazmoq; kishi vositasiz toʻldiruvchi boʻladi, xabar esa بِـ yoki أَنَّ bilan keladi."
+],
+"s": [
+[
+"أَخْبَرَنِي أَخِي بِالْحَقِيقَةِ.",
+[
+"My brother told me the truth.",
+"Брат сообщил мне правду.",
+"Akam menga haqiqatni aytdi."
+]
+],
+[
+"أَخْبِرْ أُمَّكَ أَنَّنَا وَصَلْنَا.",
+[
+"Tell your mother that we have arrived.",
+"Скажи маме, что мы приехали.",
+"Onangga yetib kelganimizni ayt."
+]
+]
+]
+},
+"78": {
+"d": [
+"To be able to happen; mostly used as يُمْكِنُ with أَنْ and a verb to say that someone can do something.",
+"Быть осуществимым; чаще всего يُمْكِنُ с أَنْ и глаголом, чтобы сказать, что кто-то может что-то сделать.",
+"Amalga oshishi mumkin boʻlmoq; koʻpincha يُمْكِنُ shaklida أَنْ va feʼl bilan kelib, imkoniyatni bildiradi."
+],
+"s": [
+[
+"يُمْكِنُكَ أَنْ تَجْلِسَ هُنَا.",
+[
+"You can sit here.",
+"Ты можешь сесть здесь.",
+"Bu yerga oʻtirishing mumkin."
+]
+],
+[
+"سَأُسَاعِدُكَ إِذَا أَمْكَنَ ذٰلِكَ.",
+[
+"I will help you if that is possible.",
+"Я помогу тебе, если это будет возможно.",
+"Iloji boʻlsa, senga yordam beraman."
+]
+]
+],
+"n": [
+"The person is an attached object and the verb stays يُمْكِنُ: يُمْكِنُنِي (I can), يُمْكِنُهَا (she can).",
+"Лицо выражается слитным местоимением, а глагол остаётся يُمْكِنُ: يُمْكِنُنِي (я могу), يُمْكِنُهَا (она может).",
+"Shaxs birikma olmosh bilan aytiladi, feʼl esa يُمْكِنُ boʻlib qoladi: يُمْكِنُنِي (men qila olaman), يُمْكِنُهَا (u qila oladi)."
+]
+},
+"x12": {
+"d": [
+"Introduces the reason for something; it must be followed by an accusative noun or an attached pronoun, not a verb.",
+"Вводит причину чего-либо; после него должно стоять имя в винительном падеже или слитное местоимение, а не глагол.",
+"Biror narsaning sababini bildiradi; undan keyin feʼl emas, nasb holatidagi ism yoki birikma olmosh kelishi shart."
+],
+"s": [
+[
+"لَمْ أَخْرُجْ لِأَنَّ الْجَوَّ بَارِدٌ.",
+[
+"I did not go out because the weather is cold.",
+"Я не вышел, потому что на улице холодно.",
+"Havo sovuq boʻlgani uchun tashqariga chiqmadim."
+]
+],
+[
+"خَالِدٌ سَعِيدٌ لِأَنَّهُ نَجَحَ.",
+[
+"Khalid is happy because he succeeded.",
+"Халид счастлив, потому что добился успеха.",
+"Xolid xursand, chunki u muvaffaqiyat qozondi."
+]
+]
+]
+},
+"x8": {
+"d": [
+"A prefix that compares one thing to another ('like'); the noun after it is genitive.",
+"Приставной предлог, который сравнивает одно с другим («как, подобно»); имя после него в родительном падеже.",
+"Bir narsani boshqasiga oʻxshatuvchi old koʻmakchi («kabi»); undan keyingi ism jar holatida keladi."
+],
+"s": [
+[
+"هٰذَا الْجُنْدِيُّ شُجَاعٌ كَالْأَسَدِ.",
+[
+"This soldier is brave like a lion.",
+"Этот солдат храбр, как лев.",
+"Bu askar sherdek jasur."
+]
+],
+[
+"أُرِيدُ قَلَمًا كَقَلَمِكَ.",
+[
+"I want a pen like yours.",
+"Я хочу ручку, как у тебя.",
+"Men senikiga oʻxshagan ruchka xohlayman."
+]
+]
+],
+"n": [
+"It is not attached to pronouns in ordinary prose; use مِثْل instead: مِثْلُكَ (like you).",
+"В обычной речи не присоединяется к местоимениям; вместо него берут مِثْل: مِثْلُكَ (как ты).",
+"Oddiy nutqda olmoshlarga qoʻshilmaydi; oʻrniga مِثْل ishlatiladi: مِثْلُكَ (senga oʻxshash)."
+]
+},
+"79": {
+"d": [
+"Shows that the speaker is not sure and something may be true or may happen; a verb often follows it.",
+"Показывает, что говорящий не уверен и что нечто может быть или случиться; после него часто стоит глагол.",
+"Soʻzlovchi ishonchi komil emasligini, biror narsa boʻlishi mumkinligini bildiradi; undan keyin koʻpincha feʼl keladi."
+],
+"s": [
+[
+"رُبَّمَا يَتَأَخَّرُ الْقِطَارُ الْيَوْمَ.",
+[
+"Perhaps the train will be late today.",
+"Возможно, поезд сегодня опоздает.",
+"Balki bugun poyezd kechikar."
+]
+],
+[
+"رُبَّمَا نَسِيَ خَالِدٌ الْمَوْعِدَ.",
+[
+"Maybe Khalid forgot the appointment.",
+"Может быть, Халид забыл о встрече.",
+"Ehtimol, Xolid uchrashuvni unutgandir."
+]
+]
+]
+},
+"80": {
+"d": [
+"Asks about a place; after مِنْ it means 'from where', and it always ends in fatha.",
+"Спрашивает о месте; после مِنْ означает «откуда»; всегда оканчивается на фатху.",
+"Joy haqida soʻraydi; مِنْ dan keyin «qayerdan» degani; doim fatha bilan tugaydi."
+],
+"s": [
+[
+"أَيْنَ يَقَعُ الْمَسْجِدُ؟",
+[
+"Where is the mosque located?",
+"Где находится мечеть?",
+"Masjid qayerda joylashgan?"
+]
+],
+[
+"مِنْ أَيْنَ اشْتَرَيْتَ هٰذَا الْقَمِيصَ؟",
+[
+"Where did you buy this shirt from?",
+"Где ты купил эту рубашку?",
+"Bu koʻylakni qayerdan sotib olding?"
+]
+]
+]
+},
+"81": {
+"d": [
+"A particular area, spot or position where someone or something is or can be.",
+"Определённый участок, точка или положение, где кто-то или что-то находится или может находиться.",
+"Kimdir yoki nimadir turgan yoki turishi mumkin boʻlgan maʼlum yer, nuqta yoki oʻrin."
+],
+"s": [
+[
+"هٰذَا مَكَانٌ هَادِئٌ وَجَمِيلٌ.",
+[
+"This is a quiet and beautiful place.",
+"Это тихое и красивое место.",
+"Bu tinch va goʻzal joy."
+]
+],
+[
+"زُرْنَا أَمَاكِنَ كَثِيرَةً فِي الصَّيْفِ.",
+[
+"We visited many places in the summer.",
+"Летом мы посетили много мест.",
+"Yozda koʻp joylarga bordik."
+]
+]
+],
+"n": [
+"The common plural أَمَاكِن does not take tanwin.",
+"Употребительное множественное число أَمَاكِن не принимает танвин.",
+"Koʻp ishlatiladigan أَمَاكِن koʻplik shakli tanvin olmaydi."
+]
+},
+"82": {
+"d": [
+"Activity done to earn a living or reach a result, or the place of a job; also a person's deed.",
+"Деятельность ради заработка или результата, а также место работы; кроме того, поступок человека.",
+"Tirikchilik yoki natija uchun qilinadigan mehnat, ish joyi; shuningdek, insonning qilgan amali."
+],
+"s": [
+[
+"أَبِي فِي الْعَمَلِ الْآنَ.",
+[
+"My father is at work now.",
+"Мой папа сейчас на работе.",
+"Otam hozir ishda."
+]
+],
+[
+"الصَّدَقَةُ مِنْ أَحْسَنِ الْأَعْمَالِ.",
+[
+"Charity is one of the best deeds.",
+"Милостыня относится к лучшим делам.",
+"Sadaqa eng yaxshi amallardan biridir."
+]
+]
+]
+},
+"83": {
+"d": [
+"The number 1; it follows its noun like an adjective and agrees with it in gender and case.",
+"Число 1; стоит после существительного, как прилагательное, и согласуется с ним в роде и падеже.",
+"1 soni; sifat kabi otdan keyin keladi va u bilan jins hamda holatda moslashadi."
+],
+"s": [
+[
+"عِنْدِي أَخٌ وَاحِدٌ.",
+[
+"I have one brother.",
+"У меня один брат.",
+"Mening bitta akam bor."
+]
+],
+[
+"بَقِيَتْ دَقِيقَةٌ وَاحِدَةٌ فَقَطْ.",
+[
+"Only one minute is left.",
+"Осталась только одна минута.",
+"Faqat bir daqiqa qoldi."
+]
+]
+],
+"n": [
+"In the pattern 'one of' use أَحَد (feminine إِحْدَى): أَحَدُ الطُّلَّابِ (one of the students).",
+"В значении «один из» употребляется أَحَد (ж. р. إِحْدَى): أَحَدُ الطُّلَّابِ (один из студентов).",
+"«...dan biri» maʼnosida أَحَد (muannasi إِحْدَى) ishlatiladi: أَحَدُ الطُّلَّابِ (talabalardan biri)."
+]
+},
+"84": {
+"d": [
+"To tell someone not to do something; the forbidden thing comes after عَنْ.",
+"Велеть кому-либо не делать чего-то; запрещаемое вводится предлогом عَنْ.",
+"Kimgadir biror ishni qilmaslikni aytmoq; taqiqlangan narsa عَنْ bilan keladi."
+],
+"s": [
+[
+"نَهَى الطَّبِيبُ أَبِي عَنِ التَّدْخِينِ.",
+[
+"The doctor forbade my father to smoke.",
+"Врач запретил моему отцу курить.",
+"Shifokor otamga chekishni taqiqladi."
+]
+],
+[
+"يَنْهَى الْأَبُ أَوْلَادَهُ عَنِ الْكَذِبِ.",
+[
+"The father forbids his children to lie.",
+"Отец запрещает своим детям лгать.",
+"Ota bolalarini yolgʻon gapirishdan qaytaradi."
+]
+]
+],
+"n": [
+"Its opposite is أَمَرَ بِـ (to order something).",
+"Его противоположность أَمَرَ بِـ (приказывать что-либо).",
+"Uning ziddi أَمَرَ بِـ (biror ishni buyurmoq)."
+]
+},
+"85": {
+"d": [
+"A friendly greeting said when meeting someone; with بِـ it welcomes a guest.",
+"Дружеское приветствие при встрече; с предлогом بِـ так приветствуют гостя.",
+"Uchrashganda aytiladigan samimiy salom; بِـ bilan mehmonni kutib olishda aytiladi."
+],
+"s": [
+[
+"مَرْحَبًا، كَيْفَ حَالُكَ؟",
+[
+"Hello, how are you?",
+"Привет, как дела?",
+"Salom, ahvoling qanday?"
+]
+],
+[
+"مَرْحَبًا بِكُمْ فِي بَيْتِنَا.",
+[
+"Welcome to our home.",
+"Добро пожаловать в наш дом.",
+"Uyimizga xush kelibsiz."
+]
+]
+]
+},
+"86": {
+"d": [
+"Urges people to move or to start something at once; it is often followed by بِنَا, meaning 'let us go'.",
+"Побуждает двигаться или сразу начать что-то; часто после него стоит بِنَا, то есть «пойдёмте».",
+"Harakatlanishga yoki ishni darhol boshlashga undaydi; koʻpincha undan keyin بِنَا keladi, yaʼni «ketdik»."
+],
+"s": [
+[
+"هَيَّا بِنَا إِلَى الْحَدِيقَةِ.",
+[
+"Let us go to the park.",
+"Пойдёмте в парк.",
+"Qani, bogʻga ketdik."
+]
+],
+[
+"هَيَّا يَا أَوْلَادُ، الطَّعَامُ جَاهِزٌ!",
+[
+"Come on, children, the food is ready!",
+"Давайте, дети, еда готова!",
+"Qani, bolalar, ovqat tayyor!"
+]
+]
+]
+},
+"87": {
+"d": [
+"To get hold of something with the hand or carry it along; also to receive or occupy, as in taking time.",
+"Брать что-либо рукой или уносить с собой; также получать или занимать, например время.",
+"Biror narsani qoʻl bilan olmoq yoki oʻzi bilan olib ketmoq; shuningdek, vaqt kabi narsani egallamoq."
+],
+"s": [
+[
+"أَخَذَتْ مَرْيَمُ حَقِيبَتَهَا وَخَرَجَتْ.",
+[
+"Maryam took her bag and went out.",
+"Марьям взяла свою сумку и вышла.",
+"Maryam sumkasini olib chiqib ketdi."
+]
+],
+[
+"خُذْ هٰذَا الْكِتَابَ مَعَكَ.",
+[
+"Take this book with you.",
+"Возьми эту книгу с собой.",
+"Bu kitobni oʻzing bilan ol."
+]
+]
+],
+"n": [
+"The imperative loses its hamza: خُذْ, not اُؤْخُذْ.",
+"В повелительном наклонении хамза выпадает: خُذْ, а не اُؤْخُذْ.",
+"Buyruq shaklida hamza tushib qoladi: اُؤْخُذْ emas, خُذْ."
+]
+},
+"88": {
+"d": [
+"Said to show gratitude; the person thanked comes after لِـ and the reason after عَلَى.",
+"Говорят, чтобы выразить благодарность; кого благодарят, вводится через لِـ, а за что через عَلَى.",
+"Minnatdorlik bildirish uchun aytiladi; kimga ekani لِـ bilan, nima uchunligi عَلَى bilan keladi."
+],
+"s": [
+[
+"شُكْرًا لَكَ عَلَى الْمُسَاعَدَةِ.",
+[
+"Thank you for the help.",
+"Спасибо тебе за помощь.",
+"Yordaming uchun rahmat."
+]
+],
+[
+"شُكْرًا جَزِيلًا يَا أُسْتَاذُ.",
+[
+"Thank you very much, teacher.",
+"Большое спасибо, учитель.",
+"Katta rahmat, ustoz."
+]
+]
+],
+"n": [
+"The usual reply is عَفْوًا (you are welcome).",
+"Обычный ответ: عَفْوًا (пожалуйста, не за что).",
+"Odatdagi javob: عَفْوًا (arzimaydi)."
+]
+},
+"89": {
+"d": [
+"Introduces an unreal condition, mostly with a past verb; the result part often begins with لَـ.",
+"Вводит нереальное условие, чаще с глаголом прошедшего времени; вторая часть обычно начинается с لَـ.",
+"Haqiqatda boʻlmagan shartni bildiradi, koʻpincha oʻtgan zamon feʼli bilan; natija qismi odatda لَـ bilan boshlanadi."
+],
+"s": [
+[
+"لَوْ دَرَسْتَ أَكْثَرَ لَنَجَحْتَ.",
+[
+"If you had studied more, you would have succeeded.",
+"Если бы ты больше учился, ты бы добился успеха.",
+"Agar koʻproq oʻqiganingda, muvaffaqiyat qozongan boʻlarding."
+]
+],
+[
+"لَوْ كَانَ عِنْدِي وَقْتٌ لَزُرْتُكَ.",
+[
+"If I had time, I would visit you.",
+"Если бы у меня было время, я бы навестил тебя.",
+"Vaqtim boʻlganida, seni koʻrgani borardim."
+]
+]
+],
+"n": [
+"For a condition that can really happen use إِذَا or إِنْ instead.",
+"Для реального, выполнимого условия употребляйте إِذَا или إِنْ.",
+"Haqiqatda bajarilishi mumkin boʻlgan shart uchun إِذَا yoki إِنْ ishlatiladi."
+]
+},
+"x2": {
+"d": [
+"Points to a feminine person or thing that is far away, and also to distant groups of things.",
+"Указывает на далёкое лицо или предмет женского рода, а также на множество далёких предметов.",
+"Uzoqdagi muannas kishi yoki narsani, shuningdek, uzoqdagi narsalar guruhini koʻrsatadi."
+],
+"s": [
+[
+"تِلْكَ الْمَدْرَسَةُ كَبِيرَةٌ.",
+[
+"That school is big.",
+"Та школа большая.",
+"Ana u maktab katta."
+]
+],
+[
+"كَانَتْ تِلْكَ الْأَيَّامُ جَمِيلَةً.",
+[
+"Those days were beautiful.",
+"Те дни были прекрасны.",
+"Oʻsha kunlar goʻzal edi."
+]
+]
+]
+},
+"90": {
+"d": [
+"A positive answer like نَعَمْ, somewhat more formal, often confirming a statement someone has made.",
+"Утвердительный ответ, как نَعَمْ, но чуть более книжный; часто подтверждает чьё-то высказывание.",
+"نَعَمْ kabi tasdiq javobi, biroz kitobiyroq; koʻpincha birovning aytgan gapini tasdiqlaydi."
+],
+"s": [
+[
+"أَجَلْ، هٰذَا صَحِيحٌ.",
+[
+"Yes, that is correct.",
+"Да, это верно.",
+"Ha, bu toʻgʻri."
+]
+],
+[
+"أَجَلْ، سَأَحْضُرُ الدَّرْسَ غَدًا.",
+[
+"Yes, I will attend the lesson tomorrow.",
+"Да, завтра я приду на урок.",
+"Ha, ertaga darsga kelaman."
+]
+]
+],
+"n": [
+"The noun أَجَل, with case endings, is a different word: 'appointed time, term'.",
+"Существительное أَجَل с падежными окончаниями уже другое слово: «срок».",
+"Holat qoʻshimchalari bilan keladigan أَجَل oti boshqa soʻz: «muddat, ajal»."
+]
+},
+"91": {
+"d": [
+"Used in the phrase مِنْ أَجْلِ, 'for the sake of', to give a purpose or person; a genitive follows.",
+"Употребляется в обороте مِنْ أَجْلِ («ради») и называет цель или лицо; далее идёт родительный падеж.",
+"مِنْ أَجْلِ («uchun, deb») iborasida kelib, maqsad yoki kishini bildiradi; undan keyin jar holati keladi."
+],
+"s": [
+[
+"يَعْمَلُ أَبِي مِنْ أَجْلِ أُسْرَتِهِ.",
+[
+"My father works for the sake of his family.",
+"Мой отец работает ради своей семьи.",
+"Otam oilasi uchun ishlaydi."
+]
+],
+[
+"فَعَلْتُ هٰذَا مِنْ أَجْلِكَ.",
+[
+"I did this for you.",
+"Я сделал это ради тебя.",
+"Buni sen uchun qildim."
+]
+]
+],
+"n": [
+"Do not confuse أَجْل (sake) with أَجَلْ (yes).",
+"Не путайте أَجْل (ради) с أَجَلْ (да).",
+"أَجْل (uchun) bilan أَجَلْ (ha) ni adashtirmang."
+]
+},
+"x5": {
+"d": [
+"Joins a clause to a definite feminine noun, or to a plural of things, that it describes.",
+"Присоединяет придаточное предложение к определённому имени женского рода или к множеству предметов, которое оно описывает.",
+"Aniq holatdagi muannas ismni yoki koʻplikdagi narsalarni izohlovchi ergash gapni bogʻlaydi."
+],
+"s": [
+[
+"أَيْنَ الطَّالِبَةُ الَّتِي نَجَحَتْ؟",
+[
+"Where is the student who passed?",
+"Где ученица, которая сдала экзамен?",
+"Imtihondan oʻtgan oʻquvchi qiz qayerda?"
+]
+],
+[
+"أَعْجَبَتْنِي الْقِصَّةُ الَّتِي قَرَأْتُهَا.",
+[
+"I liked the story that I read.",
+"Мне понравился рассказ, который я прочитал.",
+"Men oʻqigan hikoya menga yoqdi."
+]
+]
+],
+"n": [
+"After an indefinite noun it is left out: قَرَأْتُ قِصَّةً أَعْجَبَتْنِي (I read a story that I liked).",
+"После неопределённого имени оно опускается: قَرَأْتُ قِصَّةً أَعْجَبَتْنِي (я прочитал рассказ, который мне понравился).",
+"Noaniq ismdan keyin tushirib qoldiriladi: قَرَأْتُ قِصَّةً أَعْجَبَتْنِي (menga yoqqan bir hikoyani oʻqidim)."
+]
+},
+"x19": {
+"d": [
+"Shows that something happens earlier than an event or time; a genitive noun or أَنْ with a verb follows.",
+"Показывает, что нечто происходит раньше какого-то события или времени; далее идёт имя в родительном падеже или أَنْ с глаголом.",
+"Ish biror voqea yoki vaqtdan oldin boʻlishini bildiradi; undan keyin jar holatidagi ism yoki أَنْ bilan feʼl keladi."
+],
+"s": [
+[
+"اِغْسِلْ يَدَيْكَ قَبْلَ الْأَكْلِ.",
+[
+"Wash your hands before eating.",
+"Мой руки перед едой.",
+"Ovqatdan oldin qoʻlingni yuv."
+]
+],
+[
+"أُرَاجِعُ الدَّرْسَ قَبْلَ أَنْ أَنَامَ.",
+[
+"I review the lesson before I sleep.",
+"Я повторяю урок перед сном.",
+"Uxlashdan oldin darsni takrorlayman."
+]
+]
+],
+"n": [
+"After قَبْلَ أَنْ always use the present subjunctive, even about the past: قَبْلَ أَنْ يَصِلَ (before he arrived).",
+"После قَبْلَ أَنْ всегда идёт настоящее время в насбе, даже о прошлом: قَبْلَ أَنْ يَصِلَ (до того как он прибыл).",
+"قَبْلَ أَنْ dan keyin oʻtgan ish haqida ham hozirgi zamon nasb shakli keladi: قَبْلَ أَنْ يَصِلَ (u kelishidan oldin)."
+]
+},
+"93": {
+"d": [
+"To turn the eyes towards something on purpose; with فِي it means to examine or consider a matter.",
+"Намеренно направлять взгляд на что-либо; с предлогом فِي означает рассматривать вопрос.",
+"Koʻzini atayin biror narsaga qaratmoq; فِي bilan masalani koʻrib chiqmoq maʼnosini beradi."
+],
+"s": [
+[
+"نَظَرْتُ إِلَى السَّمَاءِ.",
+[
+"I looked at the sky.",
+"Я посмотрел на небо.",
+"Men osmonga qaradim."
+]
+],
+[
+"تَنْظُرُ الْبِنْتُ مِنَ النَّافِذَةِ.",
+[
+"The girl is looking out of the window.",
+"Девочка смотрит из окна.",
+"Qiz derazadan qarayapti."
+]
+]
+],
+"n": [
+"What you look at comes after إِلَى. Seeing without intention is رَأَى.",
+"То, на что смотрят, вводится предлогом إِلَى. «Видеть» без намерения будет رَأَى.",
+"Qaralgan narsa إِلَى bilan keladi. Shunchaki «koʻrmoq» esa رَأَى boʻladi."
+]
+},
+"94": {
+"d": [
+"A polite word for a woman, and a title placed before a woman's name.",
+"Вежливое обозначение женщины, а также обращение, которое ставится перед её именем.",
+"Ayolga nisbatan hurmat bilan aytiladigan soʻz va uning ismi oldidan qoʻyiladigan unvon."
+],
+"s": [
+[
+"السَّيِّدَةُ مَرْيَمُ مُدِيرَةُ الْمَدْرَسَةِ.",
+[
+"Mrs. Maryam is the head of the school.",
+"Госпожа Марьям руководит школой.",
+"Maryam xonim maktab direktori."
+]
+],
+[
+"جَلَسَتْ ثَلَاثُ سَيِّدَاتٍ فِي الْمَكْتَبِ.",
+[
+"Three ladies sat in the office.",
+"Три дамы сидели в кабинете.",
+"Uch xonim idorada oʻtirdi."
+]
+]
+]
+},
+"95": {
+"d": [
+"The whole of a group with no one left out; before a definite plural noun, which is then genitive.",
+"Вся группа без исключения; ставится перед определённым именем во множественном числе, которое стоит в родительном падеже.",
+"Hech kim qolmasdan butun guruh; aniq koʻplikdagi ism oldida keladi va u ism jar holatida boʻladi."
+],
+"s": [
+[
+"وَصَلَ جَمِيعُ الطُّلَّابِ.",
+[
+"All the students have arrived.",
+"Все студенты пришли.",
+"Barcha talabalar yetib keldi."
+]
+],
+[
+"شَكَرَ الْمُدِيرُ الْجَمِيعَ.",
+[
+"The director thanked everyone.",
+"Директор поблагодарил всех.",
+"Direktor hammaga rahmat aytdi."
+]
+]
+],
+"n": [
+"The accusative جَمِيعًا after a verb or noun means 'all together': جِئْنَا جَمِيعًا (we all came).",
+"Форма جَمِيعًا после имени или глагола значит «все вместе»: جِئْنَا جَمِيعًا (мы все пришли).",
+"Nasb shakli جَمِيعًا «hammamiz birga» maʼnosini beradi: جِئْنَا جَمِيعًا (hammamiz keldik)."
+]
+},
+"96": {
+"d": [
+"Adds one more person, thing or fact to what was said; its form never changes.",
+"Добавляет к сказанному ещё одно лицо, предмет или факт; форма слова никогда не меняется.",
+"Aytilganlarga yana bir kishi, narsa yoki maʼlumotni qoʻshadi; bu soʻzning shakli oʻzgarmaydi."
+],
+"s": [
+[
+"أَنَا أَيْضًا أُحِبُّ الْقِرَاءَةَ.",
+[
+"I also love reading.",
+"Я тоже люблю читать.",
+"Men ham kitob oʻqishni yaxshi koʻraman."
+]
+],
+[
+"أُخْتِي طَبِيبَةٌ أَيْضًا.",
+[
+"My sister is a doctor too.",
+"Моя сестра тоже врач.",
+"Opam ham shifokor."
+]
+]
+]
+},
+"97": {
+"d": [
+"A polite title for a man ('Mr., sir'); also the master or chief of a group of people.",
+"Вежливое обращение к мужчине («господин»); также глава или предводитель группы людей.",
+"Erkak kishiga hurmat bilan murojaat («janob»); shuningdek, bir guruh odamlarning boshligʻi."
+],
+"s": [
+[
+"السَّيِّدُ خَالِدٌ فِي مَكْتَبِهِ.",
+[
+"Mr. Khalid is in his office.",
+"Господин Халид в своём кабинете.",
+"Janob Xolid oʻz idorasida."
+]
+],
+[
+"تَفَضَّلْ يَا سَيِّدِي.",
+[
+"Please go ahead, sir.",
+"Прошу вас, господин.",
+"Marhamat, janob."
+]
+]
+],
+"n": [
+"The usual plural is سَادَة: السَّادَةُ الْمُعَلِّمُونَ (the respected teachers).",
+"Обычная форма множественного числа سَادَة: السَّادَةُ الْمُعَلِّمُونَ (уважаемые учителя).",
+"Odatdagi koʻpligi سَادَة: السَّادَةُ الْمُعَلِّمُونَ (hurmatli oʻqituvchilar)."
+]
+},
+"98": {
+"d": [
+"The quality of being beautiful or good; before another noun it often means 'good' as in 'good luck'.",
+"Свойство быть красивым или хорошим; перед другим именем часто переводится как «хороший» или «удачный».",
+"Goʻzal yoki yaxshi boʻlish xususiyati; boshqa ism oldida koʻpincha «yaxshi» deb tarjima qilinadi."
+],
+"s": [
+[
+"لِحُسْنِ الْحَظِّ وَجَدْتُ الْمِفْتَاحَ.",
+[
+"Fortunately, I found the key.",
+"К счастью, я нашёл ключ.",
+"Baxtimga, kalitni topdim."
+]
+],
+[
+"يُعْجِبُنِي حُسْنُ خُلُقِهِ.",
+[
+"I like his good character.",
+"Мне нравится его хороший нрав.",
+"Uning xushxulqligi menga yoqadi."
+]
+]
+],
+"n": [
+"This is a noun; the adjective 'good, beautiful' is حَسَن.",
+"Это существительное; прилагательное «хороший, красивый» будет حَسَن.",
+"Bu ot; «yaxshi, chiroyli» sifati esa حَسَن boʻladi."
+]
+},
+"99": {
+"d": [
+"Free of mistakes and in agreement with the truth; also healthy and sound, said of the body.",
+"Без ошибок и соответствующий истине; также здоровый, если речь идёт о теле.",
+"Xatosiz va haqiqatga mos; shuningdek, tana haqida aytilganda sogʻlom."
+],
+"s": [
+[
+"جَوَابُكَ صَحِيحٌ تَمَامًا.",
+[
+"Your answer is completely correct.",
+"Твой ответ совершенно правильный.",
+"Javobing mutlaqo toʻgʻri."
+]
+],
+[
+"اِخْتَرِ الْجُمْلَةَ الصَّحِيحَةَ.",
+[
+"Choose the correct sentence.",
+"Выбери правильное предложение.",
+"Toʻgʻri gapni tanla."
+]
+]
+]
+}
+}

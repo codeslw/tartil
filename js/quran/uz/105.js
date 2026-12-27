@@ -1,0 +1,1 @@
+QTR[105]=["Robbing fiyl sohiblarini nima qilganini bilmadingmi?","Ularning makru hiylasini zoye ketkazmadimi?","Va ularning ustiga toʻp-toʻp qushlarni yubormadimi?","Loydan pishirilgan toshlarni otadigan.","Bas, ularni qurt yeb tashlagan oʻsimlikka oʻxshatib yubormadimi?"];

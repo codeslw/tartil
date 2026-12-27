@@ -1,0 +1,1 @@
+QTR[111]=["Abu Lahabning ikki qoʻli halok boʻlsin, halok!","Unga moli va kasb qilgan narsalari foyda bermadi.","U tezda choʻgʻi qizib turgan oʻtga kiradir.","Va uning oʻtin koʻtargan xotini ham.","Uning boʻynida eshilgan arqon."];

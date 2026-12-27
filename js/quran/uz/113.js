@@ -1,0 +1,1 @@
+QTR[113]=["«Tong Robbisidan panoh soʻrayman.","U yaratgan narsalar yomonligidan.","Va kirib kelgan qorongʻu kechaning yomonligidan.","Va tugunlarga dam soluvchilar yomonligidan.","Va hasad qilgan hasadchining yomonligidan», deb ayt."];

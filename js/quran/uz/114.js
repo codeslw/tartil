@@ -1,0 +1,1 @@
+QTR[114]=["«Odamlar Robbisidan...","Odamlar podshohidan...","Odamlar Ilohidan panoh soʻrayman...","Berkinib, koʻrinib turuvchi vasvasachining...","Odamlar qalblariga vasvasa soladiganning...","Jinlar va odamlardan boʻlganning yomonligidan», deb ayt."];

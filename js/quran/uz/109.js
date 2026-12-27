@@ -1,0 +1,1 @@
+QTR[109]=["Ayt: «Ey, kofirlar...","Men siz ibodat qilgan narsalarga ibodat qilmasman.","Va sizlar ham men ibodat qiladigan narsaga ibodat qiluvchimassiz.","Va men siz ibodat qilgan narsaga ibodat qiluvchimasman.","Va siz ham men ibodat qiladigan narsaga ibodat qiluvchimassiz.","Sizga oʻz diningiz, Menga oʻz dinim."];

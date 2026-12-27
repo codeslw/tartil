@@ -1,0 +1,1 @@
+QTR[110]=["Vaqtiki, Allohning nusrati va fath kelsa...","Va odamlarning Allohning diniga toʻp-toʻp boʻlib kirayotganini koʻrsang...","Bas, Robbingni poklab yod et va Unga istigʻfor ayt. Albatta, U tavbalarni koʻplab qabul etuvchidir."];

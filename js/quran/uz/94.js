@@ -1,0 +1,1 @@
+QTR[94]=["Sening koʻksingni keng qilib qoʻymadikmi?","Va sening yukingni yengillatmadikmi?","Yelkangni bosib turganni?","Va sening zikringni yuqori koʻtarmadikmi?","Bas, albatta, qiyinchilik bilan osonchilik bordir.","Albatta, qiyinchilik bilan osonchilik bordir.","Forigʻ boʻlsang, (ibodatga) uringin.","Va faqat Robbingga ragʻbat qilgin."];

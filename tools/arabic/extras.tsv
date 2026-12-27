@@ -1,0 +1,174 @@
+هٰذِهِ	det/pron	grammar	-	this (feminine)	эта, это (ж. р.)	bu (muannas)	هذه وهذه بهذه لهذه هذة	
+تِلْكَ	det/pron	grammar	-	that (feminine)	та, то (ж. р.)	oʻsha, ana u (muannas)	تلك وتلك بتلك لتلك	
+هٰؤُلَاءِ	det/pron	grammar	-	these (people)	эти (о людях)	bular (odamlar)	هؤلاء وهؤلاء لهؤلاء بهؤلاء	
+أُولٰئِكَ	det/pron	grammar	-	those (people)	те (о людях)	oʻshalar, ular	أولئك اولئك وأولئك لأولئك	
+الَّتِي	pron	grammar	-	who, which, that (feminine)	которая	qaysiki, -gan (muannas)	التي والتي	
+الَّذِينَ	pron	grammar	-	who, those who (plural)	которые, те, кто	qaysiki, -ganlar	الذين والذين للذين	
+هُنَّ	pron	grammar	-	they (women)	они (о женщинах)	ular (ayollar)	هن وهن	
+كَ	prep	grammar	-	like, as	как, подобно	kabi, singari	كهذا كذلك كهذه	
+فَ	conj	grammar	-	and so, then	и поэтому, затем	bas, shunda, keyin	فقد فأنا فهو فإن	
+لَعَلَّ	particle	grammar	-	perhaps, hopefully	возможно, может быть	shoyad, balki	لعل لعله لعلك لعلي ولعل لعلها لعلنا	
+كَأَنَّ	particle	grammar	-	as if, as though	как будто, словно	goʻyo, xuddi	كأن كأنه كأنك كأنها كأني كأننا كأنهم وكأن	
+لِأَنَّ	conj	grammar	-	because	потому что	chunki, sababki	لأن لأنه لأنك لأنني لأنها لأني لأننا لأنهم ولأن	
+كَمَا	conj	grammar	-	as, just as	как, так же как	xuddi, -dek, -ganidek	كما وكما	
+لَمَّا	conj/particle	grammar	-	when; not yet	когда; ещё не	-ganda; hali emas	لما ولما	
+كُلَّمَا	conj	grammar	ك-ل-ل	whenever, every time that	каждый раз, когда	har safar, qachonki	كلما وكلما	
+بِدُونِ	prep	grammar	د-و-ن	without	без	-siz, siz	بدون وبدون	
+اَلْيَوْمَ	adv	time	ي-و-م	today	сегодня	bugun	اليوم	
+بَعْدَ	prep	grammar	ب-ع-د	after	после	-dan keyin	=75	
+قَبْلَ	prep	grammar	ق-ب-ل	before	до, перед	-dan oldin	=92	
+تَحْتَ	prep	grammar	ت-ح-ت	under, below	под	ostida, tagida	=345	
+فَوْقَ	prep	grammar	ف-و-ق	above, over, on top of	над, выше	ustida, tepasida	=635	
+دُونَ	prep	grammar	د-و-ن	without; below, less than	без; ниже	-siz; quyida	=318	
+حُبّ	noun	feeling	ح-ب-ب	love	любовь	sevgi, muhabbat	حب الحب حبي حبك حبه حبها	
+نَظْرَة	noun	senses	ن-ظ-ر	look, glance	взгляд	nazar, qarash	نظرة النظرة نظرتك	
+طُول	noun	shape	ط-و-ل	length; height; throughout	длина; рост; в течение	uzunlik; boʻy; davomida	طول الطول بطول طولها طوله	
+نِسَاء	noun	people	ن-س-و	women	женщины	ayollar, xotinlar	نساء النساء والنساء للنساء	
+مِئَة	num/noun	number	م-ء-ي	hundred	сто	yuz (100)	مائة مئة المئة بالمئة بالمائة المائة	pl:مِئَات
+تِسْعُونَ	num	number	ت-س-ع	ninety	девяносто	toʻqson	تسعون تسعين	
+أَرْبِعَاء	noun	time	ر-ب-ع	Wednesday	среда	chorshanba	الأربعاء أربعاء الاربعاء	
+رَمَضَان	name	time	ر-م-ض	Ramadan	Рамадан	Ramazon	رمضان ~8	
+شَوَّال	name	time	ش-و-ل	Shawwal (10th month)	шавваль (10-й месяц)	Shavvol (10-oy)	شوال ~2	
+شَعْبَان	name	time	ش-ع-ب	Shaban (8th month)	шаабан (8-й месяц)	Shaʼbon (8-oy)	شعبان ~2	
+رَجَب	name	time	ر-ج-ب	Rajab (7th month)	раджаб (7-й месяц)	Rajab (7-oy)	رجب ~2	
+أُسْرَة	noun	family	ء-س-ر	family, household	семья	oila	أسرة الأسرة أسرتي أسرته ~40	pl:أُسَر
+تُفَّاحَة	noun	food	ت-ف-ح	an apple	яблоко	bitta olma	تفاحة التفاحة	pl:تُفَّاحَات
+تَمْر	noun	food	ت-م-ر	dates (fruit)	финики	xurmo	تمر التمر ~4	sing:تَمْرَة|pl:تُمُور
+بَطَاطَا	noun	food	-	potatoes	картофель	kartoshka	بطاطا البطاطا بطاطس البطاطس	
+أَرُزّ	noun	food	-	rice	рис	guruch	أرز الأرز ارز	
+بُنِّيّ	adj	shape	ب-ن-ن	brown	коричневый	jigarrang	البني البنية بنية ~4	f:بُنِّيَّة
+قُرْآن	noun	religion	ق-ر-ء	Quran; recitation	Коран; чтение	Qurʼon; tilovat	قرآن القرآن القران ~25	
+صَوْم	noun	religion	ص-و-م	fasting	пост, воздержание от еды	roʻza tutish	صوم الصوم ~5	
+صِيَام	noun	religion	ص-و-م	fasting	пост	roʻza	صيام الصيام ~4	
+زَكَاة	noun	religion	ز-ك-و	zakat, obligatory charity	закят, обязательная милостыня	zakot	زكاة الزكاة ~3	pl:زَكَوَات
+جَنَّة	noun	religion	ج-ن-ن	paradise; garden	рай; сад	jannat; bogʻ	جنة الجنة للجنة ~25	pl:جَنَّات
+سُورَة	noun	religion	س-و-ر	surah, chapter of the Quran	сура, глава Корана	sura	سورة السورة ~5	pl:سُوَر
+مَلَاك	noun	religion	م-ل-ك	angel	ангел	farishta	ملاك الملاك ملاكي ملائكة الملائكة	pl:مَلَائِكَة
+مَكَّة	name	religion	م-ك-ك	Mecca	Мекка	Makka	مكة ~4	
+كَعْبَة	noun	religion	ك-ع-ب	the Kaaba (with الـ)	Кааба (с الـ)	Kaʼba (الـ bilan)	الكعبة ~2	
+وُضُوء	noun	religion	و-ض-ء	ablution before prayer	омовение перед молитвой	tahorat	الوضوء وضوء ~2	
+سُجُود	noun	religion	س-ج-د	prostration	земной поклон	sajda qilish	سجود السجود ~2	
+رُكُوع	noun	religion	ر-ك-ع	bowing in prayer	поясной поклон	ruku	ركوع الركوع ~2	
+أَذَان	noun	religion	ء-ذ-ن	call to prayer	азан, призыв на молитву	azon	الأذان ~2	
+حَلَال	adj	religion	ح-ل-ل	lawful, permitted	дозволенный, халяль	halol	حلال الحلال ~4	
+تَقْوَى	noun	religion	و-ق-ي	piety, awareness of God	богобоязненность	taqvo	تقوى التقوى ~2	
+تَوْبَة	noun	religion	ت-و-ب	repentance	покаяние	tavba	توبة التوبة	
+آخِرَة	noun	religion	ء-خ-ر	the hereafter (with الـ)	загробная жизнь (с الـ)	oxirat (الـ bilan)	~5	
+سُنَّة	noun	religion	س-ن-ن	Sunnah, established way	сунна, обычай	sunnat, yoʻl	السنة ~3	pl:سُنَن
+وَادٍ	noun	land	و-د-ي	valley	долина	vodiy	وادي الوادي واد	pl:أَوْدِيَة
+عَدْل	noun/adj	law	ع-د-ل	justice, fairness; just	справедливость; справедливый	adolat; odil	عدل العدل	
+السُّعُودِيَّة	name	world	س-ع-د	Saudi Arabia	Саудовская Аравия	Saudiya Arabistoni	السعودية	
+سُورِيَا	name	world	-	Syria	Сирия	Suriya	سوريا وسوريا سورية	
+أُوزْبَكِسْتَان	name	world	-	Uzbekistan	Узбекистан	Oʻzbekiston	أوزبكستان ~2	
+أُوزْبَكِيّ	noun/adj	world	-	Uzbek	узбекский; узбек	oʻzbek; oʻzbekcha	~2	f:أُوزْبَكِيَّة
+رُوسِيَا	name	world	-	Russia	Россия	Rossiya	روسيا لروسيا	
+تُرْكِيَا	name	world	-	Turkey	Турция	Turkiya	تركيا	
+فِلَسْطِين	name	world	-	Palestine	Палестина	Falastin	فلسطين	
+قُفْل	noun	tools	ق-ف-ل	lock, padlock	замок	qulf	قفل القفل الأقفال أقفال	pl:أَقْفَال
+رُكُوب	noun	transport	ر-ك-ب	riding, boarding	езда, посадка (в транспорт)	minish, (transportga) chiqish	ركوب الركوب	
+رَبْو	noun	health	ر-ب-و	asthma	астма	astma, nafas qisish	الربو ربو	
+مُؤَثِّر	noun/adj	quality	ء-ث-ر	influential, moving; an effect	влиятельный, трогательный; эффект	taʼsirli; effekt	مؤثر مؤثرة المؤثرات المؤثر	
+مُوَلِّد	noun	tools	و-ل-د	generator	генератор	generator	مولد المولد المولدات	pl:مُوَلِّدَات
+فُطْر	noun	plants	ف-ط-ر	mushroom, fungus	гриб	qoʻziqorin, zamburugʻ	فطر الفطر فطريات	pl:فُطُور
+الشَّام	name	world	ش-ء-م	the Levant, Syria	Шам, Левант	Shom	الشام ~2	
+حِلْف	noun	state	ح-ل-ف	alliance, pact	союз, альянс	ittifoq	حلف الحلف	pl:أَحْلَاف
+مَرَضِيّ	adj	health	م-ر-ض	pathological; sick (leave)	болезненный, патологический	kasallikka oid	مرضي مرضية المرضية	f:مَرَضِيَّة
+حِيَالَ	prep	grammar	ح-و-ل	regarding, towards	относительно, по поводу	borasida, nisbatan	حيال	
+أَثْنَاءَ	prep	time	ث-ن-ي	during, while	во время, в течение	davomida, paytida	أثناء اثناء الأثناء أثنائها	
+حَوَالَيْ	adv	number	ح-و-ل	about, approximately	около, приблизительно	taxminan, chamasi	حوالي حوالى	
+طِفْلَة	noun	people	ط-ف-ل	little girl, child	девочка, ребёнок	qizcha, bola	طفلة الطفلة طفلتي طفلتك	pl:طِفْلَات
+مُؤَخَّرًا	adv	time	ء-خ-ر	recently, lately	недавно	yaqinda	مؤخرا	
+حَالِيًّا	adv	time	ح-و-ل	currently, now	в настоящее время	hozirda, ayni paytda	حاليا	
+مُسْبَقًا	adv	time	س-ب-ق	in advance, beforehand	заранее	oldindan	مسبقا مسبق	
+مُفْتَرَض	adj	mind	ف-ر-ض	supposed, assumed	предполагаемый	taxmin qilingan, faraziy	المفترض مفترض مفترضا	
+مُشْتَبَه	noun/adj	law	ش-ب-ه	suspect (with بِهِ)	подозреваемый (с بِهِ)	gumon qilinuvchi (بِهِ bilan)	المشتبه مشتبه المشتبهين	
+مُؤَكَّد	adj	quality	ء-ك-د	certain, confirmed	несомненный, точный	aniq, tasdiqlangan	مؤكد المؤكد مؤكدا	
+مُتَوَقَّع	adj	mind	و-ق-ع	expected	ожидаемый	kutilgan	متوقع المتوقع متوقعا متوقعة	
+مُوَاجَهَة	noun	war	و-ج-ه	confrontation, facing	противостояние, столкновение	yuzma-yuz kelish, toʻqnashuv	مواجهة المواجهة لمواجهة ومواجهة	pl:مُوَاجَهَات
+مَزْحَة	noun	speech	م-ز-ح	joke	шутка	hazil	مزحة المزحة	
+مِزَاح	noun	speech	م-ز-ح	joking	шутки, подшучивание	hazillashish	مزاح المزاح	
+مَتَاعِب	noun	feeling	ت-ع-ب	troubles, difficulties	неприятности, хлопоты	tashvishlar, qiyinchiliklar	متاعب المتاعب	
+مَبْرُوك	intj	phrases	ب-ر-ك	congratulations	поздравляю	muborak boʻlsin	مبروك	
+مُحْرِج	adj	feeling	ح-ر-ج	embarrassing	неловкий, смущающий	noqulay, uyaltiruvchi	محرج محرجا محرجة	
+مُضْطَرّ	adj	being	ض-ر-ر	forced, compelled	вынужденный	majbur	مضطر مضطرا مضطرة مضطرون	
+مُمْتَنّ	adj	feeling	م-ن-ن	grateful	благодарный	minnatdor	ممتن ممتنة ممتنون	
+مُقَزِّز	adj	feeling	ق-ز-ز	disgusting	отвратительный	jirkanch	مقزز مقززة	
+مُزَيَّف	adj	quality	ز-ي-ف	fake, forged	поддельный	soxta, qalbaki	مزيف مزيفة المزيف المزيفة	
+مُفَاجِئ	adj	time	ف-ج-ء	sudden, surprising	внезапный	toʻsatdan, kutilmagan	مفاجئ مفاجئة مفاجئا	
+مُحْزِن	adj	feeling	ح-ز-ن	sad, saddening	печальный	qaygʻuli	محزن المحزن محزنة	
+مُحْبَط	adj	feeling	ح-ب-ط	disappointed, frustrated	разочарованный	hafsalasi pir boʻlgan	محبط محبطة محبطا	
+مُنْدَهِش	adj	feeling	د-ه-ش	astonished	изумлённый	hayratda qolgan	مندهش مندهشة متفاجئ	
+مُنْزَعِج	adj	feeling	ز-ع-ج	annoyed, upset	раздражённый, расстроенный	bezovta, ranjigan	منزعج منزعجة منزعجا	
+مُسْتَيْقِظ	adj	body	ي-ق-ظ	awake	бодрствующий, не спящий	uygʻoq	مستيقظ مستيقظة مستيقظا	
+يَائِس	adj	feeling	ي-ء-س	desperate, hopeless	отчаявшийся	umidsiz	يائس يائسة يائسا اليائس	
+مَرْفُوض	adj	mind	ر-ف-ض	rejected, unacceptable	отклонённый, неприемлемый	rad etilgan	مرفوض مرفوضة	
+مُتَوَاجِد	adj	being	و-ج-د	present, available	присутствующий	mavjud, hozir boʻlgan	متواجد متواجدة متواجدون	
+مُتَوَرِّط	adj	law	و-ر-ط	involved, implicated	замешанный	aralashgan (ishga)	متورط متورطا متورطون متورطة	
+خُطُورَة	noun	quality	خ-ط-ر	danger, seriousness	опасность, серьёзность	xavflilik, jiddiylik	خطورة الخطورة خطورته	
+مِينَاء	noun	city	و-ن-ي	port, harbour	порт, гавань	port, bandargoh	ميناء الميناء موانئ	pl:مَوَانِئ
+تَضْحِيَة	noun	society	ض-ح-و	sacrifice	жертва, самопожертвование	qurbonlik, fidoyilik	تضحية التضحية تضحيات	pl:تَضْحِيَات
+اِسْتِعَادَة	noun	action	ع-و-د	recovering, getting back	возвращение, восстановление	qaytarib olish, tiklash	استعادة إستعادة لاستعادة	
+تَخَرُّج	noun	school	خ-ر-ج	graduation	выпуск, окончание учёбы	bitirish (oʻqishni)	تخرج التخرج تخرجي	
+تَحْطِيم	noun	action	ح-ط-م	smashing, breaking	разрушение, разбивание	sindirish, parchalash	تحطيم لتحطيم	
+تَكَالِيف	noun	money	ك-ل-ف	costs, expenses	расходы, затраты	xarajatlar	تكاليف التكاليف	
+رِهَان	noun	sport	ر-ه-ن	bet, wager	пари, ставка	garov, tikish	رهان الرهان الرهانات	pl:رِهَانَات
+مُعَانَاة	noun	feeling	ع-ن-ي	suffering	страдание	azob chekish	معاناة المعاناة معاناته	
+تَأْهِيل	noun	school	ء-ه-ل	rehabilitation, training	подготовка, реабилитация	tayyorlash, reabilitatsiya	تأهيل التأهيل	
+تَطْوِير	noun	work	ط-و-ر	development, improvement	развитие, усовершенствование	rivojlantirish	تطوير لتطوير بتطوير التطوير	
+رَوْعَة	noun	quality	ر-و-ع	splendour, beauty	великолепие	goʻzallik, ajoyiblik	روعة الروعة للروعة	
+تَأْجِيل	noun	time	ء-ج-ل	postponement	отсрочка, перенос	kechiktirish	تأجيل التأجيل	
+لَمْسَة	noun	senses	ل-م-س	touch	прикосновение	tegish, teginish	لمسة اللمسة لمسات	pl:لَمَسَات
+قَطْرَة	noun	weather	ق-ط-ر	drop	капля	tomchi	قطرة قطرات القطرات	pl:قَطَرَات
+عَائِلِيّ	adj	family	ع-و-ل	family (adj.)	семейный	oilaviy	عائلي عائلية العائلية العائلي	f:عَائِلِيَّة
+مُسَجَّل	adj	arts	س-ج-ل	recorded, registered	записанный, зарегистрированный	yozilgan, roʻyxatga olingan	مسجل مسجلة المسجل المسجلة	
+إِبْقَاء	noun	being	ب-ق-ي	keeping, leaving in place	сохранение, оставление	saqlab qolish	إبقاء الإبقاء ابقاء	
+مُرَاهِق	noun/adj	people	ر-ه-ق	teenager, adolescent	подросток	oʻsmir	مراهق المراهقين مراهقة مراهقين المراهق	pl:مُرَاهِقُون|f:مُرَاهِقَة
+اِخْتِبَاء	noun	move	خ-ب-ء	hiding	укрывание, прятание	yashirinish	الاختباء اختباء الإختباء	
+هَرَب	noun	move	ه-ر-ب	escape, fleeing	бегство	qochish	الهرب للهرب بالهرب هرب	
+فَطِيرَة	noun	food	ف-ط-ر	pie, pancake	пирог, блин	pirog, quymoq	فطيرة الفطيرة فطائر الفطائر	pl:فَطَائِر
+تَنْفِيذِيّ	adj	work	ن-ف-ذ	executive	исполнительный	ijroiya	التنفيذي تنفيذي التنفيذية	f:تَنْفِيذِيَّة
+سِينَارِيُو	noun	arts	-	scenario, script	сценарий	ssenariy	سيناريو السيناريو	pl:سِينَارِيُوهَات
+أَرْجَح	adj	mind	ر-ج-ح	more likely, probable	более вероятный	ehtimoli koʻproq	الأرجح أرجح الارجح	
+جَزِيل	adj	number	ج-ز-ل	abundant (شُكْرًا جَزِيلًا)	обильный (شُكْرًا جَزِيلًا)	moʻl, koʻp (شُكْرًا جَزِيلًا)	جزيلا جزيل الجزيل	
+نَبْض	noun	body	ن-ب-ض	pulse	пульс	tomir urishi, puls	نبض النبض نبضه	pl:نَبَضَات
+مُخَابَرَات	noun	state	خ-ب-ر	intelligence service	разведка (служба)	razvedka xizmati	المخابرات مخابرات	
+اِسْتِخْبَارَات	noun	state	خ-ب-ر	intelligence (agency)	разведка, разведданные	razvedka	الاستخبارات الإستخبارات استخبارات	
+حَفْنَة	noun	number	ح-ف-ن	handful	горсть	hovuch, siqim	حفنة	pl:حَفَنَات
+أَرْجَاء	noun	land	ر-ج-و	all parts, corners (of a place)	края, все концы	har tomon, atrof	أرجاء الأرجاء أرجائها	
+لِوَاء	noun	war	ل-و-ي	major general; brigade; banner	генерал-майор, бригада; знамя	general-mayor; brigada; bayroq	اللواء لواء	pl:أَلْوِيَة
+غُضُون	noun	time	غ-ض-ن	within (فِي غُضُونِ)	в течение (فِي غُضُونِ)	ichida (فِي غُضُونِ)	غضون	
+مَحْض	adj	quality	م-ح-ض	pure, sheer	чистый, сущий	sof, gʻirt	محض	
+مُحْتَال	noun/adj	law	ح-و-ل	swindler, fraud	мошенник	firibgar	محتال المحتال محتالة	pl:مُحْتَالُون
+رَقَائِق	noun	food	ر-ق-ق	flakes, chips, thin slices	хлопья, чипсы, ломтики	yupqa boʻlaklar, chips	رقائق الرقائق	
+بَاهِر	adj	quality	ب-ه-ر	brilliant, dazzling	блестящий, ослепительный	yorqin, ajoyib	باهر باهرة الباهر	
+اِخْتِبَار	noun	school	خ-ب-ر	test, exam	испытание, тест	sinov, test	اختبار الاختبار إختبار الإختبار الاختبارات	pl:اِخْتِبَارَات
+قِطَّة	noun	animals	ق-ط-ط	cat	кошка	mushuk	قطة القطة قطتي القطط	pl:قِطَط
+مُسْلِم	noun/adj	religion	س-ل-م	Muslim	мусульманин; мусульманский	musulmon	مسلم المسلم المسلمين مسلمين مسلمة المسلمون	pl:مُسْلِمُون|f:مُسْلِمَة
+مُؤْمِن	noun/adj	religion	ء-م-ن	believer; believing	верующий	moʻmin	مؤمن المؤمن المؤمنين مؤمنون	pl:مُؤْمِنُون|f:مُؤْمِنَة
+إِذَنْ	adv	grammar	-	then, in that case	тогда, в таком случае	unda, u holda	إذن	
+مُدَّة	noun	time	م-د-د	period, length of time	срок, период	muddat	=942	pl:مُدَد
+عَلَامَة	noun	school	ع-ل-م	sign, mark	знак, признак; отметка	belgi, alomat; baho	=970	pl:عَلَامَات
+سِحْر	noun	religion	س-ح-ر	magic, sorcery; charm	колдовство, магия; очарование	sehr, jodu; maftunkorlik	=1098	
+خَال	noun	family	خ-و-ل	maternal uncle	дядя (брат матери)	togʻa	~25	pl:أَخْوَال
+شِعْر	noun	arts	ش-ع-ر	poetry, verse	поэзия, стихи	sheʼr, sheʼriyat	~25	pl:أَشْعَار
+أَحْسَن	adj	quality	ح-س-ن	better, best	лучше, лучший	yaxshiroq, eng yaxshi	الأحسن أحسن	f:حُسْنَى
+أَسْرَع	adj	move	س-ر-ع	faster, fastest	быстрее, самый быстрый	tezroq, eng tez	الأسرع بأسرع ~30	
+حُمَّى	noun	health	ح-م-م	fever	лихорадка, жар	isitma	الحمى حمى	
+بَنَّاء	noun/adj	work	ب-ن-ي	builder; constructive	строитель; конструктивный	quruvchi, binokor; foydali (tanqid)	~8	pl:بَنَّاؤُون
+حَرّ	noun	weather	ح-ر-ر	heat	жара, зной	issiq, jazirama	~15	
+عَبْرَ	prep	grammar	ع-ب-ر	across, through; via	через, сквозь; посредством	orqali, boʻylab	عبر ~60	
+كِبْر	noun	character	ك-ب-ر	pride, arrogance	высокомерие, гордыня	kibr, manmanlik	~3	
+كِبَر	noun	body	ك-ب-ر	greatness of size; old age	величина; старость	kattalik; keksalik	~3	
+مِسْك	noun	senses	م-س-ك	musk	мускус	mushk	المسك ~2	
+جَدْي	noun	animals	ج-د-ي	young goat, kid; Capricorn	козлёнок; Козерог	uloq; Jadiy (burj)	الجدي جدي_ ~3	pl:جِدَاء
+جَمَل	noun	animals	ج-م-ل	camel	верблюд	tuya	الجمل جمال_ ~12	pl:جِمَال
+خُضَار	noun	food	خ-ض-ر	vegetables	овощи	sabzavot	الخضار خضار الخضروات خضروات الخضراوات	pl:خَضْرَاوَات
+دُكَّان	noun	city	د-ك-ن	shop, small store	лавка, магазинчик	doʻkon	الدكان دكان	pl:دَكَاكِين
+الْأَحَد	noun	time	ء-ح-د	Sunday	воскресенье	yakshanba	~45	
+الِاثْنَيْن	noun	time	ث-ن-ي	Monday	понедельник	dushanba	~40	
+إِذْن	noun	law	ء-ذ-ن	permission, leave	разрешение	ruxsat, izn	بإذن الإذن اذنك إذنك إذنا	pl:أُذُون
+عُشُر	noun	number	ع-ش-ر	one tenth	одна десятая	oʻndan bir	عشر_ ~3	pl:أَعْشَار
+عِشْرَة	noun	society	ع-ش-ر	companionship, living together	общение, совместная жизнь	birga yashash, ulfatchilik	العشرة_ ~4	
+جُنُب	adj	religion	ج-ن-ب	in a state of major impurity (needs ghusl)	находящийся в большом осквернении (нужен гусль)	junub (gʻusl qilishi kerak)	~1.8	
+جِدَّة	name	world	ج-د-د	Jeddah	Джидда	Jidda	~4	
+شُعْبَة	noun	school	ش-ع-ب	branch, section	отделение, ветвь	shoʻba, boʻlim	الشعبة شعبة	pl:شُعَب
